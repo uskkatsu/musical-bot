@@ -2,7 +2,7 @@
 
 [fetch]
 delay_sec = 2.0        # 同一サイトへのアクセス間隔（秒）
-window_hours = 30      # 何時間以内の記事を対象にするか（毎日1回実行なら30h程度）
+window_hours = 72      # 何時間以内の記事を対象にするか（週末に更新が止まるサイトがあるため72h。既出記事は再投稿しない）
 
 [post]
 header = "【{m}/{d} ミュージカル注目ニュース】"
@@ -106,7 +106,7 @@ days = 7
 post_weekdays = [0, 3]        # 投稿する曜日（0=月 … 6=日）。一覧ページは毎日更新
 post_x = true
 post_bluesky = true
-page_url = ""                 # GitHub Pages の一覧URL（例 https://ユーザー名.github.io/musical-bot/tickets/）。Bluesky投稿にリンク
+page_url = "https://uskkatsu.github.io/musical-bot/tickets/"   # GitHub Pages の一覧URL（例 https://ユーザー名.github.io/musical-bot/tickets/）。Bluesky投稿にリンク
 eplus_max_pages = 4           # e+ ミュージカル一覧を何ページまで見るか（1ページ50公演回、1週間≒1〜2ページ）
 max_events = 25               # ローチケ・ぴあで見る作品数の上限
 ltike_max_orders = 6          # ローチケ1作品あたりの購入前ページ数の上限

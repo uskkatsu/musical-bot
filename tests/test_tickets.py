@@ -33,6 +33,7 @@ class Parsers(unittest.TestCase):
 
     def test_ltike(self):
         self.assertEqual(tw.parse_ltike_mids(rd("ltike_musical.html")), ["403416", "798031"])
+        self.assertEqual(tw.parse_ltike_mids(rd("ltike_musical.html"), ("ミュージカル",)), ["798031"])
         links = tw.parse_ltike_order_links(rd("ltike_event.html"))
         self.assertEqual(len(links), 1)  # 同じ受付の端末違いは1本に
         self.assertIn("gLcode=37212&gPfKey=&gEntryMthd=01", links[0])

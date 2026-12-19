@@ -140,8 +140,15 @@ def collect_eplus(f: bot.Fetcher, start: dt.date, days: int, max_pages: int) -> 
 LTIKE_STATUS = {"発売中": "avail", "予定枚数終了": "soldout", "受付終了": "closed", "受付前": "before", "発売前": "before"}
 
 
-def parse_ltike_mids(page: str) -> list[str]:
-    return list(dict.fromkeys(re.findall(r"mevent/\?mid=(\d+)", page)))
+def parse_ltike_mids(page: str, keywords: tuple[str, ...] = ()) -> list[str]:
+    """作品ページの mid。keywords を渡すとリンク文言にそれを含むものだけ。"""
+    if not keywords:
+        return list(dict.fromkeys(re.findall(r"mevent/\?mid=(\d+)", page)))
+    out = []
+    for mid, text in re.findall(r'<a[^>]+mevent/\?mid=(\d+)[^>]*>([\s\S]*?)</a>', page):
+        if any(k in strip_tags(text) for k in keywords):
+            out.append(mid)
+    return list(dict.fromkeys(out))
 
 
 def parse_ltike_order_links(page: str) -> list[str]:
@@ -180,9 +187,10 @@ def parse_ltike_order(page: str, url: str) -> list[Perf]:
 def collect_ltike(f: bot.Fetcher, start: dt.date, days: int, extra_mids: list[str], max_events: int,
                   max_orders: int) -> list[Perf]:
     mids = list(extra_mids)
-    body = f.get("https://l-tike.com/musical/")
+    # /musical/ 特集は robots.txt で取得禁止のため、演劇トップからミュージカル作品のリンクを拾う
+    body = f.get("https://l-tike.com/play/")
     if body:
-        mids += parse_ltike_mids(body.decode("utf-8", "replace"))
+        mids += parse_ltike_mids(body.decode("utf-8", "replace"), ("ミュージカル", "劇団四季", "宝塚"))
     res: list[Perf] = []
     for mid in list(dict.fromkeys(mids))[:max_events]:
         ev = f.get(f"https://l-tike.com/play/mevent/?mid={mid}")
@@ -369,7 +377,8 @@ def build_post(shows: list[Show], start: dt.date, days: int, limit_weight: int |
         marks = [m for _, m in day_marks(s)]
         if not any(c in "○△" for m in marks for c in m):
             continue
-        ln = f"{s.title} " + " ".join(f"{d.day}{m}" for d, m in day_marks(s))
+        name = s.title if len(s.title) <= 14 else s.title[:13] + "…"
+        ln = f"{name} " + " ".join(f"{d.day}{m}" for d, m in day_marks(s))
         trial = "\n".join([head, *lines, ln, foot])
         if (limit_weight and bot.x_weight(trial) > limit_weight) or (limit_chars and len(trial) > limit_chars):
             continue
