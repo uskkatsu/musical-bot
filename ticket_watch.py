@@ -1,0 +1,496 @@
+#!/usr/bin/env python3
+"""
+主要ミュージカル 向こう1週間の販売状況（あり／わずか／なし）
+
+取得元（2026-12-20 に各サイトの公開ページ構造を確認済み・ログイン不要）
+  e+       : /sf/play/musical の一覧（公演回ごと: 受付中／予定枚数終了／受付前）
+  ローチケ : 作品ページ → 購入前ページに埋め込まれた JSON（公演回ごと: 発売中／予定枚数終了／受付終了）
+  ぴあ     : 作品ページ → ticketInformation（公演回×席種: 発売中／残りわずか／予定枚数終了）
+  劇団四季 : 公式スケジュールのカレンダーJSON（公演回ごと 6段階: 十分な余裕〜売り切れ）
+  東宝ナビザーブは robots.txt で予約システム全体が取得禁止のため対象外（東宝作品はプレイガイド経由で拾う）
+
+出力: docs/tickets/index.html（GitHub Pages 用の一覧表）、docs/tickets/latest.json、
+      設定した曜日には X / Bluesky に要約を投稿。
+"""
+from __future__ import annotations
+
+import datetime as dt
+import html
+import json
+import os
+import re
+import tomllib
+import unicodedata
+import urllib.parse
+from dataclasses import dataclass, field
+from pathlib import Path
+
+import bot  # Fetcher, x_weight, post_to_x, post_to_bluesky, log, JST
+
+ROOT = Path(__file__).resolve().parent
+JST = bot.JST
+log = bot.log
+
+# 状態の強さ（同じ公演回で複数の取得元があれば強い方を採用）
+RANK = {"avail": 4, "few": 3, "soldout": 2, "closed": 1, "before": 0}
+MARK = {"avail": "○", "few": "△", "soldout": "×", "closed": "－", "before": "前"}
+LABEL = {"avail": "あり", "few": "わずか", "soldout": "なし", "closed": "販売終了", "before": "発売前"}
+
+
+@dataclass
+class Perf:
+    title: str
+    date: dt.date
+    time: str          # "13:00"
+    venue: str
+    status: str        # RANK のキー
+    source: str        # "e+" 等
+    url: str
+
+
+@dataclass
+class Show:
+    key: str
+    title: str
+    venue: str
+    url: str
+    perfs: dict = field(default_factory=dict)  # (date, time) -> (status, {sources})
+
+
+# ---------------------------------------------------------------- 共通
+def strip_tags(s: str) -> str:
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
+
+
+REGION = r"(東京|大阪|名古屋|横浜|福岡|京都|札幌|仙台|広島|舞浜|全国|静岡|兵庫|愛知|神戸)"
+
+
+def show_key(title: str) -> str:
+    """取得元ごとに表記が違う作品名をそろえる照合キー。"""
+    t = unicodedata.normalize("NFKC", title)
+    m = re.search(r"[『「](.+?)[』」]", t)
+    if m:
+        t = m.group(1)
+    t = re.sub(r"<[^>]*>|＜[^＞]*＞|【[^】]*】|\([^)]*\)|（[^）]*）", "", t)
+    t = re.sub(r"劇団四季|ミュージカル|" + REGION + r"(公演)?$", "", t.strip())
+    t = re.sub(r"\s" + REGION + r"(公演)?\b", "", t)
+    return re.sub(r"[\s・･\-—~～!！?？:：&＆]", "", t).lower()
+
+
+def display_title(title: str) -> str:
+    t = unicodedata.normalize("NFKC", title)
+    m = re.search(r"[『「](.+?)[』」]", t)
+    t = m.group(1) if m else re.sub(r"<[^>]*>|劇団四季|ミュージカル", "", t)
+    t = re.sub(r"\s" + REGION + r"(公演)?$", "", t.strip())
+    return t.replace("･", "・").strip()
+
+
+def in_window(d: dt.date, start: dt.date, days: int) -> bool:
+    return start <= d < start + dt.timedelta(days=days)
+
+
+# ---------------------------------------------------------------- e+
+EPLUS_STATUS = {"accepting": "avail", "end": "soldout", "before": "before"}
+
+
+def parse_eplus_list(page: str) -> list[Perf]:
+    out = []
+    for m in re.finditer(r'<a class="ticket-item[^"]*" href="([^"]+)">([\s\S]*?)</a>', page):
+        href, body = m.groups()
+        g = lambda cls: (re.search(rf'class="{cls}"[^>]*>([\s\S]*?)</(?:span|p|div|h3)>', body) or [None, ""])[1]
+        yyyy = strip_tags(g("ticket-item__yyyy")).rstrip("/")
+        mmdd = re.match(r"(\d+)/(\d+)", strip_tags(g("ticket-item__mmdd")))
+        st = re.search(r"ticket-status__item--(accepting|end|before)", body)
+        title_raw = re.search(r'<h3 class="ticket-item__title">([\s\S]*?)</h3>', body)
+        if not (yyyy and mmdd and st and title_raw):
+            continue
+        label = re.search(r'<span class="label-ticket">([^<]*)</span>', title_raw.group(1))
+        if label and "抽選" in label.group(1):
+            continue  # 抽選受付中は「今買える」ではないため除外
+        title = strip_tags(re.sub(r'<span class="label-ticket">[^<]*</span>', "", title_raw.group(1)))
+        venue = strip_tags(re.search(r'ticket-item__venue">([\s\S]*?)</div>', body).group(1)) if "ticket-item__venue" in body else ""
+        if not venue:
+            continue  # 配信（Streaming+）は会場なし
+        tm = re.search(r"開演[：:]\s*(\d{1,2}:\d{2})", body)
+        out.append(Perf(title, dt.date(int(yyyy), int(mmdd.group(1)), int(mmdd.group(2))),
+                        tm.group(1) if tm else "", re.sub(r"（[^）]*）$", "", venue), EPLUS_STATUS[st.group(1)],
+                        "e+", urllib.parse.urljoin("https://eplus.jp", html.unescape(href))))
+    return out
+
+
+def collect_eplus(f: bot.Fetcher, start: dt.date, days: int, max_pages: int) -> list[Perf]:
+    res: list[Perf] = []
+    for p in range(1, max_pages + 1):
+        url = "https://eplus.jp/sf/play/musical" + ("" if p == 1 else f"/p{p}")
+        body = f.get(url)
+        if not body:
+            break
+        perfs = parse_eplus_list(body.decode("utf-8", "replace"))
+        if not perfs:
+            break
+        res += [x for x in perfs if in_window(x.date, start, days)]
+        if min(x.date for x in perfs) >= start + dt.timedelta(days=days):
+            break
+        if max(x.date for x in perfs) >= start + dt.timedelta(days=days):
+            break
+    return res
+
+
+# ---------------------------------------------------------------- ローチケ
+LTIKE_STATUS = {"発売中": "avail", "予定枚数終了": "soldout", "受付終了": "closed", "受付前": "before", "発売前": "before"}
+
+
+def parse_ltike_mids(page: str) -> list[str]:
+    return list(dict.fromkeys(re.findall(r"mevent/\?mid=(\d+)", page)))
+
+
+def parse_ltike_order_links(page: str) -> list[str]:
+    seen, out = set(), []
+    for h in re.findall(r'href="(/order/\?gLcode=[^"]+)"', page):
+        u = html.unescape(h)
+        q = dict(urllib.parse.parse_qsl(urllib.parse.urlsplit(u).query, keep_blank_values=True))
+        k = (q.get("gLcode"), q.get("gScheduleNo"), q.get("gEntryMthd"))
+        if k in seen:
+            continue
+        seen.add(k)
+        out.append("https://l-tike.com" + u)
+    return out
+
+
+def parse_ltike_order(page: str, url: str) -> list[Perf]:
+    m = re.search(r'<script type="application/json" id="form-data">\s*([\s\S]*?)\s*</script>', page)
+    if not m:
+        return []
+    try:
+        j = json.loads(m.group(1))
+    except json.JSONDecodeError:
+        return []
+    out = []
+    for day in (j.get("pfInfoListBean") or {}).get("pfInfoDetailListBeanList") or []:
+        d = dt.datetime.strptime(day["pfDateYYYYMMDD"], "%Y%m%d").date()
+        for p in day.get("pfInfoDetailList") or []:
+            st = LTIKE_STATUS.get(p.get("entryStatusName", ""))
+            if st is None:
+                continue
+            out.append(Perf(day.get("pfTitle") or j.get("evName", ""), d, p.get("curtainTime", ""),
+                            day.get("venueName", ""), st, "ローチケ", url))
+    return out
+
+
+def collect_ltike(f: bot.Fetcher, start: dt.date, days: int, extra_mids: list[str], max_events: int,
+                  max_orders: int) -> list[Perf]:
+    mids = list(extra_mids)
+    body = f.get("https://l-tike.com/musical/")
+    if body:
+        mids += parse_ltike_mids(body.decode("utf-8", "replace"))
+    res: list[Perf] = []
+    for mid in list(dict.fromkeys(mids))[:max_events]:
+        ev = f.get(f"https://l-tike.com/play/mevent/?mid={mid}")
+        if not ev:
+            continue
+        for u in parse_ltike_order_links(ev.decode("utf-8", "replace"))[:max_orders]:
+            body = f.get(u)
+            if body:
+                res += [x for x in parse_ltike_order(body.decode("utf-8", "replace"), u) if in_window(x.date, start, days)]
+    return res
+
+
+# ---------------------------------------------------------------- ぴあ
+PIA_STATUS = {"発売中": "avail", "残りわずか": "few", "予定枚数終了": "soldout", "受付終了": "closed",
+              "販売終了": "closed", "発売前": "before", "受付前": "before"}
+
+
+def parse_pia_bundles(page: str) -> list[str]:
+    return list(dict.fromkeys(re.findall(r"eventBundleCd=(b\d+)", page)))
+
+
+def parse_pia_event(page: str, start: dt.date, days: int) -> list[str]:
+    """販売期間中で、期間が対象週にかかる ticketInformation の URL。"""
+    out = []
+    end_w = start + dt.timedelta(days=days)
+    for m in re.finditer(r'<a href="(https://t\.pia\.jp/pia/ticketInformation\.do\?[^"]+)"[^>]*ticketSalesCard-2024__link[^>]*>([\s\S]*?)</a>', page):
+        url, body = html.unescape(m.group(1)), m.group(2)
+        if "販売期間中" not in body:
+            continue
+        ds = re.findall(r'datetime="(\d{4}-\d{2}-\d{2})', body)
+        if ds:
+            s = dt.date.fromisoformat(ds[0])
+            e = dt.date.fromisoformat(ds[-1])
+            if e < start or s >= end_w:
+                continue
+        out.append(url)
+    return list(dict.fromkeys(out))
+
+
+def parse_pia_ticketinfo(page: str, url: str) -> list[Perf]:
+    t = re.search(r"<title>([\s\S]*?)</title>", page)
+    title = re.split(r"\s*\|\s*", strip_tags(t.group(1)))[0] if t else ""
+    title = re.sub(r"\s*(一般発売|先行.*|プレリザーブ.*)$", "", title)
+    out = []
+    for sec in page.split('class="Y15-regular-section"')[1:]:
+        dm = re.search(r"Y15-event-date[^>]*>([\s\S]*?)</dt>", sec)
+        tm = re.search(r"Y15-event-time[^>]*>([\s\S]*?)</dd>", sec)
+        pm = re.search(r"Y15-event-site-place[^>]*>([\s\S]*?)</p>", sec)
+        d = re.search(r"(\d{4})/(\d{1,2})/(\d{1,2})", strip_tags(dm.group(1)) if dm else "")
+        if not d:
+            continue
+        icons = [strip_tags(x) for x in re.findall(r'ticketSelect__icon[^"]*">([^<]*)<', sec)]
+        sts = [PIA_STATUS[i] for i in icons if i in PIA_STATUS]
+        if not sts:
+            continue
+        best = max(sts, key=RANK.get)
+        time_ = re.search(r"(\d{1,2}:\d{2})", strip_tags(tm.group(1)) if tm else "")
+        venue = re.sub(r"^会場[：:]\s*|\s*\([^)]*\)$", "", strip_tags(pm.group(1)) if pm else "")
+        out.append(Perf(title, dt.date(*map(int, d.groups())), time_.group(1) if time_ else "", venue, best, "ぴあ", url))
+    return out
+
+
+def collect_pia(f: bot.Fetcher, start: dt.date, days: int, extra: list[str], max_events: int) -> list[Perf]:
+    bundles = list(extra)
+    body = f.get("https://t.pia.jp/stage/musical/")
+    if body:
+        bundles += parse_pia_bundles(body.decode("utf-8", "replace"))
+    res: list[Perf] = []
+    for b in list(dict.fromkeys(bundles))[:max_events]:
+        ev = f.get(f"https://t.pia.jp/pia/event/event.do?eventBundleCd={b}")
+        if not ev:
+            continue
+        for u in parse_pia_event(ev.decode("utf-8", "replace"), start, days)[:6]:
+            body = f.get(u)
+            if body:
+                res += [x for x in parse_pia_ticketinfo(body.decode("utf-8", "replace"), u) if in_window(x.date, start, days)]
+    return res
+
+
+# ---------------------------------------------------------------- 劇団四季
+SHIKI_STATUS = {"sufficient": "avail", "seat": "avail", "unsoldSeat": "avail", "justRest": "few",
+                "wheelchair": "soldout", "soldOut": "soldout"}
+SHIKI_XHR = {"X-Requested-With": "XMLHttpRequest", "Accept": "application/json"}
+
+
+def parse_shiki_stages(data: dict, start: dt.date, days: int) -> list[dict]:
+    out, seen = [], set()
+    end_w = start + dt.timedelta(days=days)
+    for area in data.get("results", []):
+        for s in area.get("stages", []):
+            if s.get("geki_grp_code") == "9999":
+                continue  # 全国ツアーは別画面のため対象外
+            k = (s["enmoku_id"], s["geki_grp_code"])
+            if k in seen:
+                continue
+            fr, to = s.get("from") or "", s.get("to") or ""
+            if fr and to and (dt.datetime.strptime(to, "%Y%m%d").date() < start
+                              or dt.datetime.strptime(fr, "%Y%m%d").date() >= end_w):
+                continue
+            seen.add(k)
+            out.append(s)
+    return out
+
+
+def parse_shiki_calendar(data: dict, stage: dict) -> list[Perf]:
+    url = f"https://www.shiki.jp/stage_schedule/?aj=0&rid={stage['enmoku_id']}&ggc={stage['geki_grp_code']}"
+    venue = re.sub(r"（.*?）$", "", unicodedata.normalize("NFKC", stage.get("theater_name", "")))
+    out = []
+    for d in data.get("results", {}).get("calendar", []):
+        if d.get("suspend_flg") == "1":
+            continue
+        day = dt.datetime.strptime(d["koen_day"], "%Y%m%d").date()
+        for k in ("mor", "aft"):
+            p = d.get(k) or {}
+            if p.get("status") != "1":  # 0=公演なし 2=貸切
+                continue
+            st = SHIKI_STATUS.get(p.get("seat_rest", ""))
+            if st:
+                out.append(Perf("劇団四季『" + stage["koen_name"] + "』", day, p.get("time", ""), venue, st, "劇団四季", url))
+    return out
+
+
+def collect_shiki(f: bot.Fetcher, start: dt.date, days: int) -> list[Perf]:
+    body = f.get("https://www.shiki.jp/api_stage_list", headers=SHIKI_XHR)
+    if not body:
+        return []
+    stages = parse_shiki_stages(json.loads(body), start, days)
+    months = sorted({(start + dt.timedelta(days=i)).strftime("%Y%m") for i in range(days)})
+    res: list[Perf] = []
+    for s in stages:
+        for ym in months:
+            u = ("https://www.shiki.jp/api_stage_schedule/calendar?"
+                 f"repertoire_id={s['enmoku_id']}&geki_grp_code={s['geki_grp_code']}&target_ym={ym}")
+            b = f.get(u, headers=SHIKI_XHR)
+            if b:
+                try:
+                    res += [x for x in parse_shiki_calendar(json.loads(b), s) if in_window(x.date, start, days)]
+                except (json.JSONDecodeError, KeyError) as e:
+                    log(f"  [四季] 解析失敗 {u}: {e}")
+    return res
+
+
+# ---------------------------------------------------------------- 集約
+def aggregate(perfs: list[Perf], watch: list[str], always_sources: set[str]) -> list[Show]:
+    watch_keys = [show_key(w) for w in watch]
+    # 1) 照合キーの統合: 「ラ・カージュ・オ・フォール」と「…籠の中の道化たち」のように一方が他方を含めば同一作品
+    keys = sorted({show_key(p.title) for p in perfs if show_key(p.title)}, key=len)
+    canon: dict[str, str] = {}
+    for k in keys:
+        canon[k] = next((c for c in canon.values() if len(c) >= 4 and k.startswith(c)), k)
+    # 2) 主要作品の判定（どれか1つの取得元で該当すれば作品ごと採用）
+    major = {canon[show_key(p.title)] for p in perfs if show_key(p.title) and (
+        p.source in always_sources or any(w and (w in show_key(p.title) or show_key(p.title) in w) for w in watch_keys))}
+    shows: dict[str, Show] = {}
+    for p in perfs:
+        k0 = show_key(p.title)
+        if not k0 or canon[k0] not in major:
+            continue
+        k = canon[k0]
+        s = shows.setdefault(k, Show(k, display_title(p.title), p.venue, p.url))
+        cur = s.perfs.get((p.date, p.time))
+        if cur is None or RANK[p.status] > RANK[cur[0]]:
+            s.perfs[(p.date, p.time)] = (p.status, (cur[1] if cur else set()) | {p.source})
+        else:
+            cur[1].add(p.source)
+    return sorted(shows.values(), key=lambda s: (-sum(v[0] in ("avail", "few") for v in s.perfs.values()), s.title))
+
+
+# ---------------------------------------------------------------- 出力
+def day_marks(show: Show) -> list[tuple[dt.date, str]]:
+    by_day: dict[dt.date, list[str]] = {}
+    for (d, t), (st, _) in sorted(show.perfs.items()):
+        by_day.setdefault(d, []).append(MARK[st])
+    return [(d, "".join(v)) for d, v in sorted(by_day.items())]
+
+
+def build_post(shows: list[Show], start: dt.date, days: int, limit_weight: int | None, limit_chars: int | None,
+               url: str = "") -> str:
+    end = start + dt.timedelta(days=days - 1)
+    head = f"【ミュージカル販売状況 {start.month}/{start.day}〜{end.month}/{end.day}】"
+    foot = "○あり△わずか×なし（各プレイガイド・公式の取扱分）" + (f"\n{url}" if url else "")
+    lines: list[str] = []
+    for s in shows:
+        marks = [m for _, m in day_marks(s)]
+        if not any(c in "○△" for m in marks for c in m):
+            continue
+        ln = f"{s.title} " + " ".join(f"{d.day}{m}" for d, m in day_marks(s))
+        trial = "\n".join([head, *lines, ln, foot])
+        if (limit_weight and bot.x_weight(trial) > limit_weight) or (limit_chars and len(trial) > limit_chars):
+            continue
+        lines.append(ln)
+    return "\n".join([head, *lines, foot]) if lines else ""
+
+
+def render_html(shows: list[Show], start: dt.date, days: int, generated: dt.datetime) -> str:
+    dates = [start + dt.timedelta(days=i) for i in range(days)]
+    wd = "月火水木金土日"
+    th = "".join(f"<th>{d.month}/{d.day}<br>({wd[d.weekday()]})</th>" for d in dates)
+    rows = []
+    for s in shows:
+        cells = []
+        for d in dates:
+            ps = sorted((t, st, src) for (dd, t), (st, src) in s.perfs.items() if dd == d)
+            if not ps:
+                cells.append('<td class="none"></td>')
+                continue
+            inner = "<br>".join(f'<span class="{st}" title="{"・".join(sorted(src))}">{html.escape(t)} {MARK[st]}</span>'
+                                for t, st, src in ps)
+            cells.append(f"<td>{inner}</td>")
+        rows.append(f'<tr><th class="show"><a href="{html.escape(s.url)}" rel="nofollow">{html.escape(s.title)}</a>'
+                    f'<small>{html.escape(s.venue)}</small></th>{"".join(cells)}</tr>')
+    return f"""<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ミュージカル 向こう1週間の販売状況</title>
+<style>
+body{{font-family:system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;margin:16px;color:#1a1a1a}}
+h1{{font-size:1.2rem}} .note{{font-size:.8rem;color:#555}}
+.wrap{{overflow-x:auto}} table{{border-collapse:collapse;font-size:.85rem;min-width:760px}}
+th,td{{border:1px solid #ddd;padding:4px 6px;text-align:center;vertical-align:top;white-space:nowrap}}
+th.show{{text-align:left;position:sticky;left:0;background:#fff}} th.show small{{display:block;color:#777;font-weight:normal}}
+.avail{{color:#0a7d32;font-weight:bold}} .few{{color:#b26a00;font-weight:bold}} .soldout{{color:#b00020}}
+.closed,.before{{color:#888}} td.none{{background:#f6f6f6}}
+</style></head><body>
+<h1>ミュージカル 向こう1週間の販売状況</h1>
+<p class="note">○あり △残りわずか ×なし －販売終了（当日券は劇場へ） 前＝発売前　／ 更新: {generated:%Y-%m-%d %H:%M} JST</p>
+<div class="wrap"><table><tr><th>作品</th>{th}</tr>
+{chr(10).join(rows)}
+</table></div>
+<p class="note">e+・ローチケ・チケットぴあ・劇団四季公式の公開ページに表示された販売状況を集計したものです。
+各社の取扱分の状況で、劇場全体の残席を示すものではありません。同じ回で表示が異なる場合は「あり」側を採用しています。
+購入・最新状況は各公式ページでご確認ください。</p>
+</body></html>"""
+
+
+# ---------------------------------------------------------------- メイン
+def run(cfg: dict, dry_run: bool, offline_perfs: list[Perf] | None = None) -> dict:
+    tc = cfg["tickets"]
+    now = dt.datetime.now(JST)
+    start = now.date()
+    days = tc["days"]
+    if offline_perfs is not None:
+        perfs = offline_perfs
+    else:
+        f = bot.Fetcher(cfg["fetch"]["delay_sec"])
+        perfs = []
+        for name, fn in [
+            ("e+", lambda: collect_eplus(f, start, days, tc["eplus_max_pages"])),
+            ("ローチケ", lambda: collect_ltike(f, start, days, tc.get("ltike_mids", []), tc["max_events"], tc["ltike_max_orders"])),
+            ("ぴあ", lambda: collect_pia(f, start, days, tc.get("pia_bundles", []), tc["max_events"])),
+            ("劇団四季", lambda: collect_shiki(f, start, days)),
+        ]:
+            if not tc["sources"].get(name, True):
+                continue
+            try:
+                got = fn()
+                log(f"{name}: {len(got)}公演回")
+                perfs += got
+            except Exception as e:  # 1社の仕様変更で全体を止めない
+                log(f"{name}: 取得失敗 {e!r}")
+    watch = cfg["filter"]["watchlist"] + tc.get("extra_watch", [])
+    shows = aggregate(perfs, watch, set(tc.get("always_include_sources", [])))
+
+    out_dir = ROOT / "docs" / "tickets"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    (out_dir / "index.html").write_text(render_html(shows, start, days, now), "utf-8")
+    (out_dir / "latest.json").write_text(json.dumps({
+        "generated": now.isoformat(), "start": start.isoformat(), "days": days,
+        "shows": [{"title": s.title, "venue": s.venue, "url": s.url, "perfs": [
+            {"date": d.isoformat(), "time": t, "status": st, "sources": sorted(src)}
+            for (d, t), (st, src) in sorted(s.perfs.items())]} for s in shows]}, ensure_ascii=False, indent=1), "utf-8")
+
+    page_url = tc.get("page_url", "")
+    x_text = build_post(shows, start, days, 280, None, "")          # X は URL なし（料金対策）
+    b_text = build_post(shows, start, days, None, 300, "")
+    result = {"shows": len(shows), "perfs": len(perfs), "x_text": x_text, "bsky_text": b_text}
+    print("===== X =====\n" + x_text + f"\n(weight {bot.x_weight(x_text)}/280)")
+    print("===== Bluesky =====\n" + b_text)
+
+    post_today = now.weekday() in tc["post_weekdays"]
+    if not dry_run and post_today and x_text:
+        if cfg["x"]["enabled"] and tc.get("post_x", True):
+            st = bot.load_state()
+            month = now.strftime("%Y-%m")
+            if st["x_posts"].get(month, 0) < cfg["x"]["monthly_cap"]:
+                result["x_id"] = bot.post_to_x(x_text)
+                st["x_posts"][month] = st["x_posts"].get(month, 0) + 1
+                bot.save_state(st)
+        if cfg["bluesky"]["enabled"] and tc.get("post_bluesky", True):
+            facets = []
+            if page_url:
+                b_text = b_text + "\n一覧"
+                if len(b_text) <= 300:
+                    s = len(b_text.encode()) - len("一覧".encode())
+                    facets = [{"index": {"byteStart": s, "byteEnd": len(b_text.encode())},
+                               "features": [{"$type": "app.bsky.richtext.facet#link", "uri": page_url}]}]
+            result["bsky_uri"] = bot.post_to_bluesky(b_text, facets)
+    return result
+
+
+def main():
+    import argparse
+    ap = argparse.ArgumentParser(description="主要ミュージカル 向こう1週間の販売状況")
+    ap.add_argument("--config", default=str(ROOT / "config.toml"))
+    ap.add_argument("--dry-run", action="store_true")
+    a = ap.parse_args()
+    cfg = tomllib.loads(Path(a.config).read_text("utf-8"))
+    run(cfg, a.dry_run or os.environ.get("DRY_RUN", "1") == "1")
+
+
+if __name__ == "__main__":
+    main()

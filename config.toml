@@ -1,0 +1,124 @@
+# ===== ミュージカル・ニュース自動ダイジェスト 設定 =====
+
+[fetch]
+delay_sec = 2.0        # 同一サイトへのアクセス間隔（秒）
+window_hours = 30      # 何時間以内の記事を対象にするか（毎日1回実行なら30h程度）
+
+[post]
+header = "【{m}/{d} ミュージカル注目ニュース】"
+footer = "#ミュージカル"
+max_items = 5          # 1投稿に載せる最大件数（Xは280字に収まる分だけ）
+min_items = 2          # これ未満の日は投稿しない
+line_max_chars = 38    # 1行あたりの最大文字数
+
+[llm]
+# ANTHROPIC_API_KEY が設定されていれば要約に使用。未設定なら見出しをそのまま短縮
+model = "claude-haiku-5-5"
+
+[x]
+enabled = true
+include_url = false    # true だと X API の料金が 1投稿 $0.015 → $0.20 に上がる（2026年12月時点）
+monthly_cap = 31       # 誤動作時の課金暴走防止
+
+[bluesky]
+enabled = true         # 無料。各記事へのリンク付きで投稿
+
+# ---------- データ源 ----------
+# site を書くとトップページからRSSを自動検出。feeds を書くとそのURLを直接使う。
+# robots.txt で禁止されている場合は自動でスキップする。
+[[sources]]
+name = "ステージナタリー"
+site = "https://natalie.mu/stage"
+
+[[sources]]
+name = "エンタステージ"
+site = "https://enterstage.jp/"
+
+[[sources]]
+name = "SPICE"
+site = "https://spice.eplus.jp/"
+
+[[sources]]
+name = "ぴあ"
+site = "https://lp.p.pia.jp/"
+
+[[sources]]
+name = "演劇宣言"
+site = "https://engekisengen.com/"
+
+[[sources]]
+name = "劇団四季"
+site = "https://www.shiki.jp/"
+
+[[sources]]
+name = "東宝演劇"
+site = "https://www.tohostage.com/"
+
+[[sources]]
+name = "ホリプロステージ"
+site = "https://horipro-stage.jp/"
+
+[[sources]]
+name = "梅田芸術劇場"
+site = "https://www.umegei.com/"
+
+[[sources]]
+name = "宝塚歌劇"
+site = "https://kageki.hankyu.co.jp/"
+
+# ---------- 抽出条件 ----------
+[filter]
+allow_generic = true   # 作品・カンパニー名がなくても「ミュージカル」を含めば候補にする
+keywords = ["ミュージカル", "音楽劇", "musical"]
+watchlist = [
+  "ライオンキング", "アラジン", "美女と野獣", "アナと雪の女王", "リトルマーメイド",
+  "オペラ座の怪人", "キャッツ", "マンマ・ミーア", "ウィキッド", "コーラスライン",
+  "ノートルダムの鐘", "バック・トゥ・ザ・フューチャー", "ゴースト&レディ", "バケモノの子",
+  "レ・ミゼラブル", "ミス・サイゴン", "エリザベート", "モーツァルト!", "マリー・アントワネット",
+  "ジキル&ハイド", "ムーラン・ルージュ", "ディア・エヴァン・ハンセン", "DEAR EVAN HANSEN",
+  "キンキーブーツ", "千と千尋の神隠し", "ラ・カージュ・オ・フォール", "ファントム",
+  "SIX", "ハミルトン", "ウエスト・サイド・ストーリー", "メリー・ポピンズ", "サウンド・オブ・ミュージック",
+]
+companies = [
+  "劇団四季", "東宝", "ホリプロ", "梅田芸術劇場", "宝塚歌劇", "帝国劇場", "日生劇場",
+  "東急シアターオーブ", "シアタークリエ", "明治座", "東京建物 Brillia HALL",
+]
+# 見出しにこれを含む記事は自動投稿しない（訃報等を機械的に流さないため）
+exclude = ["訃報", "死去", "逝去", "亡くな", "プレゼント"]
+
+[categories]
+"上演決定" = ["上演決定", "日本初演", "新作", "再演", "来日", "ラインアップ", "ラインナップ"]
+"キャスト" = ["キャスト", "出演", "主演", "オーディション"]
+"開幕" = ["開幕", "初日", "ゲネプロ", "公演レポート", "千秋楽"]
+"チケット" = ["チケット", "一般発売", "先行", "抽選"]
+"中止・変更" = ["中止", "休演", "延期", "変更"]
+
+[category_weight]
+"上演決定" = 3
+"キャスト" = 2
+"開幕" = 1
+"チケット" = 1
+"中止・変更" = 2
+
+# ===== 販売状況（向こう1週間のあり／わずか／なし） =====
+[tickets]
+days = 7
+post_weekdays = [0, 3]        # 投稿する曜日（0=月 … 6=日）。一覧ページは毎日更新
+post_x = true
+post_bluesky = true
+page_url = ""                 # GitHub Pages の一覧URL（例 https://ユーザー名.github.io/musical-bot/tickets/）。Bluesky投稿にリンク
+eplus_max_pages = 4           # e+ ミュージカル一覧を何ページまで見るか（1ページ50公演回、1週間≒1〜2ページ）
+max_events = 25               # ローチケ・ぴあで見る作品数の上限
+ltike_max_orders = 6          # ローチケ1作品あたりの購入前ページ数の上限
+# ローチケ・ぴあの「ミュージカル」特集ページに載る作品と劇団四季は全作品を対象。
+# e+ だけに載る作品は watchlist（上の [filter]）と extra_watch に一致するものだけ対象。
+always_include_sources = ["ローチケ", "ぴあ", "劇団四季"]
+extra_watch = []
+ltike_mids = []               # 特集ページにない作品を追加: ローチケ作品ページURLの mid=数字
+pia_bundles = []              # 同上: ぴあ作品ページURLの eventBundleCd=b数字
+
+[tickets.sources]
+"e+" = true
+"ローチケ" = true
+"ぴあ" = true
+"劇団四季" = true
