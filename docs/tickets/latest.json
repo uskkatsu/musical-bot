@@ -1,0 +1,666 @@
+{
+ "generated": "2026-12-20T08:52:57.252263+09:00",
+ "start": "2026-12-20",
+ "days": 7,
+ "shows": [
+  {
+   "title": "ブロードウェイ クリスマス・ワンダーランド2026",
+   "venue": "東急シアターオーブ",
+   "url": "https://eplus.jp/sf/detail/1993720001-P0030023P021008",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "12:00",
+     "status": "avail",
+     "sources": [
+      "e+",
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "16:00",
+     "status": "avail",
+     "sources": [
+      "e+",
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "14:00",
+     "status": "avail",
+     "sources": [
+      "e+",
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "14:00",
+     "status": "avail",
+     "sources": [
+      "e+",
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "18:30",
+     "status": "avail",
+     "sources": [
+      "e+",
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "14:00",
+     "status": "avail",
+     "sources": [
+      "e+",
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "18:30",
+     "status": "avail",
+     "sources": [
+      "e+",
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "12:00",
+     "status": "avail",
+     "sources": [
+      "e+",
+      "ぴあ"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ロボット・イン・ザ・ガーデン",
+   "venue": "自由劇場",
+   "url": "https://t.pia.jp/pia/ticketInformation.do?eventCd=2626440&rlsCd=001",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "13:00",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "18:30",
+     "status": "avail",
+     "sources": [
+      "ぴあ",
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "13:30",
+     "status": "few",
+     "sources": [
+      "ぴあ",
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "13:30",
+     "status": "few",
+     "sources": [
+      "ぴあ",
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "13:30",
+     "status": "avail",
+     "sources": [
+      "ぴあ",
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "13:00",
+     "status": "avail",
+     "sources": [
+      "ぴあ",
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "17:30",
+     "status": "avail",
+     "sources": [
+      "ぴあ",
+      "劇団四季"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "オペラ座の怪人",
+   "venue": "MTG名古屋四季劇場",
+   "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0019&ggc=0977",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "18:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "13:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "13:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "13:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "17:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ライオンキング",
+   "venue": "有明四季劇場",
+   "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0057&ggc=4026",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "13:00",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "13:30",
+     "status": "avail",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "13:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "13:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "13:00",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "リトルマーメイド",
+   "venue": "舞浜アンフィシアター",
+   "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0073&ggc=1573",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "12:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "17:00",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "12:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "12:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "12:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "12:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "17:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "星影の人",
+   "venue": "富士市文化会館ロゼシアター 大ホール",
+   "url": "https://t.pia.jp/pia/ticketInformation.do?eventCd=2619608&rlsCd=001",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "12:30",
+     "status": "avail",
+     "sources": [
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "14:00",
+     "status": "avail",
+     "sources": [
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "12:30",
+     "status": "avail",
+     "sources": [
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "17:30",
+     "status": "avail",
+     "sources": [
+      "ぴあ"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "アラジン",
+   "venue": "電通四季劇場[海](汐留)",
+   "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0077&ggc=0905",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "18:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "13:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "13:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "13:00",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "17:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ever after",
+   "venue": "シアタークリエ",
+   "url": "https://t.pia.jp/pia/ticketInformation.do?eventCd=2639712&rlsCd=001",
+   "perfs": [
+    {
+     "date": "2026-12-24",
+     "time": "13:00",
+     "status": "avail",
+     "sources": [
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "18:00",
+     "status": "avail",
+     "sources": [
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "18:00",
+     "status": "soldout",
+     "sources": [
+      "ぴあ"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ノートルダムの鐘",
+   "venue": "大阪四季劇場",
+   "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0079&ggc=0921",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "18:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "13:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "13:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "13:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "17:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "バック・トゥ・ザ・フューチャー",
+   "venue": "ＳＭＢＣグループ ミュージカルシアター ＪＲ東日本四季劇場［秋］",
+   "url": "https://t.pia.jp/pia/ticketInformation.do?eventCd=2541294&rlsCd=004",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "18:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "13:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "13:30",
+     "status": "avail",
+     "sources": [
+      "ぴあ",
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "13:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "17:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "アナと雪の女王",
+   "venue": "JR東日本四季劇場[春](浜松町・竹芝)",
+   "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0084&ggc=4023",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "12:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "18:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "13:00",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "12:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "17:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ラ・カージュ・オ・フォール",
+   "venue": "日生劇場",
+   "url": "https://eplus.jp/sf/detail/0231790008-P0030039P021002",
+   "perfs": [
+    {
+     "date": "2026-12-23",
+     "time": "18:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
+  }
+ ]
+}
