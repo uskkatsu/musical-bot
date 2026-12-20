@@ -36,6 +36,10 @@ h1{font-size:20px;margin:0 0 4px}
 .b.month{-webkit-mask:linear-gradient(90deg,transparent 0,#000 12px,#000 calc(100% - 12px),transparent);mask:linear-gradient(90deg,transparent 0,#000 12px,#000 calc(100% - 12px),transparent);padding:0 12px}
 .b.season{background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.28) 0 6px,transparent 6px 12px)!important}
 .b.nm{background:var(--nonmus)!important;color:#4a453e}
+.b.sel{outline:3px solid #f2b705;outline-offset:1px;z-index:3}
+.chip{display:none;margin:10px 24px 0;padding:8px 12px;background:#fff6d6;border:1px solid #f2d27a;border-radius:8px;font-size:13px}
+.chip a{color:var(--toho);margin-left:10px}
+.chip button{margin-left:10px;font-size:12px;cursor:pointer}
 .today{position:absolute;top:0;bottom:0;width:2px;background:var(--today);z-index:4;pointer-events:none}
 .more{margin:14px 24px;padding:8px 14px;border:1px solid #cfc7ba;background:#fff;border-radius:6px;cursor:pointer;font-size:13px}
 #tip{position:fixed;z-index:20;pointer-events:none;background:#1d1b18;color:#fff;font-size:12px;padding:8px 10px;border-radius:6px;max-width:320px;display:none;line-height:1.6}
@@ -46,7 +50,7 @@ footer{padding:0 24px 30px;color:var(--sub);font-size:11.5px}
 <body>
 <header>
   <h1>俳優別 出演予定</h1>
-  <p class="lead">主要劇場の上演作品の出演者（e+の作品ページ・劇場公式の出演者欄）から、俳優ごとに今後の出演作を並べています。宝塚歌劇・劇団四季は対象外。バーにカーソルで詳細、クリックで作品ページ。</p>
+  <p class="lead">主要劇場の上演作品の出演者（e+の作品ページ・劇場公式の出演者欄）から、俳優ごとに今後の出演作を並べています。宝塚歌劇・劇団四季は対象外。バーにカーソルで詳細、バーをクリック（タップ）するとその作品の出演者だけを並べます。</p>
   <p class="nav"><a href="../schedule/">→ 劇場別スケジュール</a><a href="../tickets/">→ 向こう1週間の販売状況</a></p>
 </header>
 <div class="bar-ctl">
@@ -58,6 +62,7 @@ footer{padding:0 24px 30px;color:var(--sub);font-size:11.5px}
   <span><span class="sw" style="background:var(--nonmus)"></span>ミュージカル以外</span>
   <span class="count" id="count"></span>
 </div>
+<div class="chip" id="chip"></div>
 <div class="wrap"><div class="chart" id="chart"></div></div>
 <button class="more" id="more">さらに表示</button>
 <div id="tip"></div>
@@ -77,6 +82,8 @@ function axis(){const a = document.createElement("div"); a.className = "axis";
       `<div class="yr">${(i===0||m.getMonth()===0)?m.getFullYear()+"年":""}</div><div class="mo">${m.getMonth()+1}月</div></div>`).join("") + `</div>`;
   return a;}
 function shortTitle(t){const m = t.match(/[『「“〈《]([^』」”〉》]+)/); return (m ? m[1] : t.replace(/^(ミュージカル|舞台|音楽劇)\s*/,"")).trim();}
+function showKey(t){return shortTitle(t).normalize("NFKC").replace(/[\s・･!！?？:：\-—~～&＆'’]/g,"").toLowerCase();}
+let sel = null;   // {key, title, url}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
 function row(a){
   const r = document.createElement("div"); r.className = "row";
@@ -90,30 +97,43 @@ function row(a){
     months.map((m,i)=>`<div class="gridline${m.getMonth()===0?" yr":""}" style="left:${i*MONTH_W}px"></div>`).join("") +
     `<div class="today" style="left:${x(DATA.today)}px"></div>`;
   items.forEach((it,i)=>{const run = it.run; const col = run.co==="toho" ? "var(--toho)" : "var(--other)";
-    const cls = ["b", run.p==="month"?"month":"", run.p==="season"?"season":"", run.genre!=="ミュージカル"?"nm":""].join(" ");
+    const cls = ["b", run.p==="month"?"month":"", run.p==="season"?"season":"", run.genre!=="ミュージカル"?"nm":"",
+      sel && showKey(run.title)===sel.key ? "sel" : ""].join(" ");
     html += `<div class="${cls}" data-i="${i}" style="left:${it.l}px;width:${it.w}px;top:${4+it.lane*24}px;background:${col}">${esc(shortTitle(run.title))}</div>`;});
   html += `</div>`; r.innerHTML = html;
   r.querySelectorAll(".b").forEach(b=>{const run = items[+b.dataset.i].run;
     b.onmousemove = e=>{tip.style.display="block"; tip.style.left=Math.min(e.clientX+14, innerWidth-330)+"px"; tip.style.top=(e.clientY+14)+"px";
-      tip.innerHTML = `<b>${esc(run.title)}</b><br>${esc(run.t)}<br><span class="p">${run.from.replaceAll("-","/")}〜${run.to.replaceAll("-","/")}${run.p!=="day"?"（"+(run.p==="month"?"月まで発表":"季節のみ発表")+"）":""}<br>${esc(run.genre)}</span>`;};
+      tip.innerHTML = `<b>${esc(run.title)}</b><br>${esc(run.t)}<br><span class="p">${run.from.replaceAll("-","/")}〜${run.to.replaceAll("-","/")}${run.p!=="day"?"（"+(run.p==="month"?"月まで発表":"季節のみ発表")+"）":""}<br>${esc(run.genre)}</span><br>クリックでこの作品の出演者を並べる`;};
     b.onmouseleave = ()=>tip.style.display="none";
-    b.onclick = ()=>{ if(run.url) open(run.url, "_blank", "noopener"); };});
+    b.onclick = ()=>{ tip.style.display="none"; selectShow(run); };});
   return r;}
 let list = [], shown = 0;
 function apply(){
   const q = document.getElementById("q").value.replace(/\s+/g,"").normalize("NFKC");
   const mus = document.getElementById("mus").checked, s = document.getElementById("sort").value;
-  list = DATA.actors.filter(a=>(!mus || a.musical) && (!q || a.name.includes(q)));
+  list = sel ? DATA.actors.filter(a=>a.runs.some(r=>showKey(r.title)===sel.key))
+             : DATA.actors.filter(a=>(!mus || a.musical) && (!q || a.name.includes(q)));
+  const chip = document.getElementById("chip");
+  if (sel) { chip.style.display = "block";
+    chip.innerHTML = `『${esc(sel.title)}』の出演者 ${list.length}人を表示中` + (sel.url ? `<a href="${esc(sel.url)}" target="_blank" rel="noopener">作品ページを開く</a>` : "") +
+      `<button id="clr">解除して全員に戻す</button>`;
+    document.getElementById("clr").onclick = ()=>{ sel = null; history.replaceState(null, "", location.pathname); apply(); };
+  } else chip.style.display = "none";
   if (s==="name") list.sort((a,b)=>a.name.localeCompare(b.name,"ja"));
   else if (s==="next") list.sort((a,b)=>a.runs[0].from.localeCompare(b.runs[0].from) || b.n1y-a.n1y);
   else list.sort((a,b)=>b.n1y-a.n1y || a.name.localeCompare(b.name,"ja"));
   chart.innerHTML = ""; chart.appendChild(axis()); shown = 0; more();
   document.getElementById("count").textContent = `${list.length}人`;}
+function selectShow(run){ sel = {key: showKey(run.title), title: shortTitle(run.title), url: run.url};
+  history.replaceState(null, "", "#show=" + encodeURIComponent(sel.title)); apply(); window.scrollTo({top: 0, behavior: "smooth"}); }
 function more(){ list.slice(shown, shown+PAGE).forEach(a=>chart.appendChild(row(a))); shown += PAGE;
   document.getElementById("more").style.display = shown < list.length ? "" : "none";}
 document.getElementById("q").oninput = apply; document.getElementById("mus").onchange = apply; document.getElementById("sort").onchange = apply;
 document.getElementById("more").onclick = more;
-const h = decodeURIComponent(location.hash.slice(1)); if (h) document.getElementById("q").value = h;
+const h = decodeURIComponent(location.hash.slice(1));
+if (h.startsWith("show=")) { const t = h.slice(5); const k = showKey(t);
+  const r = DATA.actors.flatMap(a=>a.runs).find(r=>showKey(r.title)===k); sel = {key: k, title: t, url: r ? r.url : ""}; }
+else if (h) document.getElementById("q").value = h;
 document.getElementById("foot").textContent = `更新: ${DATA.generated.replace("T"," ").slice(0,16)} JST ／ 出演者は取得元に載っている表記のまま集計しています（同一人物の表記揺れは統合しきれていない場合があります）。`;
 apply();
 </script>
