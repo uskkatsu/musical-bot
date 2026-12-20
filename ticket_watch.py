@@ -102,6 +102,15 @@ def in_window(d: dt.date, start: dt.date, days: int) -> bool:
 EPLUS_STATUS = {"accepting": "avail", "end": "soldout", "before": "before"}
 
 
+EPLUS_TEXT = {"受付中": "avail", "予定枚数終了": "soldout", "受付終了": "closed", "受付前": "before", "発売前": "before"}
+
+
+def eplus_status(cls: str, text: str) -> str:
+    """表示文言を優先（クラスが accepting のまま「予定枚数終了」と表示される例がある）。"""
+    t = (text or "").strip()
+    return next((v for k, v in EPLUS_TEXT.items() if k in t), EPLUS_STATUS[cls])
+
+
 def parse_eplus_list(page: str, require_venue: bool = True, keep_lottery: bool = False) -> list[Perf]:
     out = []
     for m in re.finditer(r'<a class="ticket-item[^"]*" href="([^"]+)">([\s\S]*?)</a>', page):
@@ -109,7 +118,7 @@ def parse_eplus_list(page: str, require_venue: bool = True, keep_lottery: bool =
         g = lambda cls: (re.search(rf'class="{cls}"[^>]*>([\s\S]*?)</(?:span|p|div|h3)>', body) or [None, ""])[1]
         yyyy = strip_tags(g("ticket-item__yyyy")).rstrip("/")
         mmdd = re.match(r"(\d+)/(\d+)", strip_tags(g("ticket-item__mmdd")))
-        st = re.search(r"ticket-status__item--(accepting|end|before)", body)
+        st = re.search(r"ticket-status__item--(accepting|end|before)[^>]*>([^<]*)<", body)
         title_raw = re.search(r'<h3 class="ticket-item__title">([\s\S]*?)</h3>', body)
         if not (yyyy and mmdd and st and title_raw):
             continue
@@ -122,7 +131,7 @@ def parse_eplus_list(page: str, require_venue: bool = True, keep_lottery: bool =
             continue  # 配信（Streaming+）は会場なし
         tm = re.search(r"開演[：:]\s*(\d{1,2}:\d{2})", body)
         out.append(Perf(title, dt.date(int(yyyy), int(mmdd.group(1)), int(mmdd.group(2))),
-                        tm.group(1) if tm else "", re.sub(r"（[^）]*）$", "", venue), EPLUS_STATUS[st.group(1)],
+                        tm.group(1) if tm else "", re.sub(r"（[^）]*）$", "", venue), eplus_status(st.group(1), st.group(2)),
                         "e+", urllib.parse.urljoin("https://eplus.jp", html.unescape(href))))
     return out
 
@@ -369,7 +378,7 @@ def load_week_from_schedule(cfg: dict, start: dt.date, days: int) -> tuple[list[
     if sch_p.exists():
         sch = json.loads(sch_p.read_text("utf-8"))
         skip = tuple(x.lower() for x in cfg["tickets"].get("exclude_titles", []))
-        runs = [r for r in sch["runs"] if r["p"] != "closed" and r["genre"] not in ("コンサート", "演芸")
+        runs = [r for r in sch["runs"] if r["p"] != "closed" and r["genre"] not in ("コンサート", "演芸", "スポーツ・イベント")
                 and not any(x in unicodedata.normalize("NFKC", r["title"]).lower() for x in skip)
                 and dt.date.fromisoformat(r["from"]) < end and dt.date.fromisoformat(r["to"]) >= start]
     order = [t["name"] for t in cfg["schedule"]["theaters"]]

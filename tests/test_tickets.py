@@ -63,6 +63,13 @@ class Parsers(unittest.TestCase):
         self.assertNotIn(21, [d for d, _ in got])          # 休演
 
 
+class EplusStatus(unittest.TestCase):
+    def test_text_wins(self):
+        self.assertEqual(tw.eplus_status("accepting", "予定枚数終了"), "soldout")
+        self.assertEqual(tw.eplus_status("end", "受付終了"), "closed")
+        self.assertEqual(tw.eplus_status("accepting", "受付中"), "avail")
+
+
 class Aggregate(unittest.TestCase):
     def perfs(self):
         lt = tw.parse_ltike_order(rd("ltike_order.html"), "https://l-tike.com/x")

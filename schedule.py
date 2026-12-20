@@ -267,12 +267,22 @@ def parse_shochiku(page: str, index: TheaterIndex, today: dt.date) -> list[Run]:
 # ---------------------------------------------------------------- 劇場公式サイト
 def split_cast(text: str) -> list[str]:
     """出演者欄を名前に分ける。区切りは ／ 、 , 全角空白 と2つ以上の空白。
-    半角空白1つは「彩凪 翔」のように名前の中の空白として詰める。中黒は外国名に使うので区切らない。"""
+    それらの区切りが無い行は半角空白でも区切り、1文字だけの断片は前の名前に戻す（「佐藤 大」）。
+    中黒は外国名に使うので区切らない。"""
     t = re.sub(r"^.*?(出\s*演|主な出演者)\s*[］\]:：]*\s*", "", text)
     t = re.sub(r"[<＜][^>＞]*[>＞]", "／", t)
-    t = re.sub(r"(ほか|他$|（.*?）|\(.*?\)).*$", "", t)
-    parts = re.split(r"[／/、,，　]|\s{2,}", t)
-    names = [re.sub(r"\s+", "", nfkc(x)) for x in parts]
+    t = re.sub(r"（[^）]*）|\([^)]*\)", "", t)
+    t = re.sub(r"\s*(ほか|他)\s*$|\s*(ほか|他)[\s／/、,].*$", "", t)
+    if re.search(r"[／/、,，　]|\s{2,}", t):
+        parts = re.split(r"[／/、,，　]|\s{2,}", t)
+        names = [re.sub(r"\s+", "", nfkc(x)) for x in parts]
+    else:
+        names = []
+        for x in nfkc(t).split():
+            if len(x) == 1 and names:
+                names[-1] += x
+            else:
+                names.append(x)
     return [n for n in names if 2 <= len(n) <= 15]
 
 
@@ -579,6 +589,77 @@ def merge(runs: list[Run]) -> list[Run]:
     return out
 
 
+# ---------------------------------------------------------------- e+ 作品ページ（ジャンル・出演者）
+RE_EPLUS_ID = re.compile(r"eplus\.jp/sf/detail/(\d{10})")
+
+
+def parse_eplus_detail(page: str) -> dict:
+    crumbs = re.findall(r'breadcrumb-list__trigger" href="([^"]+)"[^>]*><span[^>]*>([^<]*)</span>', page)
+    path = "/".join(htmlmod.unescape(n) for h, n in crumbs[1:-1])          # TOP と作品名を除く
+    hrefs = [h for h, n in crumbs[1:-1]]
+    cast = []
+    m = re.search(r"<dt>\s*出演\s*</dt>\s*<dd>([\s\S]*?)</dd>", page)
+    if m:
+        body = re.split(r"<br\s*/?>\s*<br\s*/?>\s*(?:CREATIVES|STAFF|スタッフ|作[・･]?演出|原作|脚本)", m.group(1))[0]
+        for line in re.split(r"<br\s*/?>", body):
+            line = htmlmod.unescape(re.sub(r"<[^>]+>", "", line)).strip()
+            if not line or re.match(r"^(CREATIVES|STAFF|スタッフ|作|演出|脚本|原作|音楽|振付|翻訳|訳詞)[\s:：]", line):
+                if line.startswith(("CREATIVES", "STAFF", "スタッフ")):
+                    break
+                continue
+            line = re.sub(r"^[^:：]{1,20}[:：]", "", line)                     # 「役:名前」
+            for n in split_cast("出演:" + line):
+                n = re.sub(r"\(.*?\)$", "", n)
+                if n not in cast:
+                    cast.append(n)
+    return {"genre_path": path, "hrefs": hrefs, "cast": cast}
+
+
+def genre_from_eplus(d: dict) -> str:
+    h = " ".join(d.get("hrefs", []))
+    p = d.get("genre_path", "")
+    if "ミュージカル" in p or "/musical" in h:
+        return MUSICAL
+    if "/sf/music" in h or "/sf/classic" in h:
+        return "コンサート"
+    if "/sf/sports" in h or "/sf/event" in h:
+        return "スポーツ・イベント"
+    if "お笑い" in p and "演劇" not in p.split("/")[-1]:
+        return ""
+    if "歌舞伎" in p or "伝統芸能" in p:
+        return "歌舞伎"
+    return ""
+
+
+def enrich_from_eplus(f: bot.Fetcher, runs: list[Run], today: dt.date, max_fetch: int) -> int:
+    cache_p = ROOT / "state" / "eplus_detail.json"
+    cache = json.loads(cache_p.read_text("utf-8")) if cache_p.exists() else {}
+    fetched = 0
+    for r in runs:
+        m = RE_EPLUS_ID.search(r.url or "")
+        if not m:
+            continue
+        k = m.group(1)
+        c = cache.get(k)
+        if (not c or (today - dt.date.fromisoformat(c["date"])).days > 7) and fetched < max_fetch:
+            body = f.get(f"https://eplus.jp/sf/detail/{k}")
+            fetched += 1
+            if body:
+                c = {"date": today.isoformat(), **parse_eplus_detail(body.decode("utf-8", "replace"))}
+                cache[k] = c
+        if not c:
+            continue
+        g = genre_from_eplus(c)
+        if g and (not r.genre or r.genre == "演劇・その他"):
+            r.genre = g
+        for n in c.get("cast", []):
+            if n not in r.cast:
+                r.cast.append(n)
+    cache_p.parent.mkdir(exist_ok=True)
+    cache_p.write_text(json.dumps(cache, ensure_ascii=False), "utf-8")
+    return fetched
+
+
 def classify_all(runs: list[Run], musical_keys: set[str], watch: list[str]) -> list[Run]:
     wk = [tw.show_key(w) for w in watch]
     for r in runs:
@@ -723,6 +804,8 @@ def run(cfg: dict) -> dict:
     cache_path.parent.mkdir(exist_ok=True)
     cache_path.write_text(json.dumps(cache, ensure_ascii=False), "utf-8")
 
+    n = enrich_from_eplus(f, runs, today, sc.get("eplus_detail_max_fetch", 150))
+    log(f"e+ 作品ページ（ジャンル・出演者）: 新規取得 {n}件")
     runs = classify_all(runs, musical_keys, cfg["filter"]["watchlist"])
     data = build(cfg, merge(runs), today, now, failed)
     out = ROOT / "docs" / "schedule"

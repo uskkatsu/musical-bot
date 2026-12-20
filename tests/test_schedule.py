@@ -141,6 +141,20 @@ class Sources(unittest.TestCase):
                 if t.get("official_spec", {}).get(k):
                     re.compile(t["official_spec"][k])
 
+    def test_eplus_detail(self):
+        page = ('<a class="breadcrumb-list__trigger" href="/" itemprop="item"><span class="breadcrumb-list__name">TOP</span></a>'
+                '<a class="breadcrumb-list__trigger" href="/sf/play" itemprop="item"><span class="breadcrumb-list__name">演劇･舞台･お笑い</span></a>'
+                '<a class="breadcrumb-list__trigger" href="/sf/play/musical" itemprop="item"><span class="breadcrumb-list__name">ミュージカル</span></a>'
+                '<a class="breadcrumb-list__trigger" href="/sf/detail/0231790008" itemprop="item"><span class="breadcrumb-list__name">作品</span></a>'
+                '<dl><dt>出演</dt><dd>ジョルジュ:佐藤隆紀(LE VELVETS)<br>ザザことアルバン:石丸幹二<br><br>アンヌ:潤花 ほか<br><br>CREATIVES<br>演出 山田和也</dd>')
+        d = sc.parse_eplus_detail(page)
+        self.assertEqual(d["cast"], ["佐藤隆紀", "石丸幹二", "潤花"])
+        self.assertEqual(sc.genre_from_eplus(d), "ミュージカル")
+        self.assertEqual(sc.genre_from_eplus({"genre_path": "音楽", "hrefs": ["/sf/music"]}), "コンサート")
+
+    def test_split_cast_spaces(self):
+        self.assertEqual(sc.split_cast("出演 貫地谷しほり 増子倭文江 佐藤 大"), ["貫地谷しほり", "増子倭文江", "佐藤大"])
+
     def test_classify(self):
         c = lambda t, keys=set(): sc.classify(t, keys, [tw.show_key(w) for w in CFG["filter"]["watchlist"]])
         self.assertEqual(c("ミュージカル『RRR』"), "ミュージカル")
