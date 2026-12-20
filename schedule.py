@@ -213,7 +213,12 @@ def merge(runs: list[Run]) -> list[Run]:
             for g in groups:
                 gk = tw.show_key(g[0].title)
                 near = abs((r.start - g[0].start).days) < 200
-                if k and gk and (k.startswith(gk) or gk.startswith(k)) and len(min(k, gk, key=len)) >= 3 and near:
+                same_name = k and gk and (k.startswith(gk) or gk.startswith(k)) and len(min(k, gk, key=len)) >= 3
+                # 名前の表記が違っても、同じ劇場で期間がほぼ一致すれば同一公演
+                inter = (min(r.end, g[0].end) - max(r.start, g[0].start)).days + 1
+                union = (max(r.end, g[0].end) - min(r.start, g[0].start)).days + 1
+                same_dates = r.precision == g[0].precision == "day" and inter > 0 and inter / union >= 0.8
+                if (same_name and near) or same_dates:
                     g.append(r)
                     break
             else:

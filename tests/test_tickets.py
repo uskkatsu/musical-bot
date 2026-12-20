@@ -88,6 +88,10 @@ class Aggregate(unittest.TestCase):
         k = tw.show_key
         self.assertEqual(k("劇団四季『ライオンキング』"), k("劇団四季『ライオンキング　東京』"))
         self.assertEqual(k("ミュージカル「ミス･サイゴン」 静岡公演"), k("ミュージカル『ミス・サイゴン』"))
+        self.assertEqual(k("Naoto Kaiho Concert “ever after”"), k("Naoto Kaiho Concert『ever after』"))
+        self.assertEqual(tw.display_title("ニューイヤー・ミュージカル・コンサート 2027"), "ニューイヤー・ミュージカル・コンサート 2027")
+        self.assertEqual(tw.display_title("MJ ザ・マイケル・ジャクソン・ミュージカル"), "MJ ザ・マイケル・ジャクソン・ミュージカル")
+        self.assertEqual(tw.display_title("ミュージカル 南くんの恋人"), "南くんの恋人")
 
     def test_posts_fit(self):
         shows = tw.aggregate(self.perfs() * 1, CFG["filter"]["watchlist"] + ["ミー&マイガール"], {"ローチケ", "劇団四季"})

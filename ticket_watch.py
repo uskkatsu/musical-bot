@@ -65,10 +65,14 @@ def strip_tags(s: str) -> str:
 REGION = r"(東京|大阪|名古屋|横浜|福岡|京都|札幌|仙台|広島|舞浜|全国|静岡|兵庫|愛知|神戸)"
 
 
+OPEN, CLOSE = "『「“〈《", "』」”〉》"
+RE_BRACKET = re.compile(r"[『「“〈《](.+?)[』」”〉》]")
+
+
 def show_key(title: str) -> str:
     """取得元ごとに表記が違う作品名をそろえる照合キー。"""
     t = unicodedata.normalize("NFKC", title)
-    m = re.search(r"[『「](.+?)[』」]", t)
+    m = RE_BRACKET.search(t)
     if m:
         t = m.group(1)
     t = re.sub(r"<[^>]*>|＜[^＞]*＞|【[^】]*】|\([^)]*\)|（[^）]*）", "", t)
@@ -78,9 +82,14 @@ def show_key(title: str) -> str:
 
 
 def display_title(title: str) -> str:
-    t = unicodedata.normalize("NFKC", title)
-    m = re.search(r"[『「](.+?)[』」]", t)
-    t = m.group(1) if m else re.sub(r"<[^>]*>|劇団四季|ミュージカル", "", t)
+    t = unicodedata.normalize("NFKC", title).strip()
+    m = RE_BRACKET.search(t)
+    if m:
+        t = m.group(1)
+    else:
+        t = re.sub(r"<[^>]*>", "", t)
+        t = re.sub(r"^(劇団四季\s*)?(ブロードウェイ)?ミュージカル\s+", lambda x: x.group(2) or "", t)
+        t = t.replace("劇団四季", "").strip()
     t = re.sub(r"\s" + REGION + r"(公演)?$", "", t.strip())
     return t.replace("･", "・").strip()
 
