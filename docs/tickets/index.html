@@ -4,9 +4,10 @@
 <style>
 body{font-family:system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;margin:16px;color:#1a1a1a}
 h1{font-size:1.2rem} .note{font-size:.8rem;color:#555}
-.wrap{overflow-x:auto} table{border-collapse:collapse;font-size:.85rem;min-width:760px}
+.wrap{overflow:visible} table{border-collapse:collapse;font-size:.85rem;min-width:760px}
 th,td{border:1px solid #ddd;padding:4px 6px;text-align:center;vertical-align:top;white-space:nowrap}
-th.show{text-align:left;position:sticky;left:0;background:#fff} th.show small{display:block;color:#777;font-weight:normal}
+th.show{text-align:left;position:sticky;left:0;background:#fff;z-index:2}
+tr:first-child th{position:sticky;top:0;background:#f7f5f1;z-index:3} tr:first-child th:first-child{left:0;z-index:4} th.show small{display:block;color:#777;font-weight:normal}
 .avail{color:#0a7d32;font-weight:bold} .few{color:#b26a00;font-weight:bold} .soldout{color:#b00020}
 .closed,.before{color:#888} td.none{background:#f6f6f6} td.unk{color:#777;background:#fafafa;text-align:left} .g{color:#8a7f70}
 .brand{display:inline-block;background:#c8102e;color:#fff;font-weight:800;letter-spacing:.12em;padding:0 8px;margin-right:6px;border-radius:3px}

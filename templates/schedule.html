@@ -26,7 +26,7 @@ h1{font-size:20px;margin:0 0 4px;letter-spacing:.02em}
 .dot{width:10px;height:10px;border-radius:50%;display:inline-block}
 .ctl{margin-left:auto;display:flex;gap:12px}
 .ctl label{cursor:pointer;color:var(--ink)}
-.wrap{overflow-x:auto}
+.wrap{overflow:visible}   /* ページ全体でスクロールさせ、月（上）と名前（左）を固定する */
 .chart{position:relative;padding:0 24px 40px}
 .axis{display:flex;position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 .axis .yr{font-size:11px;color:var(--sub);padding-top:8px;height:24px}
@@ -64,6 +64,11 @@ footer{padding:0 24px 30px;color:var(--sub);font-size:11.5px}
   .lab .name{font-size:12px;line-height:1.35}
 }
 .brand{display:inline-block;background:#c8102e;color:#fff;font-weight:800;letter-spacing:.12em;padding:0 8px;margin-right:6px;border-radius:3px}
+.axis{position:sticky;top:0;z-index:6}
+.axis>div:first-child{position:sticky;left:0;z-index:7;background:var(--bg)}
+.lab{position:sticky;left:0;z-index:4;background:var(--bg);box-shadow:1px 0 0 var(--line)}
+.row:hover .lab{background:#f4f1ea}
+.region{position:sticky;left:0;z-index:4;background:var(--bg)}
 </style>
 </head>
 <body>
