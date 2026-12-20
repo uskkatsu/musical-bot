@@ -339,7 +339,11 @@ def collect_eplus_venue(f: bot.Fetcher, venue_id: int, max_pages: int) -> list[t
             if p == 1:
                 return None
             break
-        got = tw.parse_eplus_list(body.decode("utf-8", "replace"), require_venue=False, keep_lottery=True)
+        page = body.decode("utf-8", "replace")
+        got = tw.parse_eplus_list(page, require_venue=False, keep_lottery=True)
+        buyable = {x.url for x in tw.parse_eplus_list(page, require_venue=False, keep_lottery=False)}
+        for x in got:
+            x.lottery = x.url not in buyable
         out += got
         if len(got) < 50:
             break
@@ -551,7 +555,8 @@ def run(cfg: dict) -> dict:
                 pending.append(t)
                 continue
             cache[str(t["eplus"])] = {"date": today.isoformat(), "perfs": [
-                {"title": p.title, "d": p.date.isoformat(), "time": p.time, "st": p.status, "url": p.url}
+                {"title": p.title, "d": p.date.isoformat(), "time": p.time, "st": p.status, "url": p.url,
+                 "lot": getattr(p, "lottery", False)}
                 for p in perfs]}
             got = eplus_runs(perfs, t["name"])
             log(f"  e+ {t['name']}: {len(perfs)}公演回 → {len(got)}本")

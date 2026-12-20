@@ -342,6 +342,59 @@ def collect_shiki(f: bot.Fetcher, start: dt.date, days: int) -> list[Perf]:
     return res
 
 
+# ---------------------------------------------------------------- 劇場リスト・スケジュールとの連動
+def key_match(a: str, b: str) -> bool:
+    if not a or not b:
+        return False
+    n = min(len(a), len(b), 6)
+    return a == b or (n >= 3 and (a.startswith(b[:n]) or b.startswith(a[:n]) or a in b or b in a))
+
+
+def load_week_from_schedule(cfg: dict, start: dt.date, days: int) -> tuple[list[Perf], list[dict], list[str]]:
+    """スケジュール処理が保存した e+ 劇場別の公演回（当日取得分）と、今週上演中のミュージカル（schedule.json）。"""
+    end = start + dt.timedelta(days=days)
+    perfs: list[Perf] = []
+    names = {str(t.get("eplus")): t["name"] for t in cfg["schedule"]["theaters"] if t.get("eplus")}
+    cache_p = ROOT / "state" / "eplus_venues.json"
+    cache = json.loads(cache_p.read_text("utf-8")) if cache_p.exists() else {}
+    for vid, c in cache.items():
+        if vid not in names or (start - dt.date.fromisoformat(c["date"])).days > 1:
+            continue
+        for x in c["perfs"]:
+            d = dt.date.fromisoformat(x["d"])
+            if start <= d < end and not x.get("lot"):
+                perfs.append(Perf(x["title"], d, x["time"], names[vid], x["st"], "e+", x["url"]))
+    sch_p = ROOT / "docs" / "schedule" / "schedule.json"
+    runs = []
+    if sch_p.exists():
+        sch = json.loads(sch_p.read_text("utf-8"))
+        skip = tuple(x.lower() for x in cfg["tickets"].get("exclude_titles", []))
+        runs = [r for r in sch["runs"] if r["p"] != "closed" and r["genre"] not in ("コンサート", "演芸")
+                and not any(x in unicodedata.normalize("NFKC", r["title"]).lower() for x in skip)
+                and dt.date.fromisoformat(r["from"]) < end and dt.date.fromisoformat(r["to"]) >= start]
+    order = [t["name"] for t in cfg["schedule"]["theaters"]]
+    return perfs, runs, order
+
+
+def restrict_to_theaters(perfs: list[Perf], runs: list[dict], cfg: dict) -> list[Perf]:
+    """主要劇場リストの劇場で、その週に上演中のミュージカルに当たる公演回だけ残す。"""
+    import schedule as sc
+    index = sc.TheaterIndex(cfg["schedule"]["theaters"])
+    by_th: dict[str, list[str]] = {}
+    for r in runs:
+        by_th.setdefault(r["t"], []).append(show_key(r["title"]))
+    out = []
+    for p in perfs:
+        th = p.venue if p.venue in by_th else index.find(p.venue)
+        if not th:
+            continue
+        k = show_key(p.title)
+        if any(key_match(k, rk) for rk in by_th.get(th, [])):
+            p.venue = th
+            out.append(p)
+    return out
+
+
 # ---------------------------------------------------------------- 集約
 def aggregate(perfs: list[Perf], watch: list[str], always_sources: set[str],
               exclude: tuple[str, ...] = ()) -> list[Show]:
@@ -398,6 +451,11 @@ def build_post(shows: list[Show], start: dt.date, days: int, limit_weight: int |
     return "\n".join([head, *lines, foot]) if lines else ""
 
 
+def genre_tag(s) -> str:
+    g = getattr(s, "genre", "ミュージカル")
+    return "" if g == "ミュージカル" else f' <span class="g">［{html.escape(g)}］</span>'
+
+
 def render_html(shows: list[Show], start: dt.date, days: int, generated: dt.datetime) -> str:
     dates = [start + dt.timedelta(days=i) for i in range(days)]
     order = ["e+", "ローチケ", "ぴあ", "劇団四季"]
@@ -408,6 +466,11 @@ def render_html(shows: list[Show], start: dt.date, days: int, generated: dt.date
     rows = []
     for s in shows:
         cells = []
+        if not s.perfs:
+            rows.append(f'<tr><th class="show"><a href="{html.escape(s.url)}" rel="nofollow">{html.escape(s.title)}</a>'
+                        f'<small>{html.escape(s.venue)}{genre_tag(s)}</small></th><td class="unk" colspan="{days}">'
+                        "上演中・プレイガイドの公開ページに販売状況なし（公式・劇場で確認）</td></tr>")
+            continue
         for d in dates:
             ps = sorted((t, st, src) for (dd, t), (st, src) in s.perfs.items() if dd == d)
             if not ps:
@@ -417,10 +480,10 @@ def render_html(shows: list[Show], start: dt.date, days: int, generated: dt.date
                                 for t, st, src in ps)
             cells.append(f"<td>{inner}</td>")
         rows.append(f'<tr><th class="show"><a href="{html.escape(s.url)}" rel="nofollow">{html.escape(s.title)}</a>'
-                    f'<small>{html.escape(s.venue)}</small></th>{"".join(cells)}</tr>')
+                    f'<small>{html.escape(s.venue)}{genre_tag(s)}</small></th>{"".join(cells)}</tr>')
     return f"""<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ミュージカル 向こう1週間の販売状況</title>
+<title>主要劇場 向こう1週間の販売状況</title>
 <style>
 body{{font-family:system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;margin:16px;color:#1a1a1a}}
 h1{{font-size:1.2rem}} .note{{font-size:.8rem;color:#555}}
@@ -428,10 +491,10 @@ h1{{font-size:1.2rem}} .note{{font-size:.8rem;color:#555}}
 th,td{{border:1px solid #ddd;padding:4px 6px;text-align:center;vertical-align:top;white-space:nowrap}}
 th.show{{text-align:left;position:sticky;left:0;background:#fff}} th.show small{{display:block;color:#777;font-weight:normal}}
 .avail{{color:#0a7d32;font-weight:bold}} .few{{color:#b26a00;font-weight:bold}} .soldout{{color:#b00020}}
-.closed,.before{{color:#888}} td.none{{background:#f6f6f6}}
+.closed,.before{{color:#888}} td.none{{background:#f6f6f6}} td.unk{{color:#777;background:#fafafa;text-align:left}} .g{{color:#8a7f70}}
 </style></head><body>
-<h1>ミュージカル 向こう1週間の販売状況</h1>
-<p class="note">○あり △残りわずか ×なし －販売終了（当日券は劇場へ） 前＝発売前　／ 更新: {generated:%Y-%m-%d %H:%M} JST</p>
+<h1>主要劇場 向こう1週間の販売状況</h1>
+<p class="note">東名阪の主要劇場で今週上演中の舞台（劇場順。ミュージカル以外は［種別］付き、コンサート等は除外）。<a href="../schedule/">長期スケジュール</a><br>○あり △残りわずか ×その取扱先の予定枚数終了 －販売終了（当日券は劇場へ） 前＝発売前　／ 更新: {generated:%Y-%m-%d %H:%M} JST</p>
 <div class="wrap"><table><tr><th>作品</th>{th}</tr>
 {chr(10).join(rows)}
 </table></div>
@@ -447,14 +510,14 @@ def run(cfg: dict, dry_run: bool, offline_perfs: list[Perf] | None = None) -> di
     now = dt.datetime.now(JST)
     start = now.date()
     days = tc["days"]
+    week_perfs, week_runs, order = load_week_from_schedule(cfg, start, days)
     if offline_perfs is not None:
         perfs = offline_perfs
     else:
         f = bot.Fetcher(cfg["fetch"]["delay_sec"])
-        perfs = []
+        perfs = list(week_perfs)
+        log(f"e+（劇場別・スケジュール処理の取得分）: {len(week_perfs)}公演回")
         for name, fn in [
-            ("e+", lambda: collect_eplus(f, start, days, tc["eplus_max_pages"])),
-            ("ローチケ", lambda: collect_ltike(f, start, days, tc.get("ltike_mids", []), tc["max_events"], tc["ltike_max_orders"])),
             ("ぴあ", lambda: collect_pia(f, start, days, tc.get("pia_bundles", []), tc["max_events"])),
             ("劇団四季", lambda: collect_shiki(f, start, days)),
         ]:
@@ -466,8 +529,20 @@ def run(cfg: dict, dry_run: bool, offline_perfs: list[Perf] | None = None) -> di
                 perfs += got
             except Exception as e:  # 1社の仕様変更で全体を止めない
                 log(f"{name}: 取得失敗 {e!r}")
-    watch = cfg["filter"]["watchlist"] + tc.get("extra_watch", [])
-    shows = aggregate(perfs, watch, set(tc.get("always_include_sources", [])), tuple(tc.get("exclude_titles", [])))
+    if week_runs:
+        perfs = restrict_to_theaters(perfs, week_runs, cfg)
+        log(f"主要劇場・上演中ミュージカルに該当: {len(perfs)}公演回")
+    shows = aggregate(perfs, [], {"e+", "ぴあ", "劇団四季"}, tuple(tc.get("exclude_titles", [])))
+    # 販売状況が取れなかった上演中の作品も行として出す
+    for r in week_runs:
+        rk = show_key(r["title"])
+        if not any(s.venue == r["t"] and key_match(s.key, rk) for s in shows):
+            shows.append(Show(rk, display_title(r["title"]), r["t"], r.get("url") or ""))
+    for s in shows:
+        r = next((r for r in week_runs if r["t"] == s.venue and key_match(s.key, show_key(r["title"]))), None)
+        s.genre = r["genre"] if r else "ミュージカル"
+    rank = {n: i for i, n in enumerate(order)}
+    shows.sort(key=lambda s: (rank.get(s.venue, 999), not s.perfs, s.title))
 
     out_dir = ROOT / "docs" / "tickets"
     out_dir.mkdir(parents=True, exist_ok=True)

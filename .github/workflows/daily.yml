@@ -34,6 +34,9 @@ jobs:
           BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
           BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
         run: python bot.py
+      - name: Long-range schedule
+        continue-on-error: true
+        run: python schedule.py
       - name: Ticket status (1 week)
         continue-on-error: true      # 販売状況の取得失敗でニュース側を止めない
         env:
@@ -45,9 +48,6 @@ jobs:
           BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
           BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
         run: python ticket_watch.py
-      - name: Long-range schedule
-        continue-on-error: true
-        run: python schedule.py
       - name: Save state
         run: |
           git config user.name "musical-digest-bot"
