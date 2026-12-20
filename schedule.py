@@ -125,10 +125,10 @@ RE_ONEDAY = re.compile(r"(\d{4})年(\d{1,2})月(\d{1,2})日")
 RE_UNTIL = re.compile(r"[～〜~]\s*(\d{4})年(\d{1,2})月(\d{1,2})日")
 RE_MONTHRANGE = re.compile(r"(\d{4})年(\d{1,2})月\s*[～〜~]\s*(?:(\d{4})年)?(\d{1,2})月")
 RE_MONTH = re.compile(r"(\d{4})年(\d{1,2})((?:[・、]\d{1,2})*)月")
-RE_SEASON = re.compile(r"(\d{4})年(春|夏|秋|冬)")
+RE_SEASON = re.compile(r"(\d{4})年\s*(春|夏|秋|冬)")
 
 
-RE_SLASH = re.compile(r"(\d{4})/(\d{1,2})/(\d{1,2})\s*(?:[～〜~-]\s*(?:(\d{4})/)?(\d{1,2})/(\d{1,2}))?")
+RE_SLASH = re.compile(r"(\d{4})[/.](\d{1,2})[/.](\d{1,2})(?:\s*\([^)]*\))?\s*(?:[～〜~\-]\s*(?:(?:(\d{4})[/.])?(\d{1,2})[/.])?(\d{1,2})(?!\d))?")
 
 
 def parse_period(text: str, today: dt.date) -> tuple[dt.date, dt.date, str] | None:
@@ -136,7 +136,7 @@ def parse_period(text: str, today: dt.date) -> tuple[dt.date, dt.date, str] | No
     if m := RE_SLASH.search(t):
         y, mo, d, y2, mo2, d2 = m.groups()
         a = dt.date(int(y), int(mo), int(d))
-        b = dt.date(int(y2 or y), int(mo2), int(d2)) if mo2 else a
+        b = dt.date(int(y2 or y), int(mo2 or mo), int(d2)) if d2 else a
         if b < a and not y2:
             b = dt.date(b.year + 1, b.month, b.day)
         return a, b, "day"
@@ -313,6 +313,49 @@ def parse_misonoza(page: str, theater: str, today: dt.date) -> list[Run]:
         runs.append(Run(theater, " ".join(html_lines(tit.group(1))), pr[0], pr[1], pr[2], {"劇場公式"}, "other",
                         url, "", 0, "", split_cast(cast_line) if cast_line else []))
     return runs
+
+
+# 劇場公式の一覧ページ（汎用）：期間の行と、その行か直前の行にある作品名を組にする
+RE_NOT_PERIOD = re.compile(r"発売|受付|販売|先行|締切|抽選|更新|掲載|公開|開場時間|配信|募集|お知らせ|NEWS|News")
+RE_NOT_TITLE = re.compile(r"^(期間|日程|会期|会場|公演期間|公演日程|上演期間|日時|詳細|チケット|一般発売|料金|お問い?合わ?せ|"
+                          r"ARCHIVE|終了公演|もっと見る|詳しく見る|MORE|More|more|NEW|New|開場|開演|主催|出演|LINEUP|"
+                          r"公演ラインナップ|ラインナップ|SCHEDULE|Schedule|EVENT|Event|一覧|TOP|HOME|ホール|シアター|劇場)$")
+RE_NEWSY = re.compile(r"決定|お知らせ|発表|について|変更|中止|延期|公開|更新|募集|ご案内|ご来場|注意")
+RE_DATEBITS = re.compile(r"\d{4}\s*年|\d{4}\s*[年/.]\s*\d{1,2}\s*[月/.]?\s*(\d{1,2}\s*日?)?|\(.\)|（.）|[～〜~\-–]|\d{1,2}\s*[月日]|"
+                         r"(公演)?期間|日程|会期|[:：]|春|夏|秋|冬|頃|予定|上演|\d{1,2}:\d{2}")
+
+
+def strip_dates(line: str) -> str:
+    t = RE_DATEBITS.sub(" ", line)
+    return re.sub(r"\s+", " ", t).strip(" /・|｜")
+
+
+def parse_official_generic(page: str, theater: str, today: dt.date, url: str = "") -> list[Run]:
+    lines = html_lines(page)
+    out, seen = [], set()
+    for i, l in enumerate(lines):
+        if len(l) > 90 or RE_NOT_PERIOD.search(l):
+            continue
+        pr = parse_period(l, today)
+        if not pr or pr[1] < today - dt.timedelta(days=31) or pr[0] > today + dt.timedelta(days=1100):
+            continue
+        rest = strip_dates(l)
+        title = rest if (len(rest) >= 3 and not RE_NOT_TITLE.match(rest) and not re.fullmatch(r"[\d\s]+", rest)) else None
+        if not title:
+            for j in range(i - 1, max(-1, i - 5), -1):
+                c = lines[j]
+                if parse_period(c, today) or RE_NOT_TITLE.match(c) or not (2 <= len(c) <= 70):
+                    continue
+                title = c
+                break
+        if not title or RE_NEWSY.search(title):
+            continue
+        k = (squash(title), pr[0])
+        if k in seen:
+            continue
+        seen.add(k)
+        out.append(Run(theater, title, pr[0], pr[1], pr[2], {"劇場公式"}, "other", url))
+    return out
 
 
 # ---------------------------------------------------------------- e+
