@@ -101,6 +101,28 @@ class Sources(unittest.TestCase):
         self.assertIn(("新橋演舞場", "ミュージカル", "2027-02-03", "2027-02-26"), got)
         self.assertFalse(any(t == "歌舞伎座" for t, *_ in got))       # 対象外の劇場
 
+    def test_yaesu(self):
+        data = json.loads((FX / "schedule" / "yaesu_events.json").read_text("utf-8"))
+        rs = sc.parse_yaesu(data, "東京建物 ぴあ シアター")
+        got = {r.title: r for r in rs}
+        self.assertEqual(got["詩と音楽の光景『エレクトラ』"].end, dt.date(2026, 12, 30))
+        self.assertEqual(got["詩と音楽の光景『エレクトラ』"].url, "https://horipro-stage.jp/stage/electra2026/")
+        self.assertNotIn("『僕のヒーローアカデミア』TVアニメ10周年記念展 OUR HERO", got)   # カンファレンス側
+        self.assertEqual(len(rs), 3)
+
+    def test_misonoza(self):
+        rs = sc.parse_misonoza((FX / "schedule" / "misonoza_lineup.html").read_text("utf-8"), "御園座", TODAY)
+        got = {r.title: r for r in rs}
+        mary = got["ミュージカル 『メアリ・シェリー』"]
+        self.assertEqual((mary.start, mary.end), (dt.date(2027, 5, 8), dt.date(2027, 5, 10)))
+        self.assertEqual(mary.cast[:2], ["柚香光", "小池徹平"])
+        self.assertEqual(len(mary.cast), 6)
+        self.assertEqual(got["陽春特別歌舞伎"].end, dt.date(2027, 4, 25))
+        self.assertEqual(got["ブロードウェイミュージカル『ファニーガール』"].cast[0], "望海風斗")
+        tw_ = got["湖月わたる 宝塚歌劇退団 20th Anniversary TUMBLEWEED(タンブルウィード)"]
+        self.assertEqual((tw_.start, tw_.end), (dt.date(2026, 11, 18), dt.date(2026, 11, 19)))
+        self.assertEqual(tw_.cast, ["湖月わたる", "彩凪翔", "朴璐美", "真風涼帆"])
+
     def test_classify(self):
         c = lambda t, keys=set(): sc.classify(t, keys, [tw.show_key(w) for w in CFG["filter"]["watchlist"]])
         self.assertEqual(c("ミュージカル『RRR』"), "ミュージカル")

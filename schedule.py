@@ -128,8 +128,18 @@ RE_MONTH = re.compile(r"(\d{4})年(\d{1,2})((?:[・、]\d{1,2})*)月")
 RE_SEASON = re.compile(r"(\d{4})年(春|夏|秋|冬)")
 
 
+RE_SLASH = re.compile(r"(\d{4})/(\d{1,2})/(\d{1,2})\s*(?:[～〜~-]\s*(?:(\d{4})/)?(\d{1,2})/(\d{1,2}))?")
+
+
 def parse_period(text: str, today: dt.date) -> tuple[dt.date, dt.date, str] | None:
     t = nfkc(text).replace("~", "～")
+    if m := RE_SLASH.search(t):
+        y, mo, d, y2, mo2, d2 = m.groups()
+        a = dt.date(int(y), int(mo), int(d))
+        b = dt.date(int(y2 or y), int(mo2), int(d2)) if mo2 else a
+        if b < a and not y2:
+            b = dt.date(b.year + 1, b.month, b.day)
+        return a, b, "day"
     if m := RE_DAYRANGE.search(t):
         y, mo, d, y2, mo2, d2 = m.groups()
         a = dt.date(int(y), int(mo), int(d))
@@ -245,6 +255,63 @@ def parse_shochiku(page: str, index: TheaterIndex, today: dt.date) -> list[Run]:
         title = " ".join(html_lines(a.group(2)))
         runs.append(Run(theater, title, pr[0], pr[1], pr[2], {"松竹"}, "other", a.group(1), "", 0,
                         GENRE_SHOCHIKU.get(genre, "演劇・その他")))
+    return runs
+
+
+# ---------------------------------------------------------------- 劇場公式サイト
+def split_cast(text: str) -> list[str]:
+    """出演者欄を名前に分ける。区切りは ／ 、 , 全角空白 と2つ以上の空白。
+    半角空白1つは「彩凪 翔」のように名前の中の空白として詰める。中黒は外国名に使うので区切らない。"""
+    t = re.sub(r"^.*?(出\s*演|主な出演者)\s*[］\]:：]*\s*", "", text)
+    t = re.sub(r"[<＜][^>＞]*[>＞]", "／", t)
+    t = re.sub(r"(ほか|他$|（.*?）|\(.*?\)).*$", "", t)
+    parts = re.split(r"[／/、,，　]|\s{2,}", t)
+    names = [re.sub(r"\s+", "", nfkc(x)) for x in parts]
+    return [n for n in names if 2 <= len(n) <= 15]
+
+
+def parse_yaesu(data, theater: str) -> list[Run]:
+    """東京建物 ぴあ シアター（公式CMSのJSON）。カテゴリ「シアター」のみ。"""
+    items = data.values() if isinstance(data, dict) else data
+    runs = []
+    for it in items:
+        f = it.get("document", {}).get("fields", {}).get("default", {}).get("mapValue", {}).get("fields", {})
+        title = f.get("title", {}).get("stringValue", "")
+        cat = json.dumps(f, ensure_ascii=False)
+        if not title or '"シアター"' not in cat:
+            continue
+        period = next((v.get("stringValue", "") for v in f.values()
+                       if isinstance(v, dict) and RE_SLASH.search(v.get("stringValue", "") or "")), "")
+        url = next((v.get("stringValue") for k, v in f.items() if isinstance(v, dict) and k != "cover"
+                    and str(v.get("stringValue", "")).startswith("http")
+                    and "storage.googleapis" not in v.get("stringValue", "")), "")
+        pr = parse_period(period, dt.date.today())
+        if pr:
+            runs.append(Run(theater, nfkc(title), pr[0], pr[1], "day", {"劇場公式"}, "other", url or
+                            "https://www.yaesu.theater-conference.jp/event/all"))
+    return runs
+
+
+def parse_misonoza(page: str, theater: str, today: dt.date) -> list[Run]:
+    runs = []
+    for m in re.finditer(r'class="set-lineup-textbox">([\s\S]*?)</div>\s*</div>', page):
+        box = m.group(1)
+        day = re.search(r'set-lineup-day">([\s\S]*?)</p>', box)
+        tit = re.search(r'set-lineup-tit">([\s\S]*?)</h1>', box)
+        if not (day and tit):
+            continue
+        pr = parse_period(tw.strip_tags(day.group(1)), today)
+        if not pr:
+            continue
+        href = (re.search(r'href="([^"]+\.html)"', tit.group(1)) or [None, ""])[1]
+        url = ("https://www.misonoza.co.jp/lineup/" + href) if href and not href.startswith("http") else (href or
+              "https://www.misonoza.co.jp/lineup/")
+        text = (re.search(r'set-lineup-text">([\s\S]*)', box) or [None, ""])[1]
+        raw_lines = [htmlmod.unescape(re.sub(r"<[^>]+>", "", x)).strip()
+                     for x in re.split(r"<br\s*/?>|</p>", text, flags=re.I)]   # 全角空白を残すため html_lines は使わない
+        cast_line = next((l for l in raw_lines if re.search(r"出\s*演|主な出演者", l)), "")
+        runs.append(Run(theater, " ".join(html_lines(tit.group(1))), pr[0], pr[1], pr[2], {"劇場公式"}, "other",
+                        url, "", 0, "", split_cast(cast_line) if cast_line else []))
     return runs
 
 
@@ -436,6 +503,30 @@ def run(cfg: dict) -> dict:
                 break
         return out
 
+    def officials():
+        out = []
+        for t in sc["theaters"]:
+            kind = t.get("official")
+            try:
+                if kind == "yaesu":
+                    q = {"uid": "x", "project_id": "2SsM06kVN7AbkKCqMMbS", "schema_key": "Dzl72c1w",
+                         "filters": "NKqpPSxb:boolean[equals]false", "orders": "Q1jBflEv", "offset": 0, "limit": 50}
+                    import base64
+                    body = f.get("https://api.cms.studiodesignapp.com/v2/search?q="
+                                 + base64.b64encode(json.dumps(q, separators=(",", ":")).encode()).decode())
+                    got = parse_yaesu(json.loads(body), t["name"]) if body else []
+                elif kind == "misonoza":
+                    body = f.get("https://www.misonoza.co.jp/lineup/")
+                    got = parse_misonoza(body.decode("utf-8", "replace"), t["name"], today) if body else []
+                else:
+                    continue
+                log(f"  公式 {t['name']}: {len(got)}件")
+                out += got
+            except Exception as e:
+                log(f"  公式 {t['name']}: 取得失敗 {e!r}")
+        return out
+
+    runs += source("劇場公式", officials)
     runs += source("東宝", toho)
     runs += source("劇団四季", shiki)
     runs += source("宝塚歌劇", takara)

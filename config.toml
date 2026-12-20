@@ -207,8 +207,14 @@ size = "L"
 eplus = 1510061
 [[schedule.theaters]]
 region = "東京"
+name = "新国立劇場 小劇場"
+size = "S"
+eplus = 1510062
+[[schedule.theaters]]
+region = "東京"
 name = "東京建物 ぴあ シアター"
 size = "M"
+official = "yaesu"
 [[schedule.theaters]]
 region = "東京"
 name = "東京芸術劇場 プレイハウス"
@@ -261,6 +267,7 @@ region = "東京"
 name = "世田谷パブリックシアター"
 size = "M"
 eplus = 1540080
+closed = ["2026-04-01", "2027-03-31", "改修工事のため休館（2027年3月末まで予定・公式発表）"]
 [[schedule.theaters]]
 region = "東京"
 name = "よみうり大手町ホール"
@@ -331,6 +338,7 @@ region = "名古屋"
 name = "御園座"
 size = "L"
 eplus = 4601910
+official = "misonoza"
 [[schedule.theaters]]
 region = "名古屋"
 name = "愛知県芸術劇場 大ホール"
