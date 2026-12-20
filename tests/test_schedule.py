@@ -43,11 +43,12 @@ class Sources(unittest.TestCase):
         self.assertEqual(IDX.find("赤坂ACTシアター"), "TBS赤坂ACTシアター")
         self.assertEqual(IDX.find("東京芸術劇場 プレイハウス"), "東京芸術劇場 プレイハウス")
         self.assertEqual(IDX.find("ＪＲ東日本四季劇場［春］（浜松町・竹芝）"), "JR東日本四季劇場［春］")
-        self.assertIsNone(IDX.find("東京ガーデンシアター"))
+        self.assertIsNone(sc.TheaterIndex(CFG["schedule"]["theaters"]).find("東京ガーデンシアター"))
 
     def test_toho(self):
         items = json.loads((FX / "schedule" / "toho_lineup.json").read_text("utf-8"))
-        runs = {r.title: r for r in sc.parse_toho(items, IDX, TODAY)}
+        idx = sc.TheaterIndex(CFG["schedule"]["theaters"])
+        runs = {r.title: r for r in sc.parse_toho(items, idx, TODAY)}
         self.assertEqual(runs["ミュージカル『レ・ミゼラブル』"].precision, "month")
         self.assertEqual(runs["ミュージカル『レ・ミゼラブル』"].theater, "東急シアターオーブ")
         self.assertEqual(runs["ムーラン・ルージュ!ザ・ミュージカル"].precision, "season")
@@ -57,7 +58,19 @@ class Sources(unittest.TestCase):
         self.assertEqual(runs["夫婦漫才"].theater, "THEATRE 1010")
         self.assertNotIn("舞台『千と千尋の神隠し』", runs)        # ツアー中・劇場なし
         self.assertNotIn("『野田秀樹のから騒ぎ』", runs)           # 劇場未発表
-        self.assertNotIn("Endless SHOCK Memories -CONTINUE-", runs)  # 対象外の劇場のみ
+        # 劇場リスト外でも、主催者が発表した東名阪の会場は新しい行として拾う
+        self.assertEqual(runs["Endless SHOCK Memories -CONTINUE-"].theater, "東京国際フォーラム ホールA")
+        self.assertIn("東京国際フォーラム ホールA", idx.extra)
+
+    def test_horipro(self):
+        page = ('<li class="lineup__unit"> <a class="lineup__link" href="https://horipro-stage.jp/stage/jacktheripper2026/">'
+                '<div class="lineup__info"> <h3 class="lineup__title">ミュージカル『ジャック・ザ・リッパー』</h3> <p class="lineup__period"> '
+                '【埼玉】2026年12月17日(木)～21日(月)<br />【東京】2027年1月29日(金)〜2月7日(日) </p> <p class="lineup__place"> '
+                '【埼玉】彩の国さいたま芸術劇場 大ホール<br />【東京】新宿文化センター 大ホール </p> </div> </a> </li>')
+        rs = sc.parse_horipro(page, sc.TheaterIndex(CFG["schedule"]["theaters"]), TODAY)
+        got = {(r.theater, r.start, r.end) for r in rs}
+        self.assertIn(("彩の国さいたま芸術劇場 大ホール", dt.date(2026, 12, 17), dt.date(2026, 12, 21)), got)
+        self.assertIn(("新宿文化センター 大ホール", dt.date(2027, 1, 29), dt.date(2027, 2, 7)), got)
 
     def test_shiki(self):
         data = json.loads((FX / "tickets" / "shiki_stage_list.json").read_text("utf-8"))

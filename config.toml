@@ -215,6 +215,20 @@ size = "L"
 eplus = 1510061
 [[schedule.theaters]]
 region = "東京"
+name = "新宿文化センター 大ホール"
+size = "L"
+eplus = 1600270
+aliases = ["新宿文化センター"]
+
+[[schedule.theaters]]
+region = "東京"
+name = "彩の国さいたま芸術劇場 大ホール"
+size = "M"
+eplus = 3380020
+aliases = ["彩の国さいたま芸術劇場"]
+
+[[schedule.theaters]]
+region = "東京"
 name = "新国立劇場 小劇場"
 size = "S"
 eplus = 1510062
@@ -410,3 +424,19 @@ region = "兵庫"
 name = "宝塚大劇場"
 size = "L"
 eplus = 6650010
+
+# ---- ツアー先（東名阪で上演する作品の地方公演だけを表示）
+[[schedule.theaters]]
+region = "福岡"
+name = "博多座"
+size = "L"
+tour_only = true
+official = "blocks"
+official_spec = { url = "https://www.hakataza.co.jp/lineup/", block = '<div class="showcase__box">', title = 'showcase__title">([\s\S]*?)</h2>', date = 'showcase__schedule">([\s\S]*?)</p>', link = '<a href="(/lineup/\d+)"' }
+
+[[schedule.theaters]]
+region = "福岡"
+name = "キャナルシティ劇場"
+size = "L"
+tour_only = true
+eplus = 8120120

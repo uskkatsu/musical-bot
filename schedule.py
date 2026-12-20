@@ -102,9 +102,25 @@ def classify(title: str, musical_keys: set[str], watch_keys: list[str]) -> str:
 
 
 # ---------------------------------------------------------------- 劇場名の照合
+REGION_HINT = [      # 地方を先に判定（「東京建物 Brillia HALL 箕面」のような名前があるため）
+    ("大阪", r"大阪|梅田|難波|なんば|兵庫|神戸|西宮|尼崎|京都|堺|箕面|吹田|豊中|枚方"),
+    ("名古屋", r"名古屋|愛知|栄|金山"),
+    ("福岡", r"福岡|博多|北九州|天神"),
+    ("東京", r"東京|新宿|渋谷|池袋|有明|銀座|日本橋|赤坂|六本木|天王洲|品川|お台場|横浜|神奈川|川崎|さいたま|埼玉|千葉|幕張|舞浜|八王子|町田|立川|北千住|中野|吉祥寺|三軒茶屋|下北沢|水道橋|浜松町|竹芝|豊洲|大手町|丸の内|有楽町|日比谷"),
+]
+
+
+def region_of(text: str) -> str | None:
+    for region, pat in REGION_HINT:
+        if re.search(pat, text):
+            return region
+    return None
+
+
 class TheaterIndex:
     def __init__(self, theaters: list[dict]):
         self.items = []
+        self.extra: dict[str, str] = {}      # 主催者の発表に出てきた、劇場リストに無い会場 → 地域
         for t in theaters:
             names = [t["name"], *t.get("aliases", [])]
             self.items.append((t["name"], sorted({squash(n) for n in names}, key=len, reverse=True)))
@@ -117,6 +133,23 @@ class TheaterIndex:
                 if k and k in s and (best is None or len(k) > best[1]):
                     best = (name, len(k))
         return best[0] if best else None
+
+    def find_or_add(self, text: str, region_hint: str = "") -> str | None:
+        """主催者の発表から：劇場リストに無い会場も、東名阪・福岡と分かれば新しい行として足す（見落とし防止）。"""
+        hit = self.find(text)
+        if hit:
+            return hit
+        name = re.sub(r"\s+", " ", nfkc(re.sub(r"[【\[][^】\]]*[】\]]|\(.*?\)|（.*?）", "", text))).strip(" ・/")
+        if not (2 <= len(name) <= 30) or re.search(r"\d{4}|公演|ほか|他$|各地|全国|予定|未定|配信", name):
+            return None
+        region = {"東京": "東京", "神奈川": "東京", "埼玉": "東京", "千葉": "東京", "愛知": "名古屋", "名古屋": "名古屋",
+                  "大阪": "大阪", "兵庫": "大阪", "京都": "大阪", "福岡": "福岡"}.get(region_hint.strip("【】[] ")) \
+            or region_of(text)
+        if not region:
+            return None
+        self.extra.setdefault(name, region)
+        self.items.append((name, [squash(name)]))
+        return name
 
 
 # ---------------------------------------------------------------- 期間の文字列
@@ -200,7 +233,7 @@ def parse_toho(items: list[dict], index: TheaterIndex, today: dt.date) -> list[R
             venue_line = next((s for s in subs[1:] if index.find(s)), subs[-1] if len(subs) > 1 else "")
             segs.append((venue_line, subs[0]))
         for venue_text, period in segs:
-            theater = index.find(venue_text)
+            theater = index.find_or_add(venue_text)
             pr = parse_period(period, today) if theater else None
             if not pr:
                 continue
@@ -474,6 +507,35 @@ def fetch_forum(f: bot.Fetcher, theater: str, today: dt.date, hall: str, months:
     return out
 
 
+def parse_horipro(page: str, index: TheaterIndex, today: dt.date) -> list[Run]:
+    """ホリプロステージのトップの上演ラインアップ。地域ごとに期間と会場が <br> で並ぶ。"""
+    runs = []
+    for b in re.split(r'<li class="lineup__unit">', page)[1:]:
+        tm = re.search(r'lineup__title">([\s\S]*?)</h3>', b)
+        pm = re.search(r'lineup__period">([\s\S]*?)</p>', b)
+        vm = re.search(r'lineup__place">([\s\S]*?)</p>', b)
+        lm = re.search(r'lineup__link" href="([^"]+)"', b)
+        if not (tm and pm and vm):
+            continue
+        title = re.sub(r"^(?:[A-Za-z0-9 .&'’]+ presents|[^ ]+ presents)\s*", "", nfkc(tw.strip_tags(tm.group(1))).strip())
+        periods = [tw.strip_tags(x).strip() for x in re.split(r"<br\s*/?>", pm.group(1)) if tw.strip_tags(x).strip()]
+        places = [tw.strip_tags(x).strip() for x in re.split(r"<br\s*/?>", vm.group(1)) if tw.strip_tags(x).strip()]
+        label = lambda x: (re.match(r"^【([^】]+)】", x) or [None, ""])[1]
+        pairs = []
+        if len(periods) == len(places):
+            pairs = list(zip(places, periods))
+        else:
+            by = {label(p): p for p in periods}
+            pairs = [(pl, by.get(label(pl), periods[0])) for pl in places]
+        for place, period in pairs:
+            th = index.find_or_add(re.sub(r"^【[^】]+】", "", place), label(place))
+            pr = parse_period(re.sub(r"^【[^】]+】", "", period), today)
+            if th and pr and pr[1] >= today - dt.timedelta(days=31):
+                runs.append(Run(th, title, pr[0], pr[1], pr[2], {"ホリプロ"}, "other", lm.group(1) if lm else
+                                "https://horipro-stage.jp/"))
+    return runs
+
+
 def parse_official_blocks(page: str, spec: dict, theater: str, today: dt.date,
                           index: "TheaterIndex | None" = None) -> list[Run]:
     """劇場公式の一覧ページ（設定の正規表現で 1作品ずつのかたまりを切り出す）。
@@ -484,7 +546,7 @@ def parse_official_blocks(page: str, spec: dict, theater: str, today: dt.date,
         v = tw.strip_tags(v)
         hit = next((name for key, name in spec.get("venue_map", {}).items() if key != "*" and key in v), None)
         if not hit and spec.get("venue_map", {}).get("*") and index:
-            hit = index.find(v)
+            hit = index.find_or_add(v)
         return hit
 
     parts = re.split(spec["block"], page)[1:]
@@ -829,9 +891,25 @@ def classify_all(runs: list[Run], musical_keys: set[str], watch: list[str]) -> l
 
 
 # ---------------------------------------------------------------- 出力
-def build(cfg: dict, runs: list[Run], today: dt.date, generated: dt.datetime, failed=()) -> dict:
+def build(cfg: dict, runs: list[Run], today: dt.date, generated: dt.datetime, failed=(),
+          extra: dict[str, str] | None = None) -> dict:
     sc = cfg["schedule"]
-    theaters = sc["theaters"]
+    theaters = list(sc["theaters"])
+    names = {t["name"] for t in theaters}
+    used = {r.theater for r in runs}
+    for name, region in (extra or {}).items():       # 主催者の発表で見つかった会場（作品があるものだけ）
+        if name not in names and name in used:
+            theaters.append({"region": region, "name": name, "size": "M", "extra": True})
+    order = {r: i for i, r in enumerate(dict.fromkeys(t["region"] for t in sc["theaters"]))}
+    theaters.sort(key=lambda t: (order.get(t["region"], 99), bool(t.get("extra"))))
+    # ツアー先（福岡など）は、東名阪でも上演する作品だけ残す
+    tour = {t["name"] for t in theaters if t.get("tour_only")}
+    if tour:
+        home_keys = [tw.show_key(r.title) for r in runs if r.theater not in tour and r.precision != "closed"]
+        def on_tour(r):
+            k = tw.show_key(r.title)
+            return any(k and h and (k.startswith(h[:5]) or h.startswith(k[:5])) for h in home_keys)
+        runs = [r for r in runs if r.theater not in tour or on_tour(r)]
     for t in theaters:
         if c := t.get("closed"):
             a, b, label = c
@@ -847,7 +925,8 @@ def build(cfg: dict, runs: list[Run], today: dt.date, generated: dt.datetime, fa
         "generated": generated.isoformat(timespec="minutes"),
         "today": today.isoformat(), "start": start.isoformat(), "end": end.isoformat(),
         "theaters": [{"region": t["region"], "name": t["name"], "size": t.get("size", "M"),
-                      "failed": t["name"] in failed} for t in theaters],
+                      "failed": t["name"] in failed, "extra": bool(t.get("extra")), "tour": bool(t.get("tour_only"))}
+                     for t in theaters],
         "runs": [{"t": r.theater, "title": r.title, "from": r.start.isoformat(), "to": r.end.isoformat(),
                   "p": r.precision, "co": r.producer, "src": sorted(r.source), "url": r.url, "note": r.note,
                   "genre": r.genre or "演劇・その他", "cast": r.cast, "beyond": r.end >= end}
@@ -922,6 +1001,12 @@ def run(cfg: dict) -> dict:
 
     runs += source("劇場公式", officials)
     runs += source("東宝", toho)
+
+    def horipro():
+        body = f.get("https://horipro-stage.jp/")
+        return parse_horipro(body.decode("utf-8", "replace"), index, today) if body else []
+
+    runs += source("ホリプロ", horipro)
     runs += source("劇団四季", shiki)
     runs += source("宝塚歌劇", takara)
     runs += source("松竹", shochiku)
@@ -972,7 +1057,9 @@ def run(cfg: dict) -> dict:
     for r in runs:
         if r.genre != MUSICAL:
             r.cast = []                       # ミュージカル以外は出演者を出さない
-    data = build(cfg, merge(runs), today, now, failed)
+    if index.extra:
+        log(f"主催者の発表で見つかった劇場リスト外の会場: {len(index.extra)}館 " + "、".join(index.extra))
+    data = build(cfg, merge(runs), today, now, failed, index.extra)
     out = ROOT / "docs" / "schedule"
     out.mkdir(parents=True, exist_ok=True)
     (out / "index.html").write_text(render(data), "utf-8")

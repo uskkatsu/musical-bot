@@ -131,7 +131,7 @@ DATA.theaters.forEach(th => {
   const lanes = [];
   runs.forEach(s => { let i = lanes.findIndex(e => e <= s.a); if (i < 0) { i = lanes.length; lanes.push(0); } lanes[i] = s.b; s.lane = i; });
   const row = document.createElement("div"); row.className = "row " + th.size;
-  row.innerHTML = `<div class="lab"><span class="name">${th.name}${th.failed ? '<br><span class="fail">今回の取得に失敗</span>' : ''}</span><span class="cap ${th.size}">${SZ[th.size]||""}</span></div>`;
+  row.innerHTML = `<div class="lab"><span class="name">${th.name}${th.failed ? '<br><span class="fail">今回の取得に失敗</span>' : ''}</span><span class="cap ${th.size}">${SZ[th.size]||""}</span>${th.tour ? '<span class="cap">ツアー</span>' : ""}${th.extra ? '<span class="cap" title="劇場リスト外。主催者の発表から追加">主催発表</span>' : ""}</div>`;
   const track = document.createElement("div"); track.className = "track";
   track.style.cssText = `width:${W}px;flex:none;height:${Math.max(1, lanes.length) * 28 + 6}px`;
   for (let i = 0; i < nMonths; i++) {
