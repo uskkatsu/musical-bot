@@ -72,7 +72,7 @@ def month_end(y: int, m: int) -> dt.date:
 def html_lines(page: str) -> list[str]:
     t = re.sub(r"<!--.*?-->", "", page, flags=re.S)
     t = re.sub(r"\s+", " ", t)              # HTML 内の改行は区切りではない
-    t = re.sub(r"<(br|/p|/h\d|/div|/li|/strong|/section|/a)\b[^>]*>", "\n", t, flags=re.I)
+    t = re.sub(r"<(br|/p|/h\d|/div|/li|/strong|/section|/a|/dt|/dd|/th|/td|/tr)\b[^>]*>", "\n", t, flags=re.I)
     t = htmlmod.unescape(re.sub(r"<[^>]+>", " ", t))
     return [re.sub(r"\s+", " ", nfkc(x)).strip() for x in t.split("\n") if x.strip()]
 
@@ -138,7 +138,7 @@ def parse_period(text: str, today: dt.date) -> tuple[dt.date, dt.date, str] | No
     t = re.sub(r"(?<=[\d)])\s*[ーｰ―−]\s*(?=\d)", "～", t)                       # 「2027.4.29ｰ2027.5.5」
     t = re.sub(r"(\d{4})-(\d{2})-(\d{2})", r"\1/\2/\3", t)                      # ISO 形式
     t = re.sub(r"\s*\([月火水木金土日祝休・]{1,4}\)", "", t)                       # 曜日
-    t = re.sub(r"(?<=月)\s*-\s*(?=\d{4}年)", "～", t)
+    t = re.sub(r"(?<=月)\s*[-―–]\s*(?=\d)", "～", t)
     if m := RE_SLASH.search(t):
         y, mo, d, y2, mo2, d2 = m.groups()
         a = dt.date(int(y), int(mo), int(d))
@@ -397,11 +397,81 @@ def fetch_official(f: bot.Fetcher, t: dict, today: dt.date, index: "TheaterIndex
         spec = t["official_spec"]
         body = f.get(spec["url"])
         return parse_official_blocks(body.decode("utf-8", "replace"), spec, t["name"], today, index) if body else []
+    if kind == "forum":
+        return fetch_forum(f, t["name"], today, t.get("forum_hall", "ホールC"))
     if kind == "generic":
         u = t["official_url"]
         body = f.get(u)
         return parse_official_generic(body.decode("utf-8", "replace"), t["name"], today, u) if body else []
     return None
+
+
+def parse_forum_month(page: str) -> list[tuple[str, str]]:
+    """東京国際フォーラムのイベントカレンダー（月）から (id, 催事名)。"""
+    out = []
+    for m in re.finditer(r'href="detail\.html\?id=([\w]+)"[^>]*>([\s\S]*?)</a>', page):
+        title = re.sub(r"\s+", " ", tw.strip_tags(m.group(2))).strip()
+        if title and (m.group(1), title) not in out:
+            out.append((m.group(1), title))
+    return out
+
+
+def parse_forum_detail(page: str) -> dict:
+    lines = html_lines(page)
+    def after(label):
+        for i, l in enumerate(lines):
+            if l == label and i + 1 < len(lines):
+                return lines[i + 1]
+        return ""
+    hall = after("会場")
+    dates = []
+    i = next((i for i, l in enumerate(lines) if l == "開催日時"), None)
+    if i is not None:
+        for l in lines[i + 1:i + 6]:
+            if l in ("料金", "会場", "お問合わせ"):
+                break
+            dates += re.findall(r"(\d{4})年(\d{1,2})月(\d{1,2})日", l)
+    ds = sorted({dt.date(int(y), int(mo), int(d)).isoformat() for y, mo, d in dates})
+    return {"hall": hall, "dates": ds}
+
+
+def fetch_forum(f: bot.Fetcher, theater: str, today: dt.date, hall: str, months: int = 13, max_detail: int = 150) -> list[Run]:
+    cache_p = ROOT / "state" / "forum_events.json"
+    cache = json.loads(cache_p.read_text("utf-8")) if cache_p.exists() else {}
+    base = "https://www.t-i-forum.co.jp/visitors/event/"
+    seen: dict[str, str] = {}
+    for k in range(months):
+        y, mo = today.year + (today.month - 1 + k) // 12, (today.month - 1 + k) % 12 + 1
+        body = f.get(f"{base}?year={y}&month={mo}")
+        if not body:
+            continue
+        got = parse_forum_month(body.decode("utf-8", "replace"))
+        if not got and k > 2:
+            break                              # 先の月は未掲載
+        for i, title in got:
+            seen.setdefault(i, title)
+    fetched = 0
+    for i, title in seen.items():
+        c = cache.get(i)
+        if (not c or (today - dt.date.fromisoformat(c["date"])).days > 30) and fetched < max_detail:
+            body = f.get(f"{base}detail.html?id={i}")
+            fetched += 1
+            if body:
+                c = {"date": today.isoformat(), "title": title, **parse_forum_detail(body.decode("utf-8", "replace"))}
+                cache[i] = c
+    cache_p.parent.mkdir(exist_ok=True)
+    cache_p.write_text(json.dumps(cache, ensure_ascii=False), "utf-8")
+    by_title: dict[str, list[str]] = {}
+    for i in seen:
+        c = cache.get(i)
+        if c and hall in c.get("hall", "") and c.get("dates"):
+            by_title.setdefault(c["title"], []).extend(c["dates"])
+    out = []
+    for title, ds in by_title.items():
+        ds = sorted(ds)
+        out.append(Run(theater, nfkc(title), dt.date.fromisoformat(ds[0]), dt.date.fromisoformat(ds[-1]), "day",
+                       {"劇場公式"}, "other", base))
+    return out
 
 
 def parse_official_blocks(page: str, spec: dict, theater: str, today: dt.date,
@@ -593,26 +663,43 @@ def merge(runs: list[Run]) -> list[Run]:
 RE_EPLUS_ID = re.compile(r"eplus\.jp/sf/detail/(\d{10})")
 
 
+RE_STAFF = re.compile(r"演出|音楽|振付|台本|脚本|翻訳|訳詞|美術|照明|衣裳|衣装|原作|作曲|作詞|編曲|監修|企画|制作|製作|主催|指揮|"
+                      r"プロデュー|ステージング|歌唱指導|ヘアメイク|映像|音響|舞台監督|^作$|^作[・･]|上演台本|CREATIVE|STAFF|スタッフ")
+
+
 def parse_eplus_detail(page: str) -> dict:
     crumbs = re.findall(r'breadcrumb-list__trigger" href="([^"]+)"[^>]*><span[^>]*>([^<]*)</span>', page)
     path = "/".join(htmlmod.unescape(n) for h, n in crumbs[1:-1])          # TOP と作品名を除く
     hrefs = [h for h, n in crumbs[1:-1]]
-    cast = []
+    cast, staff = [], []
     m = re.search(r"<dt>\s*出演\s*</dt>\s*<dd>([\s\S]*?)</dd>", page)
     if m:
-        body = re.split(r"<br\s*/?>\s*<br\s*/?>\s*(?:CREATIVES|STAFF|スタッフ|作[・･]?演出|原作|脚本)", m.group(1))[0]
-        for line in re.split(r"<br\s*/?>", body):
-            line = htmlmod.unescape(re.sub(r"<[^>]+>", "", line)).strip()
-            if not line or re.match(r"^(CREATIVES|STAFF|スタッフ|作|演出|脚本|原作|音楽|振付|翻訳|訳詞)[\s:：]", line):
-                if line.startswith(("CREATIVES", "STAFF", "スタッフ")):
-                    break
+        in_staff = False
+        for line in re.split(r"<br\s*/?>", m.group(1)):
+            line = nfkc(htmlmod.unescape(re.sub(r"<[^>]+>", "", line))).strip()
+            if not line:
                 continue
-            line = re.sub(r"^[^:：]{1,20}[:：]", "", line)                     # 「役:名前」
-            for n in split_cast("出演:" + line):
+            if re.match(r"^(CREATIVES?|STAFF|スタッフ)\b", line, re.I):
+                in_staff = True
+                continue
+            # 「作・演出:A 出演:B C」のように1行に混在 → 出演以降だけを出演者に
+            if "出演" in line and not line.startswith("出演"):
+                head, _, line = line.partition("出演")
+                staff += split_cast("出演:" + re.sub(r"^.*?[:：]", "", head))
+                line = "出演" + line
+            pm = re.match(r"^([^:：]{1,20})[:：]\s*(.*)$", line)
+            label = pm.group(1) if pm else ""
+            if in_staff or (label and RE_STAFF.search(label) and "出演" not in label) or \
+                    (not pm and re.match(r"^(作|演出|脚本|原作|音楽|振付|翻訳|訳詞|作詞|作曲|編曲|上演台本)[\s・･]", line)):
+                staff += split_cast("出演:" + (pm.group(2) if pm else re.sub(r"^\S+\s+", "", line)))
+                continue
+            body = pm.group(2) if (pm and "出演" not in label) else (pm.group(2) if pm else line)
+            for n in split_cast("出演:" + body):
                 n = re.sub(r"\(.*?\)$", "", n)
                 if n not in cast:
                     cast.append(n)
-    return {"genre_path": path, "hrefs": hrefs, "cast": cast}
+    cast = [n for n in cast if n not in staff]
+    return {"v": 2, "genre_path": path, "hrefs": hrefs, "cast": cast, "staff": staff}
 
 
 def genre_from_eplus(d: dict) -> str:
@@ -640,11 +727,11 @@ def enrich_from_eplus(f: bot.Fetcher, runs: list[Run], today: dt.date, max_fetch
     fetched = 0
     for r in runs:
         m = RE_EPLUS_ID.search(r.url or "")
-        if not m:
-            continue
+        if not m or r.genre not in ("", "演劇・その他", MUSICAL):
+            continue                          # 歌舞伎・コンサート等は詳細を取らない
         k = m.group(1)
         c = cache.get(k)
-        if (not c or (today - dt.date.fromisoformat(c["date"])).days > 7) and fetched < max_fetch:
+        if (not c or c.get("v") != 2 or (today - dt.date.fromisoformat(c["date"])).days > 7) and fetched < max_fetch:
             body = f.get(f"https://eplus.jp/sf/detail/{k}")
             fetched += 1
             if body:
@@ -655,6 +742,8 @@ def enrich_from_eplus(f: bot.Fetcher, runs: list[Run], today: dt.date, max_fetch
         g = genre_from_eplus(c)
         if g and (not r.genre or r.genre == "演劇・その他"):
             r.genre = g
+        if r.genre != MUSICAL:
+            continue                          # ミュージカル以外は出演者を持たない
         for n in c.get("cast", []):
             if n not in r.cast:
                 r.cast.append(n)
@@ -706,7 +795,7 @@ def enrich_from_official(f: bot.Fetcher, runs: list[Run], today: dt.date, max_fe
     fetched = 0
     for r in runs:
         u = r.url or ""
-        if not u.startswith("http") or "eplus.jp" in u or r.producer in ("shiki", "takara") or r.cast:
+        if not u.startswith("http") or "eplus.jp" in u or r.producer in ("shiki", "takara") or r.cast or r.genre != MUSICAL:
             continue
         if re.search(r"(misonoza|nissaytheatre|toshima-theatre|gingeki|kinokuniya|hakuhinkan|yaesu|tokyu-kabukicho|"
                      r"shochiku\.co\.jp/play/schedules/?$|theater-h\.jp/schedule)", u) and not re.search(r"/(lineup|event|archives)/.+", u):
@@ -875,11 +964,14 @@ def run(cfg: dict) -> dict:
     cache_path.parent.mkdir(exist_ok=True)
     cache_path.write_text(json.dumps(cache, ensure_ascii=False), "utf-8")
 
+    runs = classify_all(runs, musical_keys, cfg["filter"]["watchlist"])
     n = enrich_from_eplus(f, runs, today, sc.get("eplus_detail_max_fetch", 150))
     log(f"e+ 作品ページ（ジャンル・出演者）: 新規取得 {n}件")
     n = enrich_from_official(f, runs, today, sc.get("official_cast_max_fetch", 120))
     log(f"作品公式サイト（出演者）: 新規取得 {n}件")
-    runs = classify_all(runs, musical_keys, cfg["filter"]["watchlist"])
+    for r in runs:
+        if r.genre != MUSICAL:
+            r.cast = []                       # ミュージカル以外は出演者を出さない
     data = build(cfg, merge(runs), today, now, failed)
     out = ROOT / "docs" / "schedule"
     out.mkdir(parents=True, exist_ok=True)

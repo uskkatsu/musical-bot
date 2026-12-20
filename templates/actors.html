@@ -50,16 +50,15 @@ footer{padding:0 24px 30px;color:var(--sub);font-size:11.5px}
 <body>
 <header>
   <h1>俳優別 出演予定</h1>
-  <p class="lead">主要劇場の上演作品の出演者（e+の作品ページ・劇場公式の出演者欄）から、俳優ごとに今後の出演作を並べています。宝塚歌劇・劇団四季は対象外。バーにカーソルで詳細、バーをクリック（タップ）するとその作品の出演者だけを並べます。</p>
+  <p class="lead">主要劇場で上演されるミュージカルの出演者（e+の作品ページ・作品公式サイトの出演者欄。スタッフは除外）から、俳優ごとに今後の出演作を並べています。宝塚歌劇・劇団四季は対象外。バーにカーソルで詳細、バーをクリック（タップ）するとその作品の出演者だけを並べます。</p>
   <p class="nav"><a href="../schedule/">→ 劇場別スケジュール</a><a href="../tickets/">→ 向こう1週間の販売状況</a></p>
 </header>
 <div class="bar-ctl">
   <input type="search" id="q" placeholder="俳優名で検索（例：山崎育三郎）">
-  <label><input type="checkbox" id="mus" checked> ミュージカルに出演する人のみ</label>
+  <input type="checkbox" id="mus" checked hidden>
   <span>並び <select id="sort"><option value="n">向こう1年の出演本数</option><option value="next">次の出演が近い順</option><option value="name">名前</option></select></span>
   <span><span class="sw" style="background:var(--toho)"></span>東宝</span>
   <span><span class="sw" style="background:var(--other)"></span>その他のミュージカル</span>
-  <span><span class="sw" style="background:var(--nonmus)"></span>ミュージカル以外</span>
   <span class="count" id="count"></span>
 </div>
 <div class="chip" id="chip"></div>

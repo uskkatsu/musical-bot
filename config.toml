@@ -196,6 +196,7 @@ region = "東京"
 name = "東京国際フォーラム ホールC"
 size = "L"
 eplus = 1000122
+official = "forum"
 [[schedule.theaters]]
 region = "東京"
 name = "Kanadevia Hall"
@@ -381,7 +382,7 @@ name = "梅田芸術劇場 メインホール"
 size = "L"
 eplus = 5300290
 official = "blocks"
-official_spec = { url = "https://www.umegei.com/", block = '<div class="img_body">', title = '<div class="ttl">\s*<p>([\s\S]*?)</p>', pairs = '<p>([^<]{2,60})<br>\s*([^<]*\d{4}/\d{1,2}/\d{1,2}[^<]*)', venue_map = { "メインホール" = "梅田芸術劇場 メインホール", "ドラマシティ" = "梅田芸術劇場 シアター・ドラマシティ", "*" = "劇場リストで照合" }, link = 'class="detailBtn"><a href="([^"]+)"' }
+official_spec = { url = "https://www.umegei.com/", block = '<div class="img_body">', title = '<div class="ttl">\s*<p>([\s\S]*?)</p>', pairs = '<p>([^<]{2,60})<br>\s*([^<]*\d{4}(?:/\d{1,2}/\d{1,2}|年\s*\d{1,2}月)[^<]*)', venue_map = { "メインホール" = "梅田芸術劇場 メインホール", "ドラマシティ" = "梅田芸術劇場 シアター・ドラマシティ", "*" = "劇場リストで照合" }, link = '<a href="([^"]+)"' }
 [[schedule.theaters]]
 region = "大阪"
 name = "梅田芸術劇場 シアター・ドラマシティ"

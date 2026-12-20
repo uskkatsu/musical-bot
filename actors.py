@@ -42,8 +42,8 @@ def clean_name(raw: str) -> str | None:
 def build(sched: dict, today: dt.date) -> dict:
     actors: dict[str, list[dict]] = {}
     for r in sched["runs"]:
-        if r["p"] == "closed" or r["co"] in ("takara", "shiki"):
-            continue
+        if r["p"] == "closed" or r["co"] in ("takara", "shiki") or r.get("genre") != "ミュージカル":
+            continue                                   # ミュージカルのみ
         if re.search(r"宝塚歌劇|劇団四季", r["title"]):
             continue
         seen = set()
