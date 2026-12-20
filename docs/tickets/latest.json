@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T15:30:22.796040+09:00",
+ "generated": "2026-12-20T20:16:22.103156+09:00",
  "start": "2026-12-20",
  "days": 7,
  "shows": [
@@ -103,7 +103,7 @@
     {
      "date": "2026-12-21",
      "time": "17:30",
-     "status": "avail",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -189,7 +189,7 @@
     {
      "date": "2026-12-20",
      "time": "16:00",
-     "status": "avail",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -268,7 +268,7 @@
     {
      "date": "2026-12-24",
      "time": "13:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -276,7 +276,7 @@
     {
      "date": "2026-12-24",
      "time": "18:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -347,7 +347,7 @@
     {
      "date": "2026-12-24",
      "time": "12:15",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -402,7 +402,7 @@
     {
      "date": "2026-12-22",
      "time": "13:00",
-     "status": "avail",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -536,7 +536,7 @@
     {
      "date": "2026-12-21",
      "time": "13:30",
-     "status": "avail",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -544,7 +544,7 @@
     {
      "date": "2026-12-21",
      "time": "18:00",
-     "status": "avail",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -561,6 +561,52 @@
      "date": "2026-12-22",
      "time": "17:00",
      "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "キーウ・クラシック・バレエ 2026",
+   "venue": "新宿文化センター 大ホール",
+   "url": "https://eplus.jp/sf/detail/0222900001-P0030247P021006?P1=0817",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "15:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ジャック・ザ・リッパー",
+   "venue": "彩の国さいたま芸術劇場 大ホール",
+   "url": "https://eplus.jp/sf/detail/0806820001-P0030002P021003?P1=0817",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "12:30",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "17:30",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "13:30",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -599,7 +645,7 @@
     {
      "date": "2026-12-24",
      "time": "19:00",
-     "status": "avail",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -856,7 +902,7 @@
     {
      "date": "2026-12-23",
      "time": "13:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -864,7 +910,7 @@
     {
      "date": "2026-12-23",
      "time": "18:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -1110,7 +1156,7 @@
     {
      "date": "2026-12-23",
      "time": "13:00",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -1181,7 +1227,7 @@
     {
      "date": "2026-12-24",
      "time": "13:30",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -1252,7 +1298,7 @@
     {
      "date": "2026-12-26",
      "time": "13:00",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -1330,7 +1376,7 @@
     {
      "date": "2026-12-22",
      "time": "18:30",
-     "status": "few",
+     "status": "avail",
      "sources": [
       "劇団四季"
      ]
@@ -1338,7 +1384,7 @@
     {
      "date": "2026-12-23",
      "time": "13:30",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -1525,7 +1571,7 @@
     {
      "date": "2026-12-22",
      "time": "18:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
