@@ -142,6 +142,8 @@ class TheaterIndex:
         name = re.sub(r"\s+", " ", nfkc(re.sub(r"[【\[][^】\]]*[】\]]|\(.*?\)|（.*?）", "", text))).strip(" ・/")
         if not (2 <= len(name) <= 30) or re.search(r"\d{4}|公演|ほか|他$|各地|全国|予定|未定|配信", name):
             return None
+        if not re.search(r"劇場|ホール|シアター|座$|座\b|会館|センター|アリーナ|ドーム|HALL|Hall|THEATER|THEATRE|Theater|Theatre|ARENA", name):
+            return None                      # 「東京・大阪」「福岡」のような地名だけのものは会場ではない
         region = {"東京": "東京", "神奈川": "東京", "埼玉": "東京", "千葉": "東京", "愛知": "名古屋", "名古屋": "名古屋",
                   "大阪": "大阪", "兵庫": "大阪", "京都": "大阪", "福岡": "福岡"}.get(region_hint.strip("【】[] ")) \
             or region_of(text)

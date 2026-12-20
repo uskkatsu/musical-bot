@@ -429,14 +429,6 @@
    "tour": false
   },
   {
-   "region": "大阪",
-   "name": "東京・大阪",
-   "size": "M",
-   "failed": false,
-   "extra": true,
-   "tour": false
-  },
-  {
    "region": "兵庫",
    "name": "宝塚大劇場",
    "size": "L",
@@ -6279,22 +6271,6 @@
     "GUESTゲスト",
     "COMINGSOON"
    ],
-   "beyond": false
-  },
-  {
-   "t": "東京・大阪",
-   "title": "ミュージカル『アナスタシア』",
-   "from": "2028-04-01",
-   "to": "2028-06-30",
-   "p": "month",
-   "co": "other",
-   "src": [
-    "劇場公式"
-   ],
-   "url": "https://www.anastasia-musical-japan.jp/",
-   "note": "",
-   "genre": "ミュージカル",
-   "cast": [],
    "beyond": false
   },
   {
