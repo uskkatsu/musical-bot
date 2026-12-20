@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T12:35:46.309174+09:00",
+ "generated": "2026-12-20T13:14:16.711620+09:00",
  "start": "2026-12-20",
  "days": 7,
  "shows": [
@@ -11,7 +11,7 @@
     {
      "date": "2026-12-20",
      "time": "13:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -19,7 +19,7 @@
     {
      "date": "2026-12-21",
      "time": "13:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -27,7 +27,7 @@
     {
      "date": "2026-12-21",
      "time": "18:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -35,7 +35,7 @@
     {
      "date": "2026-12-22",
      "time": "13:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -43,7 +43,7 @@
     {
      "date": "2026-12-23",
      "time": "13:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -95,7 +95,7 @@
     {
      "date": "2026-12-20",
      "time": "12:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -181,7 +181,7 @@
     {
      "date": "2026-12-20",
      "time": "12:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -199,7 +199,8 @@
      "time": "14:00",
      "status": "avail",
      "sources": [
-      "e+"
+      "e+",
+      "ぴあ"
      ]
     },
     {
@@ -207,7 +208,8 @@
      "time": "14:00",
      "status": "avail",
      "sources": [
-      "e+"
+      "e+",
+      "ぴあ"
      ]
     },
     {
@@ -215,7 +217,8 @@
      "time": "18:30",
      "status": "avail",
      "sources": [
-      "e+"
+      "e+",
+      "ぴあ"
      ]
     },
     {
@@ -223,7 +226,8 @@
      "time": "14:00",
      "status": "avail",
      "sources": [
-      "e+"
+      "e+",
+      "ぴあ"
      ]
     },
     {
@@ -231,7 +235,8 @@
      "time": "18:30",
      "status": "avail",
      "sources": [
-      "e+"
+      "e+",
+      "ぴあ"
      ]
     },
     {
@@ -239,7 +244,8 @@
      "time": "12:00",
      "status": "avail",
      "sources": [
-      "e+"
+      "e+",
+      "ぴあ"
      ]
     }
    ]
@@ -252,7 +258,7 @@
     {
      "date": "2026-12-21",
      "time": "13:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -260,7 +266,7 @@
     {
      "date": "2026-12-23",
      "time": "13:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -315,7 +321,7 @@
     {
      "date": "2026-12-20",
      "time": "12:15",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -323,7 +329,7 @@
     {
      "date": "2026-12-22",
      "time": "12:15",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -331,7 +337,7 @@
     {
      "date": "2026-12-23",
      "time": "12:15",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -339,7 +345,7 @@
     {
      "date": "2026-12-23",
      "time": "18:15",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -386,7 +392,7 @@
     {
      "date": "2026-12-20",
      "time": "12:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -394,7 +400,7 @@
     {
      "date": "2026-12-20",
      "time": "16:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -410,7 +416,7 @@
     {
      "date": "2026-12-22",
      "time": "18:30",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -449,7 +455,7 @@
     {
      "date": "2026-12-20",
      "time": "12:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -529,21 +535,6 @@
    ]
   },
   {
-   "title": "RISE WORLD SERIES 2026 TOKYO Final",
-   "venue": "Kanadevia Hall",
-   "url": "https://eplus.jp/sf/detail/0144140001-P0030385P021001?P1=0817",
-   "perfs": [
-    {
-     "date": "2026-12-20",
-     "time": "",
-     "status": "soldout",
-     "sources": [
-      "e+"
-     ]
-    }
-   ]
-  },
-  {
    "title": "私、こんな役、演じてみたいんですけど。",
    "venue": "日本青年館ホール",
    "url": "https://eplus.jp/sf/detail/4589890002-P0030004P021004?P1=0817",
@@ -551,7 +542,7 @@
     {
      "date": "2026-12-20",
      "time": "18:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -598,7 +589,7 @@
     {
      "date": "2026-12-20",
      "time": "13:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -606,7 +597,7 @@
     {
      "date": "2026-12-21",
      "time": "14:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -614,7 +605,7 @@
     {
      "date": "2026-12-23",
      "time": "14:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -656,65 +647,8 @@
   {
    "title": "エレクトラ",
    "venue": "東京建物 ぴあ シアター",
-   "url": "https://t.pia.jp/pia/ticketInformation.do?eventCd=2627237&rlsCd=008",
-   "perfs": [
-    {
-     "date": "2026-12-22",
-     "time": "13:00",
-     "status": "avail",
-     "sources": [
-      "ぴあ"
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "time": "18:00",
-     "status": "avail",
-     "sources": [
-      "ぴあ"
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "13:00",
-     "status": "avail",
-     "sources": [
-      "ぴあ"
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "time": "13:00",
-     "status": "avail",
-     "sources": [
-      "ぴあ"
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "time": "18:00",
-     "status": "avail",
-     "sources": [
-      "ぴあ"
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "time": "12:30",
-     "status": "avail",
-     "sources": [
-      "ぴあ"
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "time": "17:30",
-     "status": "avail",
-     "sources": [
-      "ぴあ"
-     ]
-    }
-   ]
+   "url": "https://horipro-stage.jp/stage/electra2026/",
+   "perfs": []
   },
   {
    "title": "あんさんぶるスターズ!!THE STAGE",
@@ -771,7 +705,7 @@
     {
      "date": "2026-12-20",
      "time": "17:30",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -786,7 +720,7 @@
     {
      "date": "2026-12-20",
      "time": "12:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -864,7 +798,7 @@
     {
      "date": "2026-12-20",
      "time": "13:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -935,7 +869,7 @@
     {
      "date": "2026-12-20",
      "time": "17:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -988,7 +922,7 @@
     {
      "date": "2026-12-20",
      "time": "14:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -1003,7 +937,7 @@
     {
      "date": "2026-12-20",
      "time": "13:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -1011,7 +945,7 @@
     {
      "date": "2026-12-21",
      "time": "13:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -1074,7 +1008,7 @@
     {
      "date": "2026-12-20",
      "time": "13:00",
-     "status": "avail",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -1122,45 +1056,6 @@
    ]
   },
   {
-   "title": "シンデレラ",
-   "venue": "三越劇場",
-   "url": "https://eplus.jp/sf/detail/0378580001-P0030017P021001?P1=0817",
-   "perfs": [
-    {
-     "date": "2026-12-25",
-     "time": "11:00",
-     "status": "avail",
-     "sources": [
-      "e+"
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "time": "14:30",
-     "status": "avail",
-     "sources": [
-      "e+"
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "time": "11:00",
-     "status": "avail",
-     "sources": [
-      "e+"
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "time": "14:30",
-     "status": "avail",
-     "sources": [
-      "e+"
-     ]
-    }
-   ]
-  },
-  {
    "title": "望まぬ路線変更",
    "venue": "三越劇場",
    "url": "https://eplus.jp/sf/detail/4631800001-P0030001P021004?P1=0817",
@@ -1168,7 +1063,7 @@
     {
      "date": "2026-12-20",
      "time": "13:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -1183,7 +1078,7 @@
     {
      "date": "2026-12-20",
      "time": "13:30",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -1204,7 +1099,7 @@
     {
      "date": "2026-12-20",
      "time": "13:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -1225,7 +1120,7 @@
     {
      "date": "2026-12-20",
      "time": "12:30",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -1235,7 +1130,8 @@
      "time": "13:30",
      "status": "soldout",
      "sources": [
-      "e+"
+      "e+",
+      "ぴあ"
      ]
     },
     {
@@ -1243,7 +1139,8 @@
      "time": "18:30",
      "status": "soldout",
      "sources": [
-      "e+"
+      "e+",
+      "ぴあ"
      ]
     },
     {
@@ -1251,7 +1148,8 @@
      "time": "13:30",
      "status": "soldout",
      "sources": [
-      "e+"
+      "e+",
+      "ぴあ"
      ]
     },
     {
@@ -1259,15 +1157,17 @@
      "time": "18:30",
      "status": "soldout",
      "sources": [
-      "e+"
+      "e+",
+      "ぴあ"
      ]
     },
     {
      "date": "2026-12-25",
      "time": "13:30",
-     "status": "soldout",
+     "status": "few",
      "sources": [
-      "e+"
+      "e+",
+      "ぴあ"
      ]
     },
     {
@@ -1275,7 +1175,8 @@
      "time": "12:30",
      "status": "soldout",
      "sources": [
-      "e+"
+      "e+",
+      "ぴあ"
      ]
     },
     {
@@ -1283,7 +1184,8 @@
      "time": "17:30",
      "status": "soldout",
      "sources": [
-      "e+"
+      "e+",
+      "ぴあ"
      ]
     }
    ]
@@ -1304,7 +1206,7 @@
     {
      "date": "2026-12-22",
      "time": "18:00",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -1525,7 +1427,7 @@
     {
      "date": "2026-12-20",
      "time": "13:00",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -1707,35 +1609,10 @@
    ]
   },
   {
-   "title": "星影の人",
+   "title": "星影の人−沖田総司・まぼろしの青春−",
    "venue": "御園座",
-   "url": "https://t.pia.jp/pia/ticketInformation.do?eventCd=2622938&rlsCd=001",
-   "perfs": [
-    {
-     "date": "2026-12-25",
-     "time": "14:00",
-     "status": "avail",
-     "sources": [
-      "ぴあ"
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "time": "12:30",
-     "status": "avail",
-     "sources": [
-      "ぴあ"
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "time": "17:30",
-     "status": "avail",
-     "sources": [
-      "ぴあ"
-     ]
-    }
-   ]
+   "url": "https://www.misonoza.co.jp/lineup/month261225.html",
+   "perfs": []
   },
   {
    "title": "三浦大知",
@@ -1745,7 +1622,7 @@
     {
      "date": "2026-12-20",
      "time": "16:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -1821,7 +1698,7 @@
     {
      "date": "2026-12-24",
      "time": "13:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -1829,7 +1706,7 @@
     {
      "date": "2026-12-26",
      "time": "11:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -1837,7 +1714,7 @@
     {
      "date": "2026-12-26",
      "time": "15:30",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -1873,7 +1750,7 @@
     {
      "date": "2026-12-25",
      "time": "18:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
