@@ -63,11 +63,17 @@ def log(*a):
 
 # ---------------------------------------------------------------- HTTP（robots遵守・ホスト毎間隔）
 class Fetcher:
+    """robots.txt 遵守・ホストごとの間隔・429 で当該ホストを停止する取得器。"""
+
+    # 負荷に敏感なサイトは間隔を広げる（秒）
+    HOST_DELAY = {"t.pia.jp": 6.0, "l-tike.com": 4.0}
+
     def __init__(self, delay_sec: float = 2.0, timeout: int = 20):
         self.delay = delay_sec
         self.timeout = timeout
-        self._robots: dict[str, urllib.robotparser.RobotFileParser | None] = {}
+        self._robots: dict[str, object] = {}
         self._last: dict[str, float] = {}
+        self.blocked: set[str] = set()   # 429 を返したホスト（この実行中は以後アクセスしない）
 
     def _allowed(self, url: str) -> bool:
         p = urllib.parse.urlsplit(url)
@@ -75,24 +81,27 @@ class Fetcher:
         if base not in self._robots:
             rp = urllib.robotparser.RobotFileParser()
             try:
-                raw = self._raw(base + "/robots.txt", check=False)
+                raw = self._raw(base + "/robots.txt")
                 rp.parse(raw.decode("utf-8", "replace").splitlines())
                 self._robots[base] = rp
             except urllib.error.HTTPError as e:
-                # 404等 = 制限なし、401/403 = 全面禁止とみなす（RFC 9309）
-                self._robots[base] = None if e.code >= 500 or e.code in (401, 403) else "open"  # type: ignore
-            except Exception:
+                # RFC 9309 2.3.1: 4xx は「制限なし」、5xx は「全面禁止」とみなす
+                self._robots[base] = "open" if 400 <= e.code < 500 else None
+                log(f"  [robots] {base}/robots.txt → HTTP {e.code}（{'制限なし扱い' if 400 <= e.code < 500 else '全面禁止扱い'}）")
+            except Exception as e:
                 self._robots[base] = None
+                log(f"  [robots] {base}/robots.txt 取得失敗 {e}（全面禁止扱い）")
         rp = self._robots[base]
         if rp == "open":
             return True
         if rp is None:
             return False
-        return rp.can_fetch(USER_AGENT, url)
+        return rp.can_fetch(USER_AGENT, url)  # type: ignore[union-attr]
 
-    def _raw(self, url: str, check: bool = True, headers: dict | None = None) -> bytes:
+    def _raw(self, url: str, headers: dict | None = None) -> bytes:
         host = urllib.parse.urlsplit(url).netloc
-        wait = self.delay - (time.time() - self._last.get(host, 0))
+        delay = self.HOST_DELAY.get(host, self.delay)
+        wait = delay - (time.time() - self._last.get(host, 0))
         if wait > 0:
             time.sleep(wait)
         req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept-Language": "ja", **(headers or {})})
@@ -103,11 +112,21 @@ class Fetcher:
             self._last[host] = time.time()
 
     def get(self, url: str, headers: dict | None = None) -> bytes | None:
+        host = urllib.parse.urlsplit(url).netloc
+        if host in self.blocked:
+            return None
         if not self._allowed(url):
             log(f"  [robots] 取得禁止のためスキップ: {url}")
             return None
         try:
             return self._raw(url, headers=headers)
+        except urllib.error.HTTPError as e:
+            if e.code == 429:
+                self.blocked.add(host)
+                log(f"  [429] {host} がアクセス過多を返したため、この実行では以後アクセスしません")
+            else:
+                log(f"  [error] {url}: HTTP {e.code}")
+            return None
         except Exception as e:
             log(f"  [error] {url}: {e}")
             return None
