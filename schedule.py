@@ -591,42 +591,63 @@ def build(cfg: dict, runs: list[Run], today: dt.date, generated: dt.datetime, fa
 
 
 def render(data: dict) -> str:
-        def officials():
+    tpl = (ROOT / "templates" / "schedule.html").read_text("utf-8")
+    payload = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+    return tpl.replace("/*__DATA__*/null", payload)
+
+
+def run(cfg: dict) -> dict:
+    now = dt.datetime.now(JST)
+    today = now.date()
+    sc = cfg["schedule"]
+    index = TheaterIndex(sc["theaters"])
+    f = bot.Fetcher(cfg["fetch"]["delay_sec"])
+    runs: list[Run] = []
+    failed: list[str] = []
+
+    def source(name, fn):
+        try:
+            got = fn()
+            log(f"{name}: {len(got)}件")
+            return got
+        except Exception as e:
+            log(f"{name}: 取得失敗 {e!r}")
+            return []
+
+    def toho():
+        body = f.get("https://www.toho.co.jp/stage/lineup/json/lineup.json")
+        return parse_toho(json.loads(body), index, today) if body else []
+
+    def shiki():
+        body = f.get("https://www.shiki.jp/api_stage_list", headers=tw.SHIKI_XHR)
+        return shiki_runs(json.loads(body), index) if body else []
+
+    def takara():
+        out = []
+        for path in ("/revue/index.html", "/revue/other.html"):
+            body = f.get("https://kageki.hankyu.co.jp" + path)
+            if body:
+                out += parse_takarazuka(body.decode("utf-8", "replace"), index, today, "https://kageki.hankyu.co.jp")
+        return out
+
+    def shochiku():
+        out = []
+        for p in range(1, 6):
+            body = f.get("https://www.shochiku.co.jp/play/schedules/" + ("" if p == 1 else f"?pageno={p}"))
+            if not body:
+                break
+            page = body.decode("utf-8", "replace")
+            out += parse_shochiku(page, index, today)
+            if f"pageno={p + 1}" not in page:
+                break
+        return out
+
+    def officials():
         out = []
         for t in sc["theaters"]:
             try:
                 got = fetch_official(f, t, today)
                 if got is None:
-                    continue
-                log(f"  公式 {t['name']}: {len(got)}件")
-                out += got
-            except Exception as e:
-                log(f"  公式 {t['name']}: 取得失敗 {e!r}")
-        return out
-
- "orders": "Q1jBflEv", "offset": 0, "limit": 50}
-                    import base64
-                    body = f.get("https://api.cms.studiodesignapp.com/v2/search?q="
-                                 + base64.b64encode(json.dumps(q, separators=(",", ":")).encode()).decode())
-                    got = parse_yaesu(json.loads(body), t["name"]) if body else []
-                elif kind == "misonoza":
-                    body = f.get("https://www.misonoza.co.jp/lineup/")
-                    got = parse_misonoza(body.decode("utf-8", "replace"), t["name"], today) if body else []
-                elif kind == "orb":
-                    body = f.get("https://theatre-orb.com/data/calendar/japanese/orb.json")
-                    got = parse_orb(json.loads(body), t["name"]) if body else []
-                elif kind == "tdp":
-                    body = f.get("https://tdp.tv-asahi.co.jp/theater/event/json/lineup.json")
-                    got = parse_tdp(json.loads(body), t["name"]) if body else []
-                elif kind == "blocks":
-                    spec = t["official_spec"]
-                    body = f.get(spec["url"])
-                    got = parse_official_blocks(body.decode("utf-8", "replace"), spec, t["name"], today) if body else []
-                elif kind == "generic":
-                    u = t["official_url"]
-                    body = f.get(u)
-                    got = parse_official_generic(body.decode("utf-8", "replace"), t["name"], today, u) if body else []
-                else:
                     continue
                 log(f"  公式 {t['name']}: {len(got)}件")
                 out += got

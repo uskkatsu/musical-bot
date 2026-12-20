@@ -123,6 +123,24 @@ class Sources(unittest.TestCase):
         self.assertEqual((tw_.start, tw_.end), (dt.date(2026, 11, 18), dt.date(2026, 11, 19)))
         self.assertEqual(tw_.cast, ["湖月わたる", "彩凪翔", "朴璐美", "真風涼帆"])
 
+    def test_official_blocks(self):
+        page = ('<section id="e001375" class="musical"><div class="txtArea"><h3><a href="/event/001375/"> ミュージカル『イザボー』 </a></h3>'
+                '<dl class="date"><dt>［公演日］</dt> <dd>2027年 1月18日 (月) ～2027年 2月 1日 (月)</dd></dl></div></section>')
+        spec = {"url": "https://toshima-theatre.jp/event/", "block": '<section id="e\\d+',
+                "title": "<h3>([\\s\\S]*?)</h3>", "date": "［公演日］</dt>\\s*<dd>([\\s\\S]*?)</dd>", "link": '<h3><a href="([^"]+)"'}
+        rs = sc.parse_official_blocks(page, spec, "東京建物ブリリアホール", TODAY)
+        self.assertEqual(len(rs), 1)
+        self.assertEqual((rs[0].title, rs[0].start, rs[0].end), ("ミュージカル『イザボー』", dt.date(2027, 1, 18), dt.date(2027, 2, 1)))
+        self.assertEqual(rs[0].url, "https://toshima-theatre.jp/event/001375/")
+
+    def test_config_specs_compile(self):
+        import re, tomllib
+        cfg = tomllib.loads((Path(sc.__file__).parent / "config.toml").read_text("utf-8"))
+        for t in cfg["schedule"]["theaters"]:
+            for k in ("block", "title", "date", "venue", "link"):
+                if t.get("official_spec", {}).get(k):
+                    re.compile(t["official_spec"][k])
+
     def test_classify(self):
         c = lambda t, keys=set(): sc.classify(t, keys, [tw.show_key(w) for w in CFG["filter"]["watchlist"]])
         self.assertEqual(c("ミュージカル『RRR』"), "ミュージカル")
