@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T10:18+09:00",
+ "generated": "2026-12-20T10:41+09:00",
  "today": "2026-12-20",
  "start": "2026-12-01",
  "end": "2028-01-01",
@@ -80,7 +80,7 @@
    "region": "東京",
    "name": "新国立劇場 中劇場",
    "size": "L",
-   "failed": true
+   "failed": false
   },
   {
    "region": "東京",
@@ -278,7 +278,7 @@
    "region": "大阪",
    "name": "オリックス劇場",
    "size": "L",
-   "failed": true
+   "failed": false
   },
   {
    "region": "兵庫",
@@ -623,6 +623,25 @@
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "Kanadevia Hall",
+   "title": "『Ave Mare(アヴェ マーレ)!』",
+   "from": "2027-04-11",
+   "to": "2027-04-17",
+   "p": "day",
+   "co": "takara",
+   "src": [
+    "宝塚歌劇"
+   ],
+   "url": "https://kageki.hankyu.co.jp/revue/2027/nigitatsunoumi/index.html",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [
+    "永久輝せあ",
+    "星空美咲"
+   ],
    "beyond": false
   },
   {
@@ -1247,7 +1266,7 @@
    ],
    "url": "https://eplus.jp/sf/detail/3571290001-P0030003P021001?P1=0817",
    "note": "",
-   "genre": "ミュージカル",
+   "genre": "演劇・その他",
    "cast": [],
    "beyond": false
   },
@@ -1280,6 +1299,182 @@
    "url": "https://eplus.jp/sf/detail/3756900016-P0030026P021001?P1=0817",
    "note": "",
    "genre": "演芸",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "オリックス劇場",
+   "title": "syudou",
+   "from": "2026-12-19",
+   "to": "2026-12-19",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "e+"
+   ],
+   "url": "https://eplus.jp/sf/detail/3789170001-P0030018P021001?P1=0817",
+   "note": "",
+   "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "オリックス劇場",
+   "title": "Crossroads",
+   "from": "2027-01-23",
+   "to": "2027-01-24",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "e+"
+   ],
+   "url": "https://eplus.jp/sf/detail/0170540001-P0030472P021002?P1=0817",
+   "note": "",
+   "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "オリックス劇場",
+   "title": "徳永英明",
+   "from": "2027-01-25",
+   "to": "2027-01-25",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "e+"
+   ],
+   "url": "https://eplus.jp/sf/detail/0013710001-P0030536P021001?P1=0817",
+   "note": "",
+   "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "オリックス劇場",
+   "title": "スターダスト☆レビュー",
+   "from": "2027-01-30",
+   "to": "2027-01-31",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "e+"
+   ],
+   "url": "https://eplus.jp/sf/detail/0114690001-P0031037P021002?P1=0817",
+   "note": "",
+   "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "オリックス劇場",
+   "title": "モンティ・パイソンのSPAMALOT",
+   "from": "2027-02-05",
+   "to": "2027-02-08",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "e+"
+   ],
+   "url": "https://eplus.jp/sf/detail/0642060001-P0030024P021006?P1=0817",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "オリックス劇場",
+   "title": "イザボー",
+   "from": "2027-02-12",
+   "to": "2027-02-14",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "e+"
+   ],
+   "url": "https://eplus.jp/sf/detail/3969080001-P0030005P021003?P1=0817",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "オリックス劇場",
+   "title": "野口五郎 billboard classics 野口五郎 PREMIUM SYMPHONIC CONCERT 2027",
+   "from": "2027-02-23",
+   "to": "2027-02-23",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "e+"
+   ],
+   "url": "https://eplus.jp/sf/detail/0536750001-P0030132P021001?P1=0817",
+   "note": "",
+   "genre": "コンサート",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "オリックス劇場",
+   "title": "よ~い!スターと!トビダスクール 冬の遠足(えんそく)ライブ",
+   "from": "2027-02-27",
+   "to": "2027-02-28",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "e+"
+   ],
+   "url": "https://eplus.jp/sf/detail/4569300002-P0030004P021002?P1=0817",
+   "note": "",
+   "genre": "コンサート",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "オリックス劇場",
+   "title": "Aooo",
+   "from": "2027-04-18",
+   "to": "2027-04-18",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "e+"
+   ],
+   "url": "https://eplus.jp/sf/detail/4199370001-P0030019P021001?P1=0817",
+   "note": "",
+   "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "オリックス劇場",
+   "title": "あの素晴しい歌をもう一度コンサート2027大阪",
+   "from": "2027-04-19",
+   "to": "2027-04-19",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "e+"
+   ],
+   "url": "https://eplus.jp/sf/detail/0184630002-P0030036P021001?P1=0817",
+   "note": "",
+   "genre": "コンサート",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "オリックス劇場",
+   "title": "川崎鷹也",
+   "from": "2027-05-27",
+   "to": "2027-05-27",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "e+"
+   ],
+   "url": "https://eplus.jp/sf/detail/3325580001-P0030057P021001?P1=0817",
+   "note": "",
+   "genre": "演劇・その他",
    "cast": [],
    "beyond": false
   },
@@ -1351,7 +1546,7 @@
    "t": "サンシャイン劇場",
    "title": "イヴ・サンローラン",
    "from": "2027-02-27",
-   "to": "2027-03-01",
+   "to": "2027-03-09",
    "p": "day",
    "co": "other",
    "src": [
@@ -1360,6 +1555,22 @@
    "url": "https://eplus.jp/sf/detail/2787340001-P0030003P021010?P1=0817",
    "note": "",
    "genre": "ミュージカル",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "サンシャイン劇場",
+   "title": "放送禁止2027",
+   "from": "2027-03-11",
+   "to": "2027-03-14",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "e+"
+   ],
+   "url": "https://eplus.jp/sf/detail/2279320001-P0030011P021003?P1=0817",
+   "note": "",
+   "genre": "演劇・その他",
    "cast": [],
    "beyond": false
   },
@@ -1504,7 +1715,6 @@
    "p": "day",
    "co": "toho",
    "src": [
-    "e+",
     "東宝"
    ],
    "url": "https://www.tohostage.com/nostalgic_cabaret/",
@@ -2297,18 +2507,98 @@
   },
   {
    "t": "宝塚大劇場",
-   "title": "天穹のアルテミス",
-   "from": "2027-01-13",
-   "to": "2027-01-13",
+   "title": "『天穹のアルテミス』 / 『Belle Époque(ベル エポック)』",
+   "from": "2026-12-12",
+   "to": "2027-01-24",
    "p": "day",
    "co": "takara",
    "src": [
-    "e+"
+    "e+",
+    "宝塚歌劇"
    ],
-   "url": "https://eplus.jp/sf/detail/0014480201-P0030522P021001?P1=0817",
+   "url": "https://kageki.hankyu.co.jp/revue/2027/thelondonway/index.html",
    "note": "",
    "genre": "ミュージカル",
-   "cast": [],
+   "cast": [
+    "鳳月杏",
+    "天紫珠李"
+   ],
+   "beyond": false
+  },
+  {
+   "t": "宝塚大劇場",
+   "title": "『The London Way』 / 『Ivresse Vague(イヴレス ヴァーグ)』",
+   "from": "2027-01-30",
+   "to": "2027-03-14",
+   "p": "day",
+   "co": "takara",
+   "src": [
+    "宝塚歌劇"
+   ],
+   "url": "https://kageki.hankyu.co.jp/revue/2027/kageronogotoku/index.html",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [
+    "桜木みなと",
+    "春乃さくら"
+   ],
+   "beyond": false
+  },
+  {
+   "t": "宝塚大劇場",
+   "title": "『陽炎(かげろう)のごとく』 / 『Buena Vista(ブエナ ビスタ)!!』",
+   "from": "2027-03-20",
+   "to": "2027-05-02",
+   "p": "day",
+   "co": "takara",
+   "src": [
+    "宝塚歌劇"
+   ],
+   "url": "https://kageki.hankyu.co.jp/revue/2027/abunaideka/index.html",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [
+    "朝美絢",
+    "音彩唯"
+   ],
+   "beyond": false
+  },
+  {
+   "t": "宝塚大劇場",
+   "title": "『あぶない刑事』 / 『PURE LOVE!!』",
+   "from": "2027-05-08",
+   "to": "2027-06-20",
+   "p": "day",
+   "co": "takara",
+   "src": [
+    "宝塚歌劇"
+   ],
+   "url": "https://kageki.hankyu.co.jp/revue/2027/watashinoshiawasenakekkon/index.html",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [
+    "暁千星",
+    "詩ちづる"
+   ],
+   "beyond": false
+  },
+  {
+   "t": "宝塚大劇場",
+   "title": "『わたしの幸せな結婚』 / 『MANHATTAN FOLLIES』",
+   "from": "2027-06-26",
+   "to": "2027-08-08",
+   "p": "day",
+   "co": "takara",
+   "src": [
+    "宝塚歌劇"
+   ],
+   "url": "",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [
+    "永久輝せあ",
+    "星空美咲"
+   ],
    "beyond": false
   },
   {
@@ -2646,6 +2936,70 @@
    "beyond": false
   },
   {
+   "t": "新国立劇場 中劇場",
+   "title": "国立劇場主催 令和9年初春歌舞伎公演",
+   "from": "2027-01-08",
+   "to": "2027-01-26",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "e+"
+   ],
+   "url": "https://eplus.jp/sf/detail/3993920001-P0030099P021002?P1=0817",
+   "note": "",
+   "genre": "歌舞伎",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "新国立劇場 中劇場",
+   "title": "ペトルウシュカ",
+   "from": "2027-01-30",
+   "to": "2027-01-31",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "e+"
+   ],
+   "url": "https://eplus.jp/sf/detail/4573970001-P0030001P021001?P1=0817",
+   "note": "",
+   "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "新国立劇場 中劇場",
+   "title": "CACTI",
+   "from": "2027-02-06",
+   "to": "2027-02-07",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "e+"
+   ],
+   "url": "https://eplus.jp/sf/detail/0035570048-P0030092P021001?P1=0817",
+   "note": "",
+   "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "新国立劇場 中劇場",
+   "title": "キングアーサー",
+   "from": "2027-03-06",
+   "to": "2027-03-28",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "e+"
+   ],
+   "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [],
+   "beyond": false
+  },
+  {
    "t": "新橋演舞場",
    "title": "2026年劇団☆新感線46周年興行・冬公演 いのうえ歌舞伎『髑髏城の七人 LAST STAND』",
    "from": "2026-11-14",
@@ -2687,7 +3041,6 @@
    "p": "day",
    "co": "other",
    "src": [
-    "e+",
     "松竹"
    ],
    "url": "https://www.shochiku.co.jp/play/schedules/detail/2702_enbujo/",
@@ -2723,22 +3076,6 @@
     "松竹"
    ],
    "url": "https://www.shochiku.co.jp/play/schedules/detail/202703enbujo_funaki/",
-   "note": "",
-   "genre": "演劇・その他",
-   "cast": [],
-   "beyond": false
-  },
-  {
-   "t": "新橋演舞場",
-   "title": "応援+カード",
-   "from": "2027-03-20",
-   "to": "2027-03-22",
-   "p": "day",
-   "co": "other",
-   "src": [
-    "e+"
-   ],
-   "url": "https://eplus.jp/sf/detail/4518110001-P0030004P021001?P1=0817",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -3129,6 +3466,24 @@
    "beyond": false
   },
   {
+   "t": "日本青年館ホール",
+   "title": "『にぎたつの海に月出づ』",
+   "from": "2027-04-05",
+   "to": "2027-04-14",
+   "p": "day",
+   "co": "takara",
+   "src": [
+    "宝塚歌劇"
+   ],
+   "url": "https://kageki.hankyu.co.jp/revue/2027/eire/index.html",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [
+    "極美慎"
+   ],
+   "beyond": false
+  },
+  {
    "t": "日生劇場",
    "title": "ミュージカル『ラ・カージュ・オ・フォール』",
    "from": "2026-12-09",
@@ -3279,7 +3634,7 @@
    "t": "明治座",
    "title": "坂本冬美 歌手生活40周年記念公演~今日から明日へ~",
    "from": "2027-02-12",
-   "to": "2027-02-28",
+   "to": "2027-02-21",
    "p": "day",
    "co": "other",
    "src": [
@@ -3353,6 +3708,44 @@
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "東京国際フォーラム ホールC",
+   "title": "『Monte-Cristo(モンテ・クリスト) -le spectacle musical-』",
+   "from": "2027-01-07",
+   "to": "2027-01-20",
+   "p": "day",
+   "co": "takara",
+   "src": [
+    "宝塚歌劇"
+   ],
+   "url": "https://kageki.hankyu.co.jp/revue/2027/snowing/index.html",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [
+    "朝美絢",
+    "音彩唯"
+   ],
+   "beyond": false
+  },
+  {
+   "t": "東京国際フォーラム ホールC",
+   "title": "『大奥』",
+   "from": "2027-02-07",
+   "to": "2027-02-19",
+   "p": "day",
+   "co": "takara",
+   "src": [
+    "宝塚歌劇"
+   ],
+   "url": "https://kageki.hankyu.co.jp/revue/2027/iamheathcliff/index.html",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [
+    "暁千星",
+    "詩ちづる"
+   ],
    "beyond": false
   },
   {
@@ -3463,7 +3856,7 @@
    ],
    "url": "https://eplus.jp/sf/detail/3983770001-P0030006P021014?P1=0817",
    "note": "",
-   "genre": "ミュージカル",
+   "genre": "演劇・その他",
    "cast": [],
    "beyond": false
   },
@@ -3612,6 +4005,120 @@
    "beyond": false
   },
   {
+   "t": "東京宝塚劇場",
+   "title": "『エリザベート-愛と死の輪舞(ロンド)-』",
+   "from": "2026-12-19",
+   "to": "2027-02-07",
+   "p": "day",
+   "co": "takara",
+   "src": [
+    "宝塚歌劇"
+   ],
+   "url": "https://kageki.hankyu.co.jp/revue/2026/tenkyuunoartemis/index.html",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [
+    "永久輝せあ",
+    "星空美咲"
+   ],
+   "beyond": false
+  },
+  {
+   "t": "東京宝塚劇場",
+   "title": "『天穹のアルテミス』 / 『Belle Époque(ベル エポック)』",
+   "from": "2027-02-13",
+   "to": "2027-03-28",
+   "p": "day",
+   "co": "takara",
+   "src": [
+    "宝塚歌劇"
+   ],
+   "url": "https://kageki.hankyu.co.jp/revue/2027/thelondonway/index.html",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [
+    "鳳月杏",
+    "天紫珠李"
+   ],
+   "beyond": false
+  },
+  {
+   "t": "東京宝塚劇場",
+   "title": "『The London Way』 / 『Ivresse Vague(イヴレス ヴァーグ)』",
+   "from": "2027-04-03",
+   "to": "2027-05-16",
+   "p": "day",
+   "co": "takara",
+   "src": [
+    "宝塚歌劇"
+   ],
+   "url": "https://kageki.hankyu.co.jp/revue/2027/kageronogotoku/index.html",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [
+    "桜木みなと",
+    "春乃さくら"
+   ],
+   "beyond": false
+  },
+  {
+   "t": "東京宝塚劇場",
+   "title": "『陽炎(かげろう)のごとく』 / 『Buena Vista(ブエナ ビスタ)!!』",
+   "from": "2027-05-22",
+   "to": "2027-07-04",
+   "p": "day",
+   "co": "takara",
+   "src": [
+    "宝塚歌劇"
+   ],
+   "url": "https://kageki.hankyu.co.jp/revue/2027/abunaideka/index.html",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [
+    "朝美絢",
+    "音彩唯"
+   ],
+   "beyond": false
+  },
+  {
+   "t": "東京宝塚劇場",
+   "title": "『あぶない刑事』 / 『PURE LOVE!!』",
+   "from": "2027-07-10",
+   "to": "2027-08-22",
+   "p": "day",
+   "co": "takara",
+   "src": [
+    "宝塚歌劇"
+   ],
+   "url": "https://kageki.hankyu.co.jp/revue/2027/watashinoshiawasenakekkon/index.html",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [
+    "暁千星",
+    "詩ちづる"
+   ],
+   "beyond": false
+  },
+  {
+   "t": "東京宝塚劇場",
+   "title": "『わたしの幸せな結婚』 / 『MANHATTAN FOLLIES』",
+   "from": "2027-08-28",
+   "to": "2027-10-10",
+   "p": "day",
+   "co": "takara",
+   "src": [
+    "宝塚歌劇"
+   ],
+   "url": "",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [
+    "永久輝せあ",
+    "星空美咲"
+   ],
+   "beyond": false
+  },
+  {
    "t": "東京建物ブリリアホール",
    "title": "くるみ割り人形",
    "from": "2026-12-19",
@@ -3645,6 +4152,24 @@
   },
   {
    "t": "東京建物ブリリアホール",
+   "title": "『I am Heathcliff』",
+   "from": "2027-02-09",
+   "to": "2027-02-18",
+   "p": "day",
+   "co": "takara",
+   "src": [
+    "宝塚歌劇"
+   ],
+   "url": "https://kageki.hankyu.co.jp/revue/2027/avemare/index.html",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [
+    "瑠風輝"
+   ],
+   "beyond": false
+  },
+  {
+   "t": "東京建物ブリリアホール",
    "title": "LA VIOLETERA",
    "from": "2027-02-23",
    "to": "2027-02-28",
@@ -3663,7 +4188,7 @@
    "t": "東京建物ブリリアホール",
    "title": "花ざかりの君たちへ",
    "from": "2027-03-13",
-   "to": "2027-03-21",
+   "to": "2027-03-22",
    "p": "day",
    "co": "other",
    "src": [
@@ -4014,18 +4539,21 @@
   },
   {
    "t": "梅田芸術劇場 シアター・ドラマシティ",
-   "title": "I am Heathcliff",
+   "title": "『I am Heathcliff』",
    "from": "2027-02-25",
    "to": "2027-03-06",
    "p": "day",
    "co": "takara",
    "src": [
-    "e+"
+    "e+",
+    "宝塚歌劇"
    ],
-   "url": "https://eplus.jp/sf/detail/0015890193-P0030493P021006?P1=0817",
+   "url": "https://kageki.hankyu.co.jp/revue/2027/avemare/index.html",
    "note": "",
    "genre": "ミュージカル",
-   "cast": [],
+   "cast": [
+    "瑠風輝"
+   ],
    "beyond": false
   },
   {
@@ -4078,18 +4606,21 @@
   },
   {
    "t": "梅田芸術劇場 シアター・ドラマシティ",
-   "title": "にぎたつの海に月出づ",
+   "title": "『にぎたつの海に月出づ』",
    "from": "2027-04-21",
    "to": "2027-04-29",
    "p": "day",
    "co": "takara",
    "src": [
-    "e+"
+    "e+",
+    "宝塚歌劇"
    ],
-   "url": "https://eplus.jp/sf/detail/0013180228-P0030559P021005?P1=0817",
+   "url": "https://kageki.hankyu.co.jp/revue/2027/eire/index.html",
    "note": "",
    "genre": "ミュージカル",
-   "cast": [],
+   "cast": [
+    "極美慎"
+   ],
    "beyond": false
   },
   {
@@ -4126,34 +4657,22 @@
   },
   {
    "t": "梅田芸術劇場 メインホール",
-   "title": "Monte-Cristo(モンテ・クリスト)―le spectacle musical―",
+   "title": "『Monte-Cristo(モンテ・クリスト) -le spectacle musical-』",
    "from": "2026-12-24",
    "to": "2026-12-30",
    "p": "day",
    "co": "takara",
    "src": [
-    "e+"
+    "e+",
+    "宝塚歌劇"
    ],
-   "url": "https://eplus.jp/sf/detail/0019900198-P0030519P021005?P1=0817",
+   "url": "https://kageki.hankyu.co.jp/revue/2027/snowing/index.html",
    "note": "",
    "genre": "ミュージカル",
-   "cast": [],
-   "beyond": false
-  },
-  {
-   "t": "梅田芸術劇場 メインホール",
-   "title": "Monte-Cristo(モンテ・クリスト) -le spectacle musical-",
-   "from": "2026-12-27",
-   "to": "2026-12-27",
-   "p": "day",
-   "co": "takara",
-   "src": [
-    "e+"
+   "cast": [
+    "朝美絢",
+    "音彩唯"
    ],
-   "url": "https://eplus.jp/sf/detail/0019900200-P0030521P021001?P1=0817",
-   "note": "",
-   "genre": "ミュージカル",
-   "cast": [],
    "beyond": false
   },
   {
@@ -4254,18 +4773,22 @@
   },
   {
    "t": "梅田芸術劇場 メインホール",
-   "title": "大奥",
+   "title": "『大奥』",
    "from": "2027-02-27",
    "to": "2027-03-07",
    "p": "day",
    "co": "takara",
    "src": [
-    "e+"
+    "e+",
+    "宝塚歌劇"
    ],
-   "url": "https://eplus.jp/sf/detail/0015890194-P0030494P021005?P1=0817",
+   "url": "https://kageki.hankyu.co.jp/revue/2027/iamheathcliff/index.html",
    "note": "",
    "genre": "ミュージカル",
-   "cast": [],
+   "cast": [
+    "暁千星",
+    "詩ちづる"
+   ],
    "beyond": false
   },
   {
@@ -4296,24 +4819,28 @@
    ],
    "url": "https://eplus.jp/sf/detail/3983770003-P0030008P021001?P1=0817",
    "note": "",
-   "genre": "ミュージカル",
+   "genre": "演劇・その他",
    "cast": [],
    "beyond": false
   },
   {
    "t": "梅田芸術劇場 メインホール",
-   "title": "Ave Mare(アヴェ マーレ)!",
+   "title": "『Ave Mare(アヴェ マーレ)!』",
    "from": "2027-04-24",
    "to": "2027-04-29",
    "p": "day",
    "co": "takara",
    "src": [
-    "e+"
+    "e+",
+    "宝塚歌劇"
    ],
-   "url": "https://eplus.jp/sf/detail/0013180229-P0030560P021005?P1=0817",
+   "url": "https://kageki.hankyu.co.jp/revue/2027/nigitatsunoumi/index.html",
    "note": "",
    "genre": "ミュージカル",
-   "cast": [],
+   "cast": [
+    "永久輝せあ",
+    "星空美咲"
+   ],
    "beyond": false
   },
   {

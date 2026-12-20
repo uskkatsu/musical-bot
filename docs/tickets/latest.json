@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T10:13:33.245830+09:00",
+ "generated": "2026-12-20T10:36:56.336487+09:00",
  "start": "2026-12-20",
  "days": 7,
  "shows": [
@@ -90,7 +90,7 @@
     {
      "date": "2026-12-22",
      "time": "18:30",
-     "status": "few",
+     "status": "avail",
      "sources": [
       "ぴあ",
       "劇団四季"
@@ -307,69 +307,6 @@
    ]
   },
   {
-   "title": "リトルマーメイド",
-   "venue": "舞浜アンフィシアター",
-   "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0073&ggc=1573",
-   "perfs": [
-    {
-     "date": "2026-12-20",
-     "time": "12:30",
-     "status": "soldout",
-     "sources": [
-      "劇団四季"
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "time": "17:00",
-     "status": "few",
-     "sources": [
-      "劇団四季"
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "12:30",
-     "status": "few",
-     "sources": [
-      "劇団四季"
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "time": "12:30",
-     "status": "few",
-     "sources": [
-      "劇団四季"
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "time": "12:30",
-     "status": "few",
-     "sources": [
-      "劇団四季"
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "time": "12:30",
-     "status": "soldout",
-     "sources": [
-      "劇団四季"
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "time": "17:00",
-     "status": "soldout",
-     "sources": [
-      "劇団四季"
-     ]
-    }
-   ]
-  },
-  {
    "title": "アラジン",
    "venue": "電通四季劇場[海](汐留)",
    "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0077&ggc=0905",
@@ -472,9 +409,72 @@
    ]
   },
   {
+   "title": "リトルマーメイド",
+   "venue": "舞浜アンフィシアター",
+   "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0073&ggc=1573",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "12:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "17:00",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "12:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "12:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "12:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "12:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "17:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    }
+   ]
+  },
+  {
    "title": "バック・トゥ・ザ・フューチャー",
-   "venue": "JR東日本四季劇場[秋](浜松町・竹芝)",
-   "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0092&ggc=4024",
+   "venue": "ＳＭＢＣグループ ミュージカルシアター ＪＲ東日本四季劇場［秋］",
+   "url": "https://t.pia.jp/pia/ticketInformation.do?eventCd=2541294&rlsCd=004",
    "perfs": [
     {
      "date": "2026-12-20",
@@ -503,8 +503,9 @@
     {
      "date": "2026-12-24",
      "time": "13:30",
-     "status": "soldout",
+     "status": "avail",
      "sources": [
+      "ぴあ",
       "劇団四季"
      ]
     },
@@ -519,7 +520,7 @@
     {
      "date": "2026-12-26",
      "time": "13:00",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -553,69 +554,6 @@
      "status": "avail",
      "sources": [
       "e+"
-     ]
-    }
-   ]
-  },
-  {
-   "title": "アナと雪の女王",
-   "venue": "JR東日本四季劇場[春](浜松町・竹芝)",
-   "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0084&ggc=4023",
-   "perfs": [
-    {
-     "date": "2026-12-20",
-     "time": "12:30",
-     "status": "soldout",
-     "sources": [
-      "劇団四季"
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "time": "18:00",
-     "status": "soldout",
-     "sources": [
-      "劇団四季"
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "13:00",
-     "status": "few",
-     "sources": [
-      "劇団四季"
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "time": "13:00",
-     "status": "soldout",
-     "sources": [
-      "劇団四季"
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "time": "13:00",
-     "status": "soldout",
-     "sources": [
-      "劇団四季"
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "time": "12:30",
-     "status": "soldout",
-     "sources": [
-      "劇団四季"
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "time": "17:00",
-     "status": "soldout",
-     "sources": [
-      "劇団四季"
      ]
     }
    ]
@@ -659,7 +597,7 @@
     {
      "date": "2026-12-23",
      "time": "13:30",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -667,7 +605,7 @@
     {
      "date": "2026-12-24",
      "time": "13:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -701,6 +639,69 @@
      "status": "avail",
      "sources": [
       "e+"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "アナと雪の女王",
+   "venue": "JR東日本四季劇場[春](浜松町・竹芝)",
+   "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0084&ggc=4023",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "12:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "18:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "12:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "17:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
      ]
     }
    ]
