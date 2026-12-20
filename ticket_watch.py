@@ -483,11 +483,11 @@ def render_html(shows: list[Show], start: dt.date, days: int, generated: dt.date
         for d in dates:
             ps = sorted((t, st, src) for (dd, t), (st, src) in s.perfs.items() if dd == d)
             if not ps:
-                cells.append(f'<td class="none" data-d="{d.month}/{d.day}({wd[d.weekday()]})"></td>')
+                cells.append('<td class="none"></td>')
                 continue
             inner = "<br>".join(f'<span class="{st}" title="{"・".join(sorted(src))}">{html.escape(t)} {MARK[st]}</span>'
                                 for t, st, src in ps)
-            cells.append(f'<td data-d="{d.month}/{d.day}({wd[d.weekday()]})">{inner}</td>')
+            cells.append(f"<td>{inner}</td>")
         rows.append(f'<tr><th class="show"><a href="{html.escape(s.url)}" rel="nofollow">{html.escape(s.title)}</a>'
                     f'<small>{html.escape(s.venue)}{genre_tag(s)}</small></th>{"".join(cells)}</tr>')
     return f"""<!DOCTYPE html>
@@ -503,15 +503,9 @@ th.show{{text-align:left;position:sticky;left:0;background:#fff}} th.show small{
 .closed,.before{{color:#888}} td.none{{background:#f6f6f6}} td.unk{{color:#777;background:#fafafa;text-align:left}} .g{{color:#8a7f70}}
 .brand{{display:inline-block;background:#c8102e;color:#fff;font-weight:800;letter-spacing:.12em;padding:0 8px;margin-right:6px;border-radius:3px}}
 @media (max-width:640px){{
- body{{margin:10px}} h1{{font-size:1.05rem}} .note{{font-size:.75rem}}
- table,tbody,tr,th,td{{display:block}} table{{min-width:0;width:100%;border:0}}
- tr:first-child{{display:none}}
- tr{{display:grid;grid-template-columns:repeat(7,1fr);border:1px solid #ddd;border-radius:8px;margin:0 0 10px;overflow:hidden}}
- th.show{{grid-column:1/-1;position:static;border:0;border-bottom:1px solid #eee;padding:8px 10px;white-space:normal;font-size:.9rem}}
- td{{border:0;border-right:1px solid #f0f0f0;padding:4px 1px 6px;font-size:.7rem;white-space:normal;line-height:1.35;min-height:44px}}
- td:last-child{{border-right:0}}
- td::before{{content:attr(data-d);display:block;color:#888;font-size:.62rem;margin-bottom:2px}}
- td.unk{{grid-column:1/-1;min-height:0;padding:8px 10px;font-size:.75rem}} td.unk::before{{content:none}}
+ body{{margin:10px}} table{{min-width:0;font-size:.75rem}}
+ th.show{{white-space:normal;min-width:7.5em;max-width:7.5em;font-size:.78rem}}
+ th,td{{padding:3px 4px}}
 }}
 </style></head><body>
 <h1><span class="brand">KTKS</span> 向こう1週間の販売状況</h1>

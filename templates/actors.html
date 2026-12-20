@@ -44,22 +44,14 @@ h1{font-size:20px;margin:0 0 4px}
 .more{margin:14px 24px;padding:8px 14px;border:1px solid #cfc7ba;background:#fff;border-radius:6px;cursor:pointer;font-size:13px}
 #tip{position:fixed;z-index:20;pointer-events:none;background:#1d1b18;color:#fff;font-size:12px;padding:8px 10px;border-radius:6px;max-width:320px;display:none;line-height:1.6}
 #tip .p{color:#d9d2c6}
-.card{display:none}
 @media (max-width:640px){
-  header{padding:14px 12px 4px} h1{font-size:17px} .lead{font-size:11.5px}
-  .bar-ctl{padding:8px 12px 10px;gap:6px 10px} .bar-ctl input[type=search]{width:100%}
-  .count{margin-left:0}
-  .chip{margin:8px 12px 0}
-  .wrap .axis,.wrap .row{display:none}
-  .chart{padding:0 12px 20px}
-  .card{display:block;border-bottom:1px solid var(--line);padding:10px 2px}
-  .card .hd{display:flex;align-items:center;gap:8px;margin-bottom:4px}
-  .card .hd .name{font-weight:700;font-size:15px}
-  .card .hd .n{font-size:11px;color:var(--sub);border:1px solid var(--line);border-radius:3px;padding:0 5px}
-  .card .it{display:flex;gap:8px;align-items:baseline;padding:5px 0 5px 8px;border-left:4px solid var(--other);margin:3px 0;cursor:pointer;font-size:13px;line-height:1.4}
-  .card .it.toho{border-left-color:var(--toho)} .card .it.sel{background:#fff6d6}
-  .card .it .d{flex:none;width:92px;color:var(--sub);font-size:11.5px;font-variant-numeric:tabular-nums}
-  .card .it .t small{display:block;color:var(--sub);font-size:11px}
+  :root{--label:96px}
+  header{padding-left:12px;padding-right:12px} .bar-ctl{padding-left:12px;padding-right:12px}
+  .bar-ctl input[type=search]{width:100%}
+  .chip{margin-left:12px;margin-right:12px}
+  .chart{padding:0 8px 30px}
+  .lab{flex-direction:column;align-items:flex-start;gap:2px}
+  .lab .name{font-size:12px}
 }
 footer{padding:0 24px 30px;color:var(--sub);font-size:11.5px}
 .brand{display:inline-block;background:#c8102e;color:#fff;font-weight:800;letter-spacing:.12em;padding:0 8px;margin-right:6px;border-radius:3px}
@@ -68,7 +60,7 @@ footer{padding:0 24px 30px;color:var(--sub);font-size:11.5px}
 <body>
 <header>
   <h1><span class="brand">KTKS</span> 俳優別 出演予定</h1>
-  <p class="lead">主要劇場で上演されるミュージカルの出演者（e+の作品ページ・作品公式サイトの出演者欄。スタッフは除外）から、俳優ごとに今後の出演作を並べています。宝塚歌劇・劇団四季は対象外。バーにカーソルで詳細、バー（スマホは作品名）を押すと、その作品の出演者だけを並べます。</p>
+  <p class="lead">主要劇場で上演されるミュージカルの出演者（e+の作品ページ・作品公式サイトの出演者欄。スタッフは除外）から、俳優ごとに今後の出演作を並べています。宝塚歌劇・劇団四季は対象外。バーにカーソルで詳細、バーをクリック（タップ）するとその作品の出演者だけを並べます。</p>
   <p class="nav"><a href="../schedule/">→ 劇場別スケジュール</a><a href="../tickets/">→ 向こう1週間の販売状況</a></p>
 </header>
 <div class="bar-ctl">
@@ -143,17 +135,7 @@ function apply(){
   document.getElementById("count").textContent = `${list.length}人`;}
 function selectShow(run){ sel = {key: showKey(run.title), title: shortTitle(run.title), url: run.url};
   history.replaceState(null, "", "#show=" + encodeURIComponent(sel.title)); apply(); window.scrollTo({top: 0, behavior: "smooth"}); }
-function md(s){const [y,m,d]=s.split("-").map(Number); return `${m}/${d}`;}
-function period(r){ if (r.p==="month") { const a=r.from.split("-"), b=r.to.split("-"); return a[1]===b[1] ? `${+a[1]}月` : `${+a[1]}〜${+b[1]}月`; }
-  if (r.p==="season") return `${r.from.slice(0,4)}年 時期のみ`; return `${md(r.from)}〜${md(r.to)}`; }
-function card(a){
-  const c = document.createElement("div"); c.className = "card";
-  c.innerHTML = `<div class="hd"><span class="name">${esc(a.name)}</span><span class="n">${a.n1y}本</span></div>` +
-    a.runs.map((r,i)=>`<div class="it ${r.co==="toho"?"toho":""} ${sel && showKey(r.title)===sel.key ? "sel":""}" data-i="${i}">`+
-      `<span class="d">${period(r)}</span><span class="t">${esc(shortTitle(r.title))}<small>${esc(r.t)}</small></span></div>`).join("");
-  c.querySelectorAll(".it").forEach(el=>el.onclick=()=>selectShow(a.runs[+el.dataset.i]));
-  return c;}
-function more(){ list.slice(shown, shown+PAGE).forEach(a=>{ chart.appendChild(row(a)); chart.appendChild(card(a)); }); shown += PAGE;
+function more(){ list.slice(shown, shown+PAGE).forEach(a=>chart.appendChild(row(a))); shown += PAGE;
   document.getElementById("more").style.display = shown < list.length ? "" : "none";}
 document.getElementById("q").oninput = apply; document.getElementById("mus").onchange = apply; document.getElementById("sort").onchange = apply;
 document.getElementById("more").onclick = more;
