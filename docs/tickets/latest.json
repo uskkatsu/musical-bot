@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T14:17:48.363552+09:00",
+ "generated": "2026-12-20T15:30:22.796040+09:00",
  "start": "2026-12-20",
  "days": 7,
  "shows": [
@@ -191,8 +191,7 @@
      "time": "16:00",
      "status": "avail",
      "sources": [
-      "e+",
-      "ぴあ"
+      "e+"
      ]
     },
     {
@@ -200,8 +199,7 @@
      "time": "14:00",
      "status": "avail",
      "sources": [
-      "e+",
-      "ぴあ"
+      "e+"
      ]
     },
     {
@@ -209,8 +207,7 @@
      "time": "14:00",
      "status": "avail",
      "sources": [
-      "e+",
-      "ぴあ"
+      "e+"
      ]
     },
     {
@@ -218,8 +215,7 @@
      "time": "18:30",
      "status": "avail",
      "sources": [
-      "e+",
-      "ぴあ"
+      "e+"
      ]
     },
     {
@@ -227,8 +223,7 @@
      "time": "14:00",
      "status": "avail",
      "sources": [
-      "e+",
-      "ぴあ"
+      "e+"
      ]
     },
     {
@@ -236,8 +231,7 @@
      "time": "18:30",
      "status": "avail",
      "sources": [
-      "e+",
-      "ぴあ"
+      "e+"
      ]
     },
     {
@@ -245,8 +239,7 @@
      "time": "12:00",
      "status": "avail",
      "sources": [
-      "e+",
-      "ぴあ"
+      "e+"
      ]
     }
    ]
@@ -1117,7 +1110,7 @@
     {
      "date": "2026-12-23",
      "time": "13:00",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -1159,12 +1152,12 @@
   {
    "title": "バック・トゥ・ザ・フューチャー",
    "venue": "JR東日本四季劇場［秋］",
-   "url": "https://t.pia.jp/pia/ticketInformation.do?eventCd=2541294&rlsCd=004",
+   "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0092&ggc=4024",
    "perfs": [
     {
      "date": "2026-12-20",
      "time": "13:00",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -1172,7 +1165,7 @@
     {
      "date": "2026-12-22",
      "time": "18:30",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -1188,9 +1181,8 @@
     {
      "date": "2026-12-24",
      "time": "13:30",
-     "status": "avail",
+     "status": "soldout",
      "sources": [
-      "ぴあ",
       "劇団四季"
      ]
     },
@@ -1260,7 +1252,7 @@
     {
      "date": "2026-12-26",
      "time": "13:00",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -1278,7 +1270,7 @@
   {
    "title": "ライオンキング",
    "venue": "有明四季劇場",
-   "url": "https://t.pia.jp/pia/ticketInformation.do?eventCd=2610065&rlsCd=001",
+   "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0057&ggc=4026",
    "perfs": [
     {
      "date": "2026-12-20",
@@ -1293,7 +1285,6 @@
      "time": "13:30",
      "status": "avail",
      "sources": [
-      "ぴあ",
       "劇団四季"
      ]
     },
@@ -1302,7 +1293,6 @@
      "time": "13:30",
      "status": "soldout",
      "sources": [
-      "ぴあ",
       "劇団四季"
      ]
     },
@@ -1311,7 +1301,6 @@
      "time": "13:30",
      "status": "few",
      "sources": [
-      "ぴあ",
       "劇団四季"
      ]
     },
@@ -1320,7 +1309,6 @@
      "time": "13:00",
      "status": "few",
      "sources": [
-      "ぴあ",
       "劇団四季"
      ]
     }
@@ -1334,7 +1322,7 @@
     {
      "date": "2026-12-20",
      "time": "13:00",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -1445,7 +1433,7 @@
     {
      "date": "2026-12-26",
      "time": "17:00",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -1500,7 +1488,7 @@
     {
      "date": "2026-12-26",
      "time": "13:00",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -1516,35 +1504,10 @@
    ]
   },
   {
-   "title": "星影の人",
+   "title": "星影の人−沖田総司・まぼろしの青春−",
    "venue": "御園座",
-   "url": "https://t.pia.jp/pia/ticketInformation.do?eventCd=2622938&rlsCd=001",
-   "perfs": [
-    {
-     "date": "2026-12-25",
-     "time": "14:00",
-     "status": "avail",
-     "sources": [
-      "ぴあ"
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "time": "12:30",
-     "status": "avail",
-     "sources": [
-      "ぴあ"
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "time": "17:30",
-     "status": "avail",
-     "sources": [
-      "ぴあ"
-     ]
-    }
-   ]
+   "url": "https://www.misonoza.co.jp/lineup/month261225.html",
+   "perfs": []
   },
   {
    "title": "ノートルダムの鐘",
