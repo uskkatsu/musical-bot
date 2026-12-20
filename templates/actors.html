@@ -76,6 +76,7 @@ function axis(){const a = document.createElement("div"); a.className = "axis";
     months.map((m,i)=>`<div style="position:absolute;left:${i*MONTH_W}px;width:${MONTH_W}px">`+
       `<div class="yr">${(i===0||m.getMonth()===0)?m.getFullYear()+"年":""}</div><div class="mo">${m.getMonth()+1}月</div></div>`).join("") + `</div>`;
   return a;}
+function shortTitle(t){const m = t.match(/[『「“〈《]([^』」”〉》]+)/); return (m ? m[1] : t.replace(/^(ミュージカル|舞台|音楽劇)\s*/,"")).trim();}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
 function row(a){
   const r = document.createElement("div"); r.className = "row";
@@ -90,7 +91,7 @@ function row(a){
     `<div class="today" style="left:${x(DATA.today)}px"></div>`;
   items.forEach((it,i)=>{const run = it.run; const col = run.co==="toho" ? "var(--toho)" : "var(--other)";
     const cls = ["b", run.p==="month"?"month":"", run.p==="season"?"season":"", run.genre!=="ミュージカル"?"nm":""].join(" ");
-    html += `<div class="${cls}" data-i="${i}" style="left:${it.l}px;width:${it.w}px;top:${4+it.lane*24}px;background:${col}">${esc(run.t)}｜${esc(run.title)}</div>`;});
+    html += `<div class="${cls}" data-i="${i}" style="left:${it.l}px;width:${it.w}px;top:${4+it.lane*24}px;background:${col}">${esc(shortTitle(run.title))}</div>`;});
   html += `</div>`; r.innerHTML = html;
   r.querySelectorAll(".b").forEach(b=>{const run = items[+b.dataset.i].run;
     b.onmousemove = e=>{tip.style.display="block"; tip.style.left=Math.min(e.clientX+14, innerWidth-330)+"px"; tip.style.top=(e.clientY+14)+"px";
