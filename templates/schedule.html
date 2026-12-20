@@ -56,13 +56,27 @@ body.showS .row.S{display:flex}
 #tip b{font-size:13px}
 #tip .p{color:#d9d2c6}
 footer{padding:0 24px 30px;color:var(--sub);font-size:11.5px}
+@media (max-width:640px){
+  :root{--label:96px}
+  header{padding:14px 12px 4px} h1{font-size:17px} .lead{font-size:11.5px}
+  .legend{gap:4px 12px;padding:8px 12px 10px;font-size:11px}
+  .chart{padding:0 8px 30px}
+  .lab{position:sticky;left:0;z-index:3;background:var(--bg);padding:6px 6px 6px 0;flex-direction:column;gap:2px;box-shadow:2px 0 0 var(--line)}
+  .lab .name{font-size:11px;line-height:1.3}
+  .lab .cap{font-size:9.5px;padding:0 3px}
+  .axis>div:first-child{position:sticky;left:0;z-index:6;background:var(--bg)}
+  .region{position:sticky;left:0;font-size:12px}
+  .bar{font-size:10.5px;padding:0 4px}
+  #tip{pointer-events:auto;left:8px!important;right:8px;top:auto!important;bottom:8px;max-width:none;font-size:13px;padding:12px 14px;box-shadow:0 4px 20px rgba(0,0,0,.35)}
+  #tip a{color:#ffd27a;font-weight:700} #tip .x{float:right;color:#bbb;font-size:18px;line-height:1;cursor:pointer;margin-left:10px}
+}
 .brand{display:inline-block;background:#c8102e;color:#fff;font-weight:800;letter-spacing:.12em;padding:0 8px;margin-right:6px;border-radius:3px}
 </style>
 </head>
 <body>
 <header>
   <h1><span class="brand">KTKS</span> 劇場別スケジュール</h1>
-  <p class="lead">東名阪の主要劇場ごとに、発表済みの上演予定を最も先まで表示。日付確定は実線、月だけ・季節だけの発表はぼかして表示。バーにカーソルで詳細、クリックで公式・販売ページ。</p>
+  <p class="lead">東名阪の主要劇場ごとに、発表済みの上演予定を最も先まで表示。日付確定は実線、月だけ・季節だけの発表はぼかして表示。バーにカーソル（スマホはタップ）で詳細、そこから公式・販売ページへ。</p>
   <p class="nav"><a href="../tickets/">→ 向こう1週間のチケット販売状況</a>　<a href="../actors/">→ 俳優別 出演予定</a></p>
 </header>
 <div class="legend">
@@ -82,7 +96,9 @@ footer{padding:0 24px 30px;color:var(--sub);font-size:11.5px}
 <footer id="foot"></footer>
 <script>
 const DATA = /*__DATA__*/null;
-const MONTH_W = 92;                       // 1か月の幅(px)
+const MOBILE = matchMedia("(max-width:640px)").matches;
+const TOUCH = matchMedia("(hover:none)").matches;
+const MONTH_W = MOBILE ? 62 : 92;          // 1か月の幅(px)
 const START = new Date(DATA.start + "T00:00:00"), END = new Date(DATA.end + "T00:00:00"), TODAY = new Date(DATA.today + "T00:00:00");
 const nMonths = (END.getFullYear() - START.getFullYear()) * 12 + END.getMonth() - START.getMonth();
 const W = nMonths * MONTH_W;
@@ -134,7 +150,7 @@ DATA.theaters.forEach(th => {
     const x0 = Math.max(0, xOf(s.a)), x1 = Math.min(W, xOf(s.b));
     el.style.left = x0 + "px"; el.style.width = Math.max(6, x1 - x0 - 1) + "px"; el.style.top = (4 + s.lane * 28) + "px";
     if (s.p !== "closed") el.style.background = COL[s.co] || COL.other;
-    const label = (nm ? `［${s.genre}］` : "") + s.title;
+    const label = (nm && !MOBILE ? `［${s.genre}］` : "") + s.title;
     el.textContent = s.p === "season" ? `${label}（${s.a.getFullYear()}年${SEASON(s.a.getMonth())}）` : label;
     const period = s.p === "day" || s.p === "closed" ? `${fmtD(s.a)} 〜 ${fmtD(new Date(s.b - 864e5))}`
       : s.p === "month" ? `${s.a.getFullYear()}年${s.a.getMonth()+1}月${s.a.getMonth() !== new Date(s.b-864e5).getMonth() ? "〜" + (new Date(s.b-864e5).getMonth()+1) + "月" : ""}（日程未発表）`
@@ -142,7 +158,8 @@ DATA.theaters.forEach(th => {
     el.dataset.tip = `<b>${s.title}</b><br>${th.name}<br>${period}<br><span class="p">${s.genre}${CO[s.co] ? "・" + CO[s.co] : ""}</span>`
       + (s.cast && s.cast.length ? `<br>出演: ${s.cast.join("、")}` : "")
       + (s.note ? `<br><span class="p">${s.note}</span>` : "") + (s.src.length ? `<br><span class="p">出典: ${s.src.join("・")}</span>` : "");
-    if (s.url) el.onclick = () => window.open(s.url, "_blank", "noopener");
+    el.dataset.url = s.url || "";
+    if (s.url && !TOUCH) el.onclick = () => window.open(s.url, "_blank", "noopener");
     track.appendChild(el);
   });
   const lastEnd = runs.filter(r => r.p !== "closed").reduce((m, s) => s.b > m ? s.b : m, TODAY);
@@ -159,13 +176,23 @@ DATA.theaters.forEach(th => {
 });
 
 const tip = document.getElementById("tip");
-chart.addEventListener("mousemove", e => {
+if (TOUCH) {   // スマホ：タップで下に詳細、そこから公式・販売ページへ
+  chart.addEventListener("click", e => {
+    const b = e.target.closest(".bar"); if (!b) return;
+    tip.innerHTML = `<span class="x" id="tipx">×</span>` + b.dataset.tip +
+      (b.dataset.url ? `<br><a href="${b.dataset.url}" target="_blank" rel="noopener">公式・販売ページを開く →</a>` : "");
+    tip.style.display = "block";
+    document.getElementById("tipx").onclick = () => tip.style.display = "none";
+  });
+} else chart.addEventListener("mousemove", e => {
   const b = e.target.closest(".bar");
   if (!b) { tip.style.display = "none"; return; }
   tip.innerHTML = b.dataset.tip; tip.style.display = "block";
   tip.style.left = Math.min(e.clientX + 14, innerWidth - 330) + "px"; tip.style.top = e.clientY + 14 + "px";
 });
-chart.addEventListener("mouseleave", () => tip.style.display = "none");
+if (!TOUCH) chart.addEventListener("mouseleave", () => tip.style.display = "none");
+// 初期表示を今月付近に
+if (MOBILE) requestAnimationFrame(() => window.scrollTo({left: Math.max(0, xOf(TODAY) - 40), top: 0}));
 document.getElementById("showS").addEventListener("change", e => document.body.classList.toggle("showS", e.target.checked));
 document.getElementById("foot").textContent =
   `更新: ${DATA.generated.replace("T", " ")} JST ／ 出典: 東宝・宝塚歌劇・松竹・劇団四季の各公式、e+ 会場別公演一覧。` +
