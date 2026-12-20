@@ -14,7 +14,7 @@ for t in cfg["schedule"]["theaters"]:
     if sys.argv[1:] and t["name"] not in sys.argv[1:]:
         continue
     try:
-        got = sc.fetch_official(f, t, today)
+        got = sc.fetch_official(f, t, today, sc.TheaterIndex(cfg["schedule"]["theaters"]))
     except Exception as e:
         print(f"## {t['name']}: 失敗 {e!r}")
         continue

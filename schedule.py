@@ -137,6 +137,7 @@ def parse_period(text: str, today: dt.date) -> tuple[dt.date, dt.date, str] | No
     t = re.sub(r"(?<=\d)\s+(?=[年月日/.])|(?<=[年月/.])\s+(?=\d)", "", t)      # 「2026年 12月19日」
     t = re.sub(r"(?<=[\d)])\s*[ーｰ―−]\s*(?=\d)", "～", t)                       # 「2027.4.29ｰ2027.5.5」
     t = re.sub(r"(\d{4})-(\d{2})-(\d{2})", r"\1/\2/\3", t)                      # ISO 形式
+    t = re.sub(r"\s*\([月火水木金土日祝休・]{1,4}\)", "", t)                       # 曜日
     t = re.sub(r"(?<=月)\s*-\s*(?=\d{4}年)", "～", t)
     if m := RE_SLASH.search(t):
         y, mo, d, y2, mo2, d2 = m.groups()
@@ -363,7 +364,7 @@ def parse_official_generic(page: str, theater: str, today: dt.date, url: str = "
     return out
 
 
-def fetch_official(f: bot.Fetcher, t: dict, today: dt.date) -> list[Run] | None:
+def fetch_official(f: bot.Fetcher, t: dict, today: dt.date, index: "TheaterIndex | None" = None) -> list[Run] | None:
     """劇場設定の official に応じて公式サイトから取得。対象外は None。"""
     kind = t.get("official")
     if kind == "yaesu":
@@ -385,7 +386,7 @@ def fetch_official(f: bot.Fetcher, t: dict, today: dt.date) -> list[Run] | None:
     if kind == "blocks":
         spec = t["official_spec"]
         body = f.get(spec["url"])
-        return parse_official_blocks(body.decode("utf-8", "replace"), spec, t["name"], today) if body else []
+        return parse_official_blocks(body.decode("utf-8", "replace"), spec, t["name"], today, index) if body else []
     if kind == "generic":
         u = t["official_url"]
         body = f.get(u)
@@ -393,33 +394,53 @@ def fetch_official(f: bot.Fetcher, t: dict, today: dt.date) -> list[Run] | None:
     return None
 
 
-def parse_official_blocks(page: str, spec: dict, theater: str, today: dt.date) -> list[Run]:
+def parse_official_blocks(page: str, spec: dict, theater: str, today: dt.date,
+                          index: "TheaterIndex | None" = None) -> list[Run]:
     """劇場公式の一覧ページ（設定の正規表現で 1作品ずつのかたまりを切り出す）。
-    spec: block（かたまりの開始）, title, date（複数一致は連結）, link, venue と venue_map（複数劇場の施設）"""
+    spec のキー: block（かたまりの開始）, title, date（複数一致は date_join で連結）, link,
+    venue と venue_map（複数劇場の施設）, pairs（会場と期間の組が複数あるとき。venue_map の "*" は劇場リストで照合）,
+    title_strip（作品名から除く文字列の正規表現）"""
+    def venue_of(v: str) -> str | None:
+        v = tw.strip_tags(v)
+        hit = next((name for key, name in spec.get("venue_map", {}).items() if key != "*" and key in v), None)
+        if not hit and spec.get("venue_map", {}).get("*") and index:
+            hit = index.find(v)
+        return hit
+
     parts = re.split(spec["block"], page)[1:]
     out, seen = [], set()
     for b in parts:
         tm = re.search(spec["title"], b)
-        dates = re.findall(spec["date"], b)
-        if not tm or not dates:
+        if not tm:
             continue
-        th = theater
-        if spec.get("venue"):
-            vm = re.search(spec["venue"], b)
-            v = tw.strip_tags(vm.group(1)) if vm else ""
-            th = next((name for key, name in spec.get("venue_map", {}).items() if key in v), None)
-            if not th:
-                continue
         title = re.sub(r"\s+", " ", tw.strip_tags(re.sub(r"<br\s*/?>", " ", tm.group(1)))).strip()
-        pr = parse_period(" ".join(tw.strip_tags(d) for d in dates), today)
-        if not title or not pr or pr[1] < today - dt.timedelta(days=31):
+        if spec.get("title_strip"):
+            title = re.sub(spec["title_strip"], "", title).strip()
+        if not title or RE_NEWSY.search(title):
             continue
-        if (th, title, pr[0]) in seen:      # スライダーの複製など
-            continue
-        seen.add((th, title, pr[0]))
+        if spec.get("pairs"):
+            pairs = [(venue_of(v), d) for v, d in re.findall(spec["pairs"], b)]
+        else:
+            dates = re.findall(spec["date"], b)
+            if not dates:
+                continue
+            th = theater
+            if spec.get("venue"):
+                vm = re.search(spec["venue"], b)
+                th = venue_of(vm.group(1)) if vm else None
+            pairs = [(th, spec.get("date_join", " ").join(tw.strip_tags(d) for d in dates))]
         lm = re.search(spec["link"], b) if spec.get("link") else None
         url = urllib.parse.urljoin(spec["url"], htmlmod.unescape(lm.group(1))) if lm else spec["url"]
-        out.append(Run(th, nfkc(title), pr[0], pr[1], pr[2], {"劇場公式"}, "other", url))
+        for th, dtext in pairs:
+            if not th:
+                continue
+            pr = parse_period(tw.strip_tags(dtext), today)
+            if not pr or pr[1] < today - dt.timedelta(days=31):
+                continue
+            if (th, title, pr[0]) in seen:      # スライダーの複製など
+                continue
+            seen.add((th, title, pr[0]))
+            out.append(Run(th, nfkc(title), pr[0], pr[1], pr[2], {"劇場公式"}, "other", url))
     return out
 
 
@@ -649,7 +670,7 @@ def run(cfg: dict) -> dict:
         out = []
         for t in sc["theaters"]:
             try:
-                got = fetch_official(f, t, today)
+                got = fetch_official(f, t, today, index)
                 if got is None:
                     continue
                 log(f"  公式 {t['name']}: {len(got)}件")

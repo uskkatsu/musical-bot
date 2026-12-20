@@ -287,6 +287,8 @@ region = "東京"
 name = "よみうり大手町ホール"
 size = "M"
 eplus = 1000560
+official = "blocks"
+official_spec = { url = "https://yomi.otemachi-hall.com/", block = '<!-- ↓イベントボックス中身 -->', title = 'event_title">([\s\S]*?)</h3>', date = 'event_date">([\s\S]*?)</p>', title_strip = '\s*\d{4}年\s*\d{1,2}月\s*\d{1,2}日.*$', link = '<a href="([^"]+)"' }
 [[schedule.theaters]]
 region = "東京"
 name = "三越劇場"
@@ -297,6 +299,8 @@ region = "東京"
 name = "紀伊國屋サザンシアター"
 size = "S"
 eplus = 1510010
+official = "blocks"
+official_spec = { url = "https://www.kinokuniya.co.jp/c/store/theatre.html", block = '<div class="event-list-item tiny"', title = '<p class="title">([\s\S]*?)</p>', date = 'data-datetime="([^"]+)"', date_join = "～", title_strip = '^【[^】]*】\s*', link = '<a href="([^"]+)" class="image-link"' }
 [[schedule.theaters]]
 region = "東京"
 name = "博品館劇場"
@@ -360,6 +364,8 @@ region = "名古屋"
 name = "愛知県芸術劇場 大ホール"
 size = "L"
 eplus = 4610010
+official = "blocks"
+official_spec = { url = "https://www-stage.aac.pref.aichi.jp/event/", block = '<a href="detail/', title = 'blockTextImg06_text">([\s\S]*?)</p>', date = 'blockTextImg06_date">([\s\S]*?)</p>' }
 [[schedule.theaters]]
 region = "名古屋"
 name = "ナゴヤ劇場 by PARCO"
@@ -375,6 +381,8 @@ region = "大阪"
 name = "梅田芸術劇場 メインホール"
 size = "L"
 eplus = 5300290
+official = "blocks"
+official_spec = { url = "https://www.umegei.com/", block = '<div class="img_body">', title = '<div class="ttl">\s*<p>([\s\S]*?)</p>', pairs = '<p>([^<]{2,60})<br>\s*([^<]*\d{4}/\d{1,2}/\d{1,2}[^<]*)', venue_map = { "メインホール" = "梅田芸術劇場 メインホール", "ドラマシティ" = "梅田芸術劇場 シアター・ドラマシティ", "*" = "劇場リストで照合" }, link = 'class="detailBtn"><a href="([^"]+)"' }
 [[schedule.theaters]]
 region = "大阪"
 name = "梅田芸術劇場 シアター・ドラマシティ"
