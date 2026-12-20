@@ -79,8 +79,10 @@ class Aggregate(unittest.TestCase):
         # 12/24 はローチケ「予定枚数終了」・四季「車いす以外売切」→ なし。12/23 は両方あり → 取得元2つ
         self.assertEqual(lk.perfs[(dt.date(2026, 12, 24), "13:30")][0], "soldout")
         self.assertEqual(lk.perfs[(dt.date(2026, 12, 23), "13:30")][1], {"ローチケ", "劇団四季"})
-        # e+ のみの作品は watchlist 外なら除外（クリスマス・ワンダーランドは除外）
+        # e+ を全採用対象にしない設定なら、watchlist 外の作品は除外
         self.assertFalse(any("ワンダーランド" in t for t in titles))
+        shows2 = tw.aggregate(self.perfs(), [], {"e+", "ローチケ", "劇団四季"}, ("コンサート",))
+        self.assertTrue(any("ミー&マイガール" in s.title for s in shows2))
 
     def test_key_normalization(self):
         k = tw.show_key

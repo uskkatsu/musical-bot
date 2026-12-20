@@ -334,8 +334,11 @@ def collect_shiki(f: bot.Fetcher, start: dt.date, days: int) -> list[Perf]:
 
 
 # ---------------------------------------------------------------- 集約
-def aggregate(perfs: list[Perf], watch: list[str], always_sources: set[str]) -> list[Show]:
+def aggregate(perfs: list[Perf], watch: list[str], always_sources: set[str],
+              exclude: tuple[str, ...] = ()) -> list[Show]:
     watch_keys = [show_key(w) for w in watch]
+    if exclude:
+        perfs = [p for p in perfs if not any(x.lower() in unicodedata.normalize("NFKC", p.title).lower() for x in exclude)]
     # 1) 照合キーの統合: 「ラ・カージュ・オ・フォール」と「…籠の中の道化たち」のように一方が他方を含めば同一作品
     keys = sorted({show_key(p.title) for p in perfs if show_key(p.title)}, key=len)
     canon: dict[str, str] = {}
@@ -455,7 +458,7 @@ def run(cfg: dict, dry_run: bool, offline_perfs: list[Perf] | None = None) -> di
             except Exception as e:  # 1社の仕様変更で全体を止めない
                 log(f"{name}: 取得失敗 {e!r}")
     watch = cfg["filter"]["watchlist"] + tc.get("extra_watch", [])
-    shows = aggregate(perfs, watch, set(tc.get("always_include_sources", [])))
+    shows = aggregate(perfs, watch, set(tc.get("always_include_sources", [])), tuple(tc.get("exclude_titles", [])))
 
     out_dir = ROOT / "docs" / "tickets"
     out_dir.mkdir(parents=True, exist_ok=True)

@@ -110,9 +110,11 @@ page_url = "https://uskkatsu.github.io/musical-bot/tickets/"   # GitHub Pages �
 eplus_max_pages = 4           # e+ ミュージカル一覧を何ページまで見るか（1ページ50公演回、1週間≒1〜2ページ）
 max_events = 25               # ローチケ・ぴあで見る作品数の上限
 ltike_max_orders = 6          # ローチケ1作品あたりの購入前ページ数の上限
-# ローチケ・ぴあの「ミュージカル」特集ページに載る作品と劇団四季は全作品を対象。
-# e+ だけに載る作品は watchlist（上の [filter]）と extra_watch に一致するものだけ対象。
-always_include_sources = ["ローチケ", "ぴあ", "劇団四季"]
+# e+ のミュージカル一覧・ローチケ/ぴあのミュージカル特集・劇団四季は全作品を対象（exclude_titles を除く）。
+# always_include_sources から外した取得元は watchlist（上の [filter]）と extra_watch に一致する作品だけ対象。
+always_include_sources = ["e+", "ローチケ", "ぴあ", "劇団四季"]
+# 作品名にこれを含むものは除外（ミュージカル本編ではない催し）
+exclude_titles = ["コンサート", "Concert", "LIVE", "ライブ", "配信", "ディナーショー", "トークショー", "ページェント"]
 extra_watch = []
 ltike_mids = []               # 特集ページにない作品を追加: ローチケ作品ページURLの mid=数字
 pia_bundles = []              # 同上: ぴあ作品ページURLの eventBundleCd=b数字
