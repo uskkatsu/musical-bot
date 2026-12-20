@@ -20,4 +20,4 @@ jobs:
         with:
           python-version: "3.12"
       - run: |
-          if [ -n "${{ github.event.inputs.dump }}" ]; then python probe_dump.py ${{ github.event.inputs.dump }}; else python probe_official.py ${{ github.event.inputs.only }}; fi
+          if [ "${{ github.event.inputs.dump }}" = "config" ]; then python probe_config.py; elif [ -n "${{ github.event.inputs.dump }}" ]; then python probe_dump.py ${{ github.event.inputs.dump }}; else python probe_official.py ${{ github.event.inputs.only }}; fi

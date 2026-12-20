@@ -141,6 +141,8 @@ region = "東京"
 name = "日生劇場"
 size = "L"
 eplus = 1000160
+official = "blocks"
+official_spec = { url = "https://www.nissaytheatre.or.jp/schedule/", block = '<article class="list-schedule', title = 'class="tit[^"]*">([\s\S]*?)</p>', date = 'class="opendate">([\s\S]*?)</p>', link = 'class="btn btn-gold"><a href="([^"]+)"' }
 [[schedule.theaters]]
 region = "東京"
 name = "シアタークリエ"
@@ -166,12 +168,14 @@ region = "東京"
 name = "東急シアターオーブ"
 size = "L"
 eplus = 1502140
+official = "orb"
 [[schedule.theaters]]
 region = "東京"
 name = "EX THEATER ARIAKE"
 size = "L"
 eplus = 1351470
 aliases = ["EXシアター有明"]
+official = "tdp"
 [[schedule.theaters]]
 region = "東京"
 name = "TBS赤坂ACTシアター"
@@ -184,6 +188,8 @@ name = "東京建物ブリリアホール"
 size = "L"
 eplus = 1700730
 aliases = ["東京建物 Brillia HALL"]
+official = "blocks"
+official_spec = { url = "https://toshima-theatre.jp/event/", block = '<section id="e\d+', title = '<h3>([\s\S]*?)</h3>', date = '［公演日］</dt>\s*<dd>([\s\S]*?)</dd>', link = '<h3><a href="([^"]+)"' }
 [[schedule.theaters]]
 region = "東京"
 name = "東京国際フォーラム ホールC"
@@ -220,11 +226,15 @@ region = "東京"
 name = "東京芸術劇場 プレイハウス"
 size = "M"
 eplus = 1710091
+official = "blocks"
+official_spec = { url = "https://www.geigeki.jp/performance/", block = '<div class="p-performance-item"', title = 'p-performance-item__title">([\s\S]*?)</h2>', date = '<dt>日程</dt>\s*<dd>([\s\S]*?)</dd>', venue = '<dt>会場</dt>\s*<dd>([\s\S]*?)</dd>', venue_map = { "プレイハウス" = "東京芸術劇場 プレイハウス", "シアターウエスト" = "東京芸術劇場 シアターウエスト" }, link = 'class="c-btn" href="([^"]+)"' }
 [[schedule.theaters]]
 region = "東京"
 name = "THEATER MILANO-Za"
 size = "M"
 eplus = 1602890
+official = "blocks"
+official_spec = { url = "https://www.tokyu-kabukicho-tower.jp/", block = '<div class="article swiper-slide"', title = '<p class="title txt02"><span>([\s\S]*?)</span>', date = '<span>期間</span>([^<]*)', venue = '<p class="shopname">([^<]*)', venue_map = { "MILANO" = "THEATER MILANO-Za" }, link = '<a href="([^"]+)"' }
 [[schedule.theaters]]
 region = "東京"
 name = "サンシャイン劇場"
@@ -235,12 +245,16 @@ region = "東京"
 name = "シアターH"
 size = "M"
 eplus = 1400400
+official = "blocks"
+official_spec = { url = "https://theater-h.jp/schedule/", block = '<li class="p-postList__item">', title = 'p-postList__title">([\s\S]*?)</h2>', date = 'p-postList__excerpt">([\s\S]*?)</div>', link = 'href="([^"]+)"' }
 [[schedule.theaters]]
 region = "東京"
 name = "天王洲 銀河劇場"
 size = "M"
 eplus = 1400010
 aliases = ["銀河劇場"]
+official = "blocks"
+official_spec = { url = "https://www.gingeki.jp/", block = '<dl class="box_gx">', title = '<h4>([\s\S]*?)</h4>', date = '<dd class="day_gx">([\s\S]*?)</dd>', link = '<figcaption>\s*<a href="([^"]+)"' }
 [[schedule.theaters]]
 region = "東京"
 name = "IMM THEATER"
@@ -288,6 +302,8 @@ region = "東京"
 name = "博品館劇場"
 size = "S"
 eplus = 1040200
+official = "blocks"
+official_spec = { url = "https://www.hakuhinkan.co.jp/theater/archives/event", block = '<article class="p-event-list__item', title = 'p-article07__title">\s*<a [^>]*title="([^"]+)"', date = 'datetime="(\d{4}-\d{2}-\d{2})"', link = 'p-article07__title">\s*<a href="([^"]+)"' }
 [[schedule.theaters]]
 region = "東京"
 name = "東京芸術劇場 シアターウエスト"
@@ -374,6 +390,8 @@ region = "大阪"
 name = "新歌舞伎座"
 size = "L"
 eplus = 5420190
+official = "generic"
+official_url = "https://www.shinkabukiza.co.jp/"
 [[schedule.theaters]]
 region = "大阪"
 name = "オリックス劇場"
