@@ -514,7 +514,7 @@ th.show{{text-align:left;position:sticky;left:0;background:#fff}} th.show small{
 
 
 # ---------------------------------------------------------------- メイン
-def run(cfg: dict, dry_run: bool, offline_perfs: list[Perf] | None = None) -> dict:
+def run(cfg: dict, dry_run: bool, offline_perfs: list[Perf] | None = None, out_dir: Path | None = None) -> dict:
     tc = cfg["tickets"]
     now = dt.datetime.now(JST)
     start = now.date()
@@ -553,7 +553,7 @@ def run(cfg: dict, dry_run: bool, offline_perfs: list[Perf] | None = None) -> di
     rank = {n: i for i, n in enumerate(order)}
     shows.sort(key=lambda s: (rank.get(s.venue, 999), not s.perfs, s.title))
 
-    out_dir = ROOT / "docs" / "tickets"
+    out_dir = out_dir or ROOT / "docs" / "tickets"     # テストでは一時フォルダを渡し、公開ページを上書きしない
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "index.html").write_text(render_html(shows, start, days, now), "utf-8")
     (out_dir / "latest.json").write_text(json.dumps({

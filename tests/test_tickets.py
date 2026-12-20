@@ -111,9 +111,11 @@ class Aggregate(unittest.TestCase):
 
     def test_run_offline(self):
         cfg = dict(CFG)
-        res = tw.run(cfg, dry_run=True, offline_perfs=self.perfs())
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            res = tw.run(cfg, dry_run=True, offline_perfs=self.perfs(), out_dir=Path(d))
+            html = (Path(d) / "index.html").read_text("utf-8")
         self.assertGreaterEqual(res["shows"], 1)
-        html = (ROOT / "docs" / "tickets" / "index.html").read_text("utf-8")
         self.assertIn("ライオンキング", html)
         self.assertIn("劇場全体の残席を示すものではありません", html)
 

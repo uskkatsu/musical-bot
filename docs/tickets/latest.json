@@ -1,17 +1,65 @@
 {
- "generated": "2026-12-20T13:25:52.236088+09:00",
+ "generated": "2026-12-20T13:14:16.711620+09:00",
  "start": "2026-12-20",
  "days": 7,
  "shows": [
   {
-   "title": "ラ・カージュ・オ・フォール",
+   "title": "ラ・カージュ・オ・フォール 籠の中の道化たち",
    "venue": "日生劇場",
-   "url": "https://eplus.jp/sf/detail/0806820002-P0030004P021001",
+   "url": "https://eplus.jp/sf/detail/0231790009-P0030041P021012?P1=0817",
    "perfs": [
     {
+     "date": "2026-12-20",
+     "time": "13:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "13:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "18:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "13:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
      "date": "2026-12-23",
-     "time": "17:00",
-     "status": "before",
+     "time": "13:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "18:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "13:00",
+     "status": "soldout",
      "sources": [
       "e+"
      ]
@@ -28,28 +76,41 @@
    "title": "ギンギラ学園物語 ~創立3周年!卒業証書は誰の手に!?~",
    "venue": "明治座",
    "url": "https://eplus.jp/sf/detail/4187920003-P0030004P021005?P1=0817",
-   "perfs": []
+   "perfs": [
+    {
+     "date": "2026-12-26",
+     "time": "17:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
   },
   {
    "title": "赤ひげ",
    "venue": "明治座",
-   "url": "https://eplus.jp/sf/detail/3931660001-P0030005P021012?P1=0817",
-   "perfs": []
-  },
-  {
-   "title": "髑髏城の七人 LAST STAND",
-   "venue": "新橋演舞場",
-   "url": "https://www.shochiku.co.jp/play/schedules/detail/20261112_enbujo/",
-   "perfs": []
-  },
-  {
-   "title": "ブロードウェイ クリスマス・ワンダーランド2026",
-   "venue": "東急シアターオーブ",
-   "url": "https://eplus.jp/sf/detail/1993720001-P0030023P021017",
+   "url": "https://eplus.jp/sf/detail/3931660001-P0030005P021013?P1=0817",
    "perfs": [
     {
+     "date": "2026-12-20",
+     "time": "12:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "17:30",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
      "date": "2026-12-22",
-     "time": "14:00",
+     "time": "12:00",
      "status": "avail",
      "sources": [
       "e+"
@@ -58,10 +119,158 @@
    ]
   },
   {
+   "title": "髑髏城の七人 LAST STAND",
+   "venue": "新橋演舞場",
+   "url": "https://eplus.jp/sf/detail/4573550001-P0030007P021038?P1=0817",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "14:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "14:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "12:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "18:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "14:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "12:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ブロードウェイ クリスマス・ワンダーランド2026",
+   "venue": "東急シアターオーブ",
+   "url": "https://eplus.jp/sf/detail/1993720001-P0030023P021008?P1=0817",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "12:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "16:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "14:00",
+     "status": "avail",
+     "sources": [
+      "e+",
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "14:00",
+     "status": "avail",
+     "sources": [
+      "e+",
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "18:30",
+     "status": "avail",
+     "sources": [
+      "e+",
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "14:00",
+     "status": "avail",
+     "sources": [
+      "e+",
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "18:30",
+     "status": "avail",
+     "sources": [
+      "e+",
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "12:00",
+     "status": "avail",
+     "sources": [
+      "e+",
+      "ぴあ"
+     ]
+    }
+   ]
+  },
+  {
    "title": "ミー&マイガール",
    "venue": "EX THEATER ARIAKE",
-   "url": "https://eplus.jp/sf/detail/4573870001-P0030001P021008",
+   "url": "https://eplus.jp/sf/detail/4579540004-P0030003P021013?P1=0817",
    "perfs": [
+    {
+     "date": "2026-12-21",
+     "time": "13:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "13:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
     {
      "date": "2026-12-24",
      "time": "13:00",
@@ -73,7 +282,31 @@
     {
      "date": "2026-12-24",
      "time": "18:00",
-     "status": "avail",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "12:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "17:00",
+     "status": "soldout",
      "sources": [
       "e+"
      ]
@@ -83,32 +316,333 @@
   {
    "title": "ハリー・ポッターと呪いの子",
    "venue": "TBS赤坂ACTシアター",
-   "url": "https://www.tohostage.com/harrypotteronstage/",
-   "perfs": []
+   "url": "https://eplus.jp/sf/detail/3596240001-P0030074P021037?P1=0817",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "12:15",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "12:15",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "12:15",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "18:15",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "12:15",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "12:15",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "18:15",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "12:15",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
   },
   {
    "title": "くるみ割り人形",
    "venue": "東京建物ブリリアホール",
-   "url": "https://toshima-theatre.jp/event/001374/",
-   "perfs": []
+   "url": "https://eplus.jp/sf/detail/0091860095-P0030454P021005?P1=0817",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "12:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "16:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "13:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "18:30",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "12:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "16:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
   },
   {
    "title": "STOMP ストンプ",
    "venue": "東京国際フォーラム ホールC",
-   "url": "https://eplus.jp/sf/detail/0225710001-P0030012P021004?P1=0817",
-   "perfs": []
+   "url": "https://eplus.jp/sf/detail/0225710001-P0030012P021002?P1=0817",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "12:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "15:30",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "14:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "14:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "18:30",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "14:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "18:30",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "14:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "12:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "15:30",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
   },
   {
    "title": "私、こんな役、演じてみたいんですけど。",
    "venue": "日本青年館ホール",
    "url": "https://eplus.jp/sf/detail/4589890002-P0030004P021004?P1=0817",
-   "perfs": []
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "18:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "13:30",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "18:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "12:30",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "17:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
   },
   {
    "title": "ミノタウロスの皿",
    "venue": "新国立劇場 小劇場",
-   "url": "https://eplus.jp/sf/detail/4583990002-P0030002P021003?P1=0817",
-   "perfs": []
+   "url": "https://eplus.jp/sf/detail/4583990002-P0030002P021008?P1=0817",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "13:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "14:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "14:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "19:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "14:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "11:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "15:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
   },
   {
    "title": "エレクトラ",
@@ -119,74 +653,437 @@
   {
    "title": "あんさんぶるスターズ!!THE STAGE",
    "venue": "THEATER MILANO-Za",
-   "url": "https://ensemble-stage.jp/2026debutshowcase/",
-   "perfs": []
+   "url": "https://eplus.jp/sf/detail/3532900004-P0030027P021004?P1=0817",
+   "perfs": [
+    {
+     "date": "2026-12-24",
+     "time": "16:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "12:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "16:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "12:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "16:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
   },
   {
    "title": "れん",
    "venue": "THEATER MILANO-Za",
    "url": "https://eplus.jp/sf/detail/3700000001-P0030036P021001?P1=0817",
-   "perfs": []
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "17:30",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
   },
   {
    "title": "北の島から",
    "venue": "サンシャイン劇場",
-   "url": "https://eplus.jp/sf/detail/1049790001-P0030145P021004?P1=0817",
-   "perfs": []
+   "url": "https://eplus.jp/sf/detail/1049790001-P0030145P021005?P1=0817",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "12:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
   },
   {
    "title": "彼女の空に雪が降るまで",
    "venue": "サンシャイン劇場",
    "url": "https://eplus.jp/sf/detail/0146900019-P0030395P021006?P1=0817",
-   "perfs": []
+   "perfs": [
+    {
+     "date": "2026-12-23",
+     "time": "19:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "14:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "19:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "14:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "19:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "17:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
   },
   {
    "title": "祈りこそ怪物となる",
    "venue": "天王洲 銀河劇場",
-   "url": "https://www.gingeki.jp/archives/15295",
-   "perfs": []
+   "url": "https://eplus.jp/sf/detail/1697930001-P0030030P021003?P1=0817",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "13:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "18:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "13:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "13:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "18:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "13:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "13:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "18:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
   },
   {
    "title": "M&R",
    "venue": "ヒューリックホール東京",
    "url": "https://eplus.jp/sf/detail/4503660001-P0030005P021001?P1=0817",
-   "perfs": []
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "17:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
   },
   {
    "title": "fox capture plan",
    "venue": "ヒューリックホール東京",
    "url": "https://eplus.jp/sf/detail/1491350001-P0030095P021001?P1=0817",
-   "perfs": []
+   "perfs": [
+    {
+     "date": "2026-12-26",
+     "time": "18:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
   },
   {
    "title": "高嶺のなでしこ",
    "venue": "ヒューリックホール東京",
    "url": "https://eplus.jp/sf/detail/3709540001-P0030065P021001?P1=0817",
-   "perfs": []
+   "perfs": [
+    {
+     "date": "2026-12-24",
+     "time": "16:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "19:30",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
   },
   {
    "title": "小松亮太&オルケスタ・ティピカ アルゼンチンタンゴ日本渡来100周年 スペシャルゲスト:クミコ(シャンソン歌手)",
    "venue": "THEATRE 1010",
-   "url": "https://eplus.jp/sf/detail/3228370002-P0030003P021002?P1=0817",
-   "perfs": []
+   "url": "https://eplus.jp/sf/detail/3228370002-P0030003P021001?P1=0817",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "14:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
   },
   {
    "title": "ずらかるやつら",
    "venue": "PARCO劇場",
-   "url": "https://eplus.jp/sf/detail/4602280001-P0030001P021014?P1=0817",
-   "perfs": []
+   "url": "https://eplus.jp/sf/detail/4602280001-P0030001P021015?P1=0817",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "13:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "13:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "18:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "18:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
   },
   {
    "title": "ジョン&ジェン",
    "venue": "よみうり大手町ホール",
-   "url": "https://yomi.otemachi-hall.com/event/post_208.html",
-   "perfs": []
+   "url": "https://eplus.jp/sf/detail/3913560001-P0030005P021007?P1=0817",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "13:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "18:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "14:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "18:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "13:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "17:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
   },
   {
    "title": "望まぬ路線変更",
    "venue": "三越劇場",
-   "url": "https://eplus.jp/sf/detail/4631800001-P0030001P021003?P1=0817",
-   "perfs": []
+   "url": "https://eplus.jp/sf/detail/4631800001-P0030001P021004?P1=0817",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "13:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "百年の庭",
+   "venue": "紀伊國屋サザンシアター",
+   "url": "https://eplus.jp/sf/detail/4619030001-P0030001P021010?P1=0817",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "13:30",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
   },
   {
    "title": "森は生きている(十二月物語)",
@@ -195,16 +1092,19 @@
    "perfs": []
   },
   {
-   "title": "百年の庭",
-   "venue": "紀伊國屋サザンシアター",
-   "url": "https://www.kinokuniya.co.jp/event/1787970585/",
-   "perfs": []
-  },
-  {
    "title": "ほっぺちゃん",
    "venue": "博品館劇場",
-   "url": "https://eplus.jp/sf/detail/4616800001-P0030001P021002?P1=0817",
-   "perfs": []
+   "url": "https://eplus.jp/sf/detail/4616800001-P0030001P021003?P1=0817",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "13:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
   },
   {
    "title": "スクルージと呼ばれた男 2026",
@@ -215,38 +1115,273 @@
   {
    "title": "FOUR MINUTES -4分間のピアニスト-",
    "venue": "東京芸術劇場 シアターウエスト",
-   "url": "https://www.umegei.com/fourminutesjp/",
-   "perfs": []
+   "url": "https://eplus.jp/sf/detail/4583500001-P0030001P021007?P1=0817",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "12:30",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "13:30",
+     "status": "soldout",
+     "sources": [
+      "e+",
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "18:30",
+     "status": "soldout",
+     "sources": [
+      "e+",
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "13:30",
+     "status": "soldout",
+     "sources": [
+      "e+",
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "18:30",
+     "status": "soldout",
+     "sources": [
+      "e+",
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "13:30",
+     "status": "few",
+     "sources": [
+      "e+",
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "12:30",
+     "status": "soldout",
+     "sources": [
+      "e+",
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "17:30",
+     "status": "soldout",
+     "sources": [
+      "e+",
+      "ぴあ"
+     ]
+    }
+   ]
   },
   {
    "title": "アナと雪の女王",
    "venue": "JR東日本四季劇場［春］",
-   "url": "https://www.shiki.jp/applause/anayuki/",
-   "perfs": []
+   "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0084&ggc=4023",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "12:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "18:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "12:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "17:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    }
+   ]
   },
   {
    "title": "バック・トゥ・ザ・フューチャー",
    "venue": "JR東日本四季劇場［秋］",
-   "url": "https://www.shiki.jp/applause/backtothefuture/",
-   "perfs": []
-  },
-  {
-   "title": "アラジン",
-   "venue": "電通四季劇場［海］",
-   "url": "https://www.shiki.jp/applause/aladdin/",
-   "perfs": []
-  },
-  {
-   "title": "ライオンキング",
-   "venue": "有明四季劇場",
-   "url": "https://l-tike.com/x",
+   "url": "https://t.pia.jp/pia/ticketInformation.do?eventCd=2541294&rlsCd=004",
    "perfs": [
     {
      "date": "2026-12-20",
      "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "18:30",
      "status": "few",
      "sources": [
-      "ローチケ",
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "13:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "13:30",
+     "status": "avail",
+     "sources": [
+      "ぴあ",
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "13:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "17:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "アラジン",
+   "venue": "電通四季劇場［海］",
+   "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0077&ggc=0905",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "18:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "13:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "13:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "13:00",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "17:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ライオンキング",
+   "venue": "有明四季劇場",
+   "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0057&ggc=4026",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
       "劇団四季"
      ]
     },
@@ -255,7 +1390,6 @@
      "time": "13:30",
      "status": "avail",
      "sources": [
-      "ローチケ",
       "劇団四季"
      ]
     },
@@ -264,7 +1398,6 @@
      "time": "13:30",
      "status": "soldout",
      "sources": [
-      "ローチケ",
       "劇団四季"
      ]
     },
@@ -289,20 +1422,191 @@
   {
    "title": "ロボット・イン・ザ・ガーデン",
    "venue": "自由劇場",
-   "url": "https://www.shiki.jp/applause/robot/",
-   "perfs": []
+   "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0085&ggc=4008",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "18:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "13:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "13:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "13:30",
+     "status": "avail",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "13:00",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "17:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    }
+   ]
   },
   {
    "title": "リトルマーメイド",
    "venue": "舞浜アンフィシアター",
-   "url": "https://www.shiki.jp/applause/littlemermaid/",
-   "perfs": []
+   "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0073&ggc=1573",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "12:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "17:00",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "12:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "12:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "12:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "12:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "17:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    }
+   ]
   },
   {
    "title": "オペラ座の怪人",
    "venue": "MTG名古屋四季劇場",
-   "url": "https://www.shiki.jp/applause/operaza/",
-   "perfs": []
+   "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0019&ggc=0977",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "18:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "13:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "13:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "13:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "17:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    }
+   ]
   },
   {
    "title": "星影の人−沖田総司・まぼろしの青春−",
@@ -311,28 +1615,111 @@
    "perfs": []
   },
   {
+   "title": "三浦大知",
+   "venue": "愛知県芸術劇場 大ホール",
+   "url": "https://eplus.jp/sf/detail/0115690001-P0030334P021001?P1=0817",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "16:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
+  },
+  {
    "title": "くるみ割り人形",
    "venue": "愛知県芸術劇場 大ホール",
    "url": "https://eplus.jp/sf/detail/4537610001-P0030010P021002?P1=0817",
    "perfs": []
   },
   {
-   "title": "三浦大知",
-   "venue": "愛知県芸術劇場 大ホール",
-   "url": "https://eplus.jp/sf/detail/0115690001-P0030334P021002?P1=0817",
-   "perfs": []
-  },
-  {
    "title": "ノートルダムの鐘",
    "venue": "大阪四季劇場",
-   "url": "https://www.shiki.jp/applause/notredame/",
-   "perfs": []
+   "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0079&ggc=0921",
+   "perfs": [
+    {
+     "date": "2026-12-20",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "18:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "13:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "13:30",
+     "status": "few",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "time": "13:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "17:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    }
+   ]
   },
   {
-   "title": "Monte-Cristo(モンテ・クリスト) -le spectacle musical-",
+   "title": "Monte-Cristo(モンテ・クリスト)―le spectacle musical―",
    "venue": "梅田芸術劇場 メインホール",
-   "url": "https://kageki.hankyu.co.jp/revue/2027/snowing/index.html",
-   "perfs": []
+   "url": "https://eplus.jp/sf/detail/0019900198-P0030519P021005?P1=0817",
+   "perfs": [
+    {
+     "date": "2026-12-24",
+     "time": "13:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "11:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "15:30",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
   },
   {
    "title": "ジョン&ジェン",
@@ -344,13 +1731,31 @@
    "title": "access",
    "venue": "SkyシアターMBS",
    "url": "https://eplus.jp/sf/detail/0042760001-P0030315P021001?P1=0817",
-   "perfs": []
+   "perfs": [
+    {
+     "date": "2026-12-26",
+     "time": "17:30",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
   },
   {
    "title": "カムカムエヴリバディ",
    "venue": "新歌舞伎座",
    "url": "https://eplus.jp/sf/detail/4201910001-P0030004P021001?P1=0817",
-   "perfs": []
+   "perfs": [
+    {
+     "date": "2026-12-25",
+     "time": "18:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
   },
   {
    "title": "身も心も",
