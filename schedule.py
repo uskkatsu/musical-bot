@@ -622,6 +622,9 @@ def genre_from_eplus(d: dict) -> str:
         return MUSICAL
     if "/sf/music" in h or "/sf/classic" in h:
         return "コンサート"
+    hrefs = d.get("hrefs") or []
+    if hrefs and not hrefs[0].startswith("/sf/play"):
+        return "コンサート"              # 演劇・舞台の分類に入っていないもの（ライブ・トーク等）
     if "/sf/sports" in h or "/sf/event" in h:
         return "スポーツ・イベント"
     if "お笑い" in p and "演劇" not in p.split("/")[-1]:
