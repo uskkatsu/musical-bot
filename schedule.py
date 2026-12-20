@@ -397,7 +397,7 @@ def parse_official_blocks(page: str, spec: dict, theater: str, today: dt.date) -
     """劇場公式の一覧ページ（設定の正規表現で 1作品ずつのかたまりを切り出す）。
     spec: block（かたまりの開始）, title, date（複数一致は連結）, link, venue と venue_map（複数劇場の施設）"""
     parts = re.split(spec["block"], page)[1:]
-    out = []
+    out, seen = [], set()
     for b in parts:
         tm = re.search(spec["title"], b)
         dates = re.findall(spec["date"], b)
@@ -414,6 +414,9 @@ def parse_official_blocks(page: str, spec: dict, theater: str, today: dt.date) -
         pr = parse_period(" ".join(tw.strip_tags(d) for d in dates), today)
         if not title or not pr or pr[1] < today - dt.timedelta(days=31):
             continue
+        if (th, title, pr[0]) in seen:      # スライダーの複製など
+            continue
+        seen.add((th, title, pr[0]))
         lm = re.search(spec["link"], b) if spec.get("link") else None
         url = urllib.parse.urljoin(spec["url"], htmlmod.unescape(lm.group(1))) if lm else spec["url"]
         out.append(Run(th, nfkc(title), pr[0], pr[1], pr[2], {"劇場公式"}, "other", url))
