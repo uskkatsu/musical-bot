@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T11:10+09:00",
+ "generated": "2026-12-20T12:19+09:00",
  "today": "2026-12-20",
  "start": "2026-12-01",
  "end": "2028-01-01",
@@ -303,6 +303,7 @@
    "co": "toho",
    "src": [
     "e+",
+    "劇場公式",
     "東宝"
    ],
    "url": "https://www.tohostage.com/me_and_mygirl/",
@@ -313,15 +314,48 @@
   },
   {
    "t": "EX THEATER ARIAKE",
-   "title": "モンティ・パイソンのSPAMALOT",
+   "title": "ミュージカル『モンティ・パイソンのSPAMALOT』",
    "from": "2027-01-06",
    "to": "2027-01-31",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/0642060001-P0030019P021027?P1=0817",
+   "url": "https://www.spamalot.jp/",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "EX THEATER ARIAKE",
+   "title": "ミュージカル『アーモンド』",
+   "from": "2027-02-13",
+   "to": "2027-02-28",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://tdp.tv-asahi.co.jp/almond/",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "EX THEATER ARIAKE",
+   "title": "ミュージカル『ヘブン・キャン・ウェイト』",
+   "from": "2027-03-09",
+   "to": "2027-03-28",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://tdp.tv-asahi.co.jp/heavencanwait/",
    "note": "",
    "genre": "ミュージカル",
    "cast": [],
@@ -335,6 +369,7 @@
    "p": "season",
    "co": "toho",
    "src": [
+    "劇場公式",
     "東宝"
    ],
    "url": "https://www.tohostage.com/moulinmusical_japan/",
@@ -973,15 +1008,32 @@
   },
   {
    "t": "THEATER MILANO-Za",
-   "title": "Homecomings",
+   "title": "ミュージカル「HUNGER」",
+   "from": "2026-12-04",
+   "to": "2026-12-13",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://musical-hunger.com/",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "THEATER MILANO-Za",
+   "title": "Homecomings presents \"You are you, even if no one fill in about you.\"",
    "from": "2026-12-19",
    "to": "2026-12-19",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/1143360001-P0030121P021001?P1=0817",
+   "url": "https://homecomings.jp/live/2446/",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -1005,15 +1057,32 @@
   },
   {
    "t": "THEATER MILANO-Za",
-   "title": "あんさんぶるスターズ!!THE STAGE",
+   "title": "れん ONEMAN LIVE 2026 - LAST -",
+   "from": "2026-12-20",
+   "to": "2026-12-20",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://www.ren0625.com/live/1687/",
+   "note": "",
+   "genre": "コンサート",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "THEATER MILANO-Za",
+   "title": "『あんさんぶるスターズ!!THE STAGE』 -DEBUT SHOWCASE-",
    "from": "2026-12-24",
    "to": "2026-12-27",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/3532900004-P0030027P021004?P1=0817",
+   "url": "https://ensemble-stage.jp/2026debutshowcase/",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -1021,15 +1090,16 @@
   },
   {
    "t": "THEATER MILANO-Za",
-   "title": "唱和百一年",
+   "title": "チャラン・ポ・ランタンホールツアー「唱和百一年」",
    "from": "2027-01-09",
    "to": "2027-01-09",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/0996700001-P0030224P021001?P1=0817",
+   "url": "https://charanporantan.net/",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -1037,15 +1107,16 @@
   },
   {
    "t": "THEATER MILANO-Za",
-   "title": "ミュージカル JUMP",
+   "title": "ミュージカル「JUMP」 〜ヨルがオちてくるそのマエに〜",
    "from": "2027-01-18",
    "to": "2027-02-07",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/4626220001-P0030001P021026?P1=0817",
+   "url": "https://musical-jump.com/",
    "note": "",
    "genre": "ミュージカル",
    "cast": [],
@@ -1059,9 +1130,10 @@
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/4635880001-P0030005P021019?P1=0817",
+   "url": "https://www.bunkamura.co.jp/cocoon/lineup/27_tempest.html",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -1075,9 +1147,10 @@
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/4617680001-P0030001P021007?P1=0817",
+   "url": "https://narikomaya.jp/jishikoen/",
    "note": "",
    "genre": "歌舞伎",
    "cast": [],
@@ -1182,15 +1255,16 @@
   },
   {
    "t": "よみうり大手町ホール",
-   "title": "ジョン&ジェン",
-   "from": "2026-12-19",
+   "title": "ミュージカル『ジョン&ジェン』",
+   "from": "2026-12-04",
    "to": "2026-12-20",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/3913560001-P0030005P021006?P1=0817",
+   "url": "https://yomi.otemachi-hall.com/event/post_208.html",
    "note": "",
    "genre": "ミュージカル",
    "cast": [],
@@ -1239,6 +1313,22 @@
     "e+"
    ],
    "url": "https://eplus.jp/sf/detail/0159790001-P0030023P021001?P1=0817",
+   "note": "",
+   "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "よみうり大手町ホール",
+   "title": "第65回大会 薬師寺まほろば塾東京塾",
+   "from": "2027-01-30",
+   "to": "2027-01-30",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://yomi.otemachi-hall.com/event/65.html",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -1582,15 +1672,16 @@
   },
   {
    "t": "シアターH",
-   "title": "文豪とアルケミスト 逆光者ノ残響(カルテット)",
+   "title": "舞台「文豪とアルケミスト 逆光者ノ残響(カルテット)」",
    "from": "2027-01-29",
    "to": "2027-02-07",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/4598160001-P0030001P021013?P1=0817",
+   "url": "https://bunal-butai.com/",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -1598,15 +1689,16 @@
   },
   {
    "t": "シアターH",
-   "title": "ALICE ~不思議の国のアリスより~",
+   "title": "ミュージカル「ALICE ~不思議の国のアリスより~」東京公演",
    "from": "2027-02-11",
    "to": "2027-02-14",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/1859830001-P0030022P021001?P1=0817",
+   "url": "https://www.nib.jp/nib_nagasaki/alice/tokyo/",
    "note": "",
    "genre": "ミュージカル",
    "cast": [],
@@ -1614,17 +1706,82 @@
   },
   {
    "t": "シアターH",
-   "title": "ナビレラ",
+   "title": "リーディングドラマ「ナビレラ」",
    "from": "2027-03-03",
    "to": "2027-03-07",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/4618780001-P0030002P021005?P1=0817",
+   "url": "https://ml-geki.com/navillera/",
    "note": "",
    "genre": "ミュージカル",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "シアターH",
+   "title": "2.5次元ダンスライブ「ツキウタ。」ステージ 10th anniversary Beyond the Harvest Moon",
+   "from": "2027-03-26",
+   "to": "2027-03-28",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://tsukino-pro.com/event/event-tsukista10th/",
+   "note": "",
+   "genre": "コンサート",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "シアターH",
+   "title": "ミュージカル『薄桜鬼 真改』風間千景 篇",
+   "from": "2027-04-10",
+   "to": "2027-04-18",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://www.marv.jp/special/m-hakuoki/",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "シアターH",
+   "title": "舞台『魔道祖師』残響編",
+   "from": "2027-06-04",
+   "to": "2027-06-13",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://stage.mdzs.jp",
+   "note": "",
+   "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "シアターH",
+   "title": "舞台「幻想水滸伝-デュナン統一戦争篇-」",
+   "from": "2027-07-03",
+   "to": "2027-07-19",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://suikoden-stage.com/",
+   "note": "",
+   "genre": "演劇・その他",
    "cast": [],
    "beyond": false
   },
@@ -2368,6 +2525,22 @@
   },
   {
    "t": "博品館劇場",
+   "title": "Reading Act『スクルージと呼ばれた男 2026』",
+   "from": "2026-12-23",
+   "to": "2026-12-23",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://www.hakuhinkan.co.jp/theater/archives/event/pr_2026_12_23",
+   "note": "",
+   "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "博品館劇場",
    "title": "TAP DO!劇場版25 ~2525パラダイス~",
    "from": "2027-01-09",
    "to": "2027-01-11",
@@ -2384,17 +2557,50 @@
   },
   {
    "t": "博品館劇場",
-   "title": "うるうの朝顔",
+   "title": "TAP DO ! 結成25周年記念公演 劇場版25 TAP DO ! Thanksgiving Smile Festival",
+   "from": "2027-01-09",
+   "to": "2027-01-09",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://www.hakuhinkan.co.jp/theater/archives/event/pr_2027_01_09",
+   "note": "",
+   "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "博品館劇場",
+   "title": "舞台『うるうの朝顔』",
    "from": "2027-01-15",
    "to": "2027-01-24",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/4627370001-P0030001P021012?P1=0817",
+   "url": "https://www.hakuhinkan.co.jp/theater/archives/event/pr_2027_01_15",
    "note": "",
    "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "博品館劇場",
+   "title": "朗読劇 『未送信フォルダ -#既読のまま消えた夜-』",
+   "from": "2027-02-04",
+   "to": "2027-02-04",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://www.hakuhinkan.co.jp/theater/archives/event/pr_2027_02_04",
+   "note": "",
+   "genre": "朗読劇",
    "cast": [],
    "beyond": false
   },
@@ -2416,15 +2622,64 @@
   },
   {
    "t": "博品館劇場",
-   "title": "春風亭昇羊 ~真打への道 Vol.3~",
+   "title": "ミュージカル 「姫君の賦」",
+   "from": "2027-02-18",
+   "to": "2027-02-18",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://www.hakuhinkan.co.jp/theater/archives/event/pr_2026_02_18",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "博品館劇場",
+   "title": "BUG BUSTERS -REPLAY- ーバグバスターズリプレイー",
+   "from": "2027-02-24",
+   "to": "2027-02-24",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://www.hakuhinkan.co.jp/theater/archives/event/pr_2027_02_24",
+   "note": "",
+   "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "博品館劇場",
+   "title": "漫才ミュージカル なにわシーサー’s",
+   "from": "2027-03-13",
+   "to": "2027-03-13",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://www.hakuhinkan.co.jp/theater/archives/event/pr_2027_03_13-2",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "博品館劇場",
+   "title": "春風亭昇羊 ~真打への道Vol.3~",
    "from": "2027-03-18",
    "to": "2027-03-18",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/4487430001-P0030003P021001?P1=0817",
+   "url": "https://www.hakuhinkan.co.jp/theater/archives/event/pr_2027_03_18",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -2443,6 +2698,22 @@
    "url": "https://eplus.jp/sf/detail/4063920002-P0030004P021001?P1=0817",
    "note": "",
    "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "博品館劇場",
+   "title": "一龍斎貞鏡 独演会",
+   "from": "2027-04-09",
+   "to": "2027-04-09",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://www.hakuhinkan.co.jp/theater/archives/event/pr_2027_04_09",
+   "note": "",
+   "genre": "演芸",
    "cast": [],
    "beyond": false
   },
@@ -2480,15 +2751,16 @@
   },
   {
    "t": "天王洲 銀河劇場",
-   "title": "祈りこそ怪物となる",
+   "title": "DisGOONie Presents Vol.17 舞台『祈りこそ怪物となる』 ―ORATIO FIT MONSTRUM―",
    "from": "2026-12-19",
    "to": "2026-12-27",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/1697930001-P0030030P021002?P1=0817",
+   "url": "https://www.gingeki.jp/archives/15295",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -2496,15 +2768,16 @@
   },
   {
    "t": "天王洲 銀河劇場",
-   "title": "A3!",
+   "title": "MANKAI STAGE『A3!』ACT3! ~AUTUMN & WINTER 2027~",
    "from": "2027-01-10",
    "to": "2027-01-17",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/3432950036-P0030252P021008?P1=0817",
+   "url": "https://www.gingeki.jp/archives/15212",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -2512,15 +2785,64 @@
   },
   {
    "t": "天王洲 銀河劇場",
-   "title": "エリオスライジングヒーローズ",
+   "title": "『HUNTER×HUNTER』THE STAGE 4 前編",
+   "from": "2027-01-23",
+   "to": "2027-02-07",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://www.gingeki.jp/archives/15208",
+   "note": "",
+   "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "天王洲 銀河劇場",
+   "title": "舞台『ジョーカー・ゲームIV』",
+   "from": "2027-02-12",
+   "to": "2027-02-21",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://www.gingeki.jp/archives/15041",
+   "note": "",
+   "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "天王洲 銀河劇場",
+   "title": "Action Stage「エリオスライジングヒーローズ」 -THE FINAL I-",
    "from": "2027-03-19",
    "to": "2027-03-28",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/3687880001-P0030034P021012?P1=0817",
+   "url": "https://www.gingeki.jp/archives/15304",
+   "note": "",
+   "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "天王洲 銀河劇場",
+   "title": "舞台『忘却バッテリー』 PLAY2",
+   "from": "2027-04-09",
+   "to": "2027-04-25",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://www.gingeki.jp/archives/15362",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -3599,7 +3921,6 @@
    "p": "day",
    "co": "other",
    "src": [
-    "e+",
     "松竹"
    ],
    "url": "https://www.shochiku.co.jp/play/schedules/detail/2702_enbujo/",
@@ -3635,22 +3956,6 @@
     "松竹"
    ],
    "url": "https://www.shochiku.co.jp/play/schedules/detail/202703enbujo_funaki/",
-   "note": "",
-   "genre": "演劇・その他",
-   "cast": [],
-   "beyond": false
-  },
-  {
-   "t": "新橋演舞場",
-   "title": "応援+カード",
-   "from": "2027-03-20",
-   "to": "2027-03-22",
-   "p": "day",
-   "co": "other",
-   "src": [
-    "e+"
-   ],
-   "url": "https://eplus.jp/sf/detail/4518110001-P0030004P021001?P1=0817",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -3786,15 +4091,16 @@
   },
   {
    "t": "新歌舞伎座",
-   "title": "大阪国際文化芸術プロジェクト 壽 初春歌舞伎特別公演",
+   "title": "壽 初 歌舞伎特別公演",
    "from": "2027-01-09",
    "to": "2027-01-24",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/4428310001-P0030003P021002?P1=0817",
+   "url": "https://www.shinkabukiza.co.jp/",
    "note": "",
    "genre": "歌舞伎",
    "cast": [],
@@ -3866,15 +4172,16 @@
   },
   {
    "t": "新歌舞伎座",
-   "title": "ステージ",
+   "title": "『ステージ』",
    "from": "2027-02-13",
    "to": "2027-02-21",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/4629970001-P0030003P021003?P1=0817",
+   "url": "https://www.shinkabukiza.co.jp/",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -3920,9 +4227,10 @@
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/4619100001-P0030004P021001?P1=0817",
+   "url": "https://www.shinkabukiza.co.jp/",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -3936,11 +4244,28 @@
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/0718540001-P0030468P021004?P1=0817",
+   "url": "https://www.shinkabukiza.co.jp/",
    "note": "",
    "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "新歌舞伎座",
+   "title": "『夫婦漫才』",
+   "from": "2027-05-08",
+   "to": "2027-05-16",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://www.shinkabukiza.co.jp/",
+   "note": "",
+   "genre": "演芸",
    "cast": [],
    "beyond": false
   },
@@ -4067,6 +4392,7 @@
    "co": "toho",
    "src": [
     "e+",
+    "劇場公式",
     "東宝"
    ],
    "url": "https://www.tohostage.com/lacage/",
@@ -4077,15 +4403,16 @@
   },
   {
    "t": "日生劇場",
-   "title": "ファインディング・ネバーランド",
+   "title": "『ファインディング・ネバーランド』",
    "from": "2027-01-08",
    "to": "2027-01-30",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/3777090001-P0030013P021019?P1=0817",
+   "url": "https://horipro-stage.jp/stage/findingneverland2027/",
    "note": "",
    "genre": "ミュージカル",
    "cast": [],
@@ -4100,6 +4427,7 @@
    "co": "toho",
    "src": [
     "e+",
+    "劇場公式",
     "東宝"
    ],
    "url": "https://www.tohostage.com/mozart/",
@@ -4110,13 +4438,14 @@
   },
   {
    "t": "日生劇場",
-   "title": "日生劇場 四月陽春歌舞伎",
+   "title": "『日生劇場 四月陽春歌舞伎』",
    "from": "2027-04-07",
    "to": "2027-04-25",
    "p": "day",
    "co": "other",
    "src": [
     "e+",
+    "劇場公式",
     "松竹"
    ],
    "url": "https://www.shochiku.co.jp/play/schedules/detail/nissay_202704/",
@@ -4127,17 +4456,50 @@
   },
   {
    "t": "日生劇場",
-   "title": "RRR",
+   "title": "『RRR』",
    "from": "2027-05-08",
    "to": "2027-05-30",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/4624130001-P0030002P021016?P1=0817",
+   "url": "https://www.umegei.com/musical-rrr/",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "日生劇場",
+   "title": "日生劇場ファミリーフェスティヴァル 2027",
+   "from": "2027-07-17",
+   "to": "2027-08-29",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://famifes.nissaytheatre.or.jp/news/145_index_detail.php",
    "note": "",
    "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "日生劇場",
+   "title": "NISSAY OPERA 2027『連隊の娘』/『ドン・ジョヴァンニ』",
+   "from": "2027-11-13",
+   "to": "2027-11-28",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://opera.nissaytheatre.or.jp/opera_news/1114pre/",
+   "note": "",
+   "genre": "オペラ",
    "cast": [],
    "beyond": false
   },
@@ -4823,31 +5185,49 @@
   },
   {
    "t": "東京建物ブリリアホール",
-   "title": "くるみ割り人形",
+   "title": "熊川哲也 K-BALLET TOKYO Winter Tour 2026 『くるみ割り人形』",
    "from": "2026-12-19",
    "to": "2026-12-27",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/0091860095-P0030454P021004?P1=0817",
+   "url": "https://toshima-theatre.jp/event/001374/",
    "note": "",
-   "genre": "演劇・その他",
+   "genre": "バレエ・ダンス",
    "cast": [],
    "beyond": false
   },
   {
    "t": "東京建物ブリリアホール",
-   "title": "イザボー",
+   "title": "豊島区吹奏楽団 ニューイヤーコンサート2027",
+   "from": "2027-01-10",
+   "to": "2027-01-10",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://toshima-theatre.jp/event/001408/",
+   "note": "",
+   "genre": "コンサート",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "東京建物ブリリアホール",
+   "title": "ミュージカル『イザボー』",
    "from": "2027-01-18",
    "to": "2027-02-01",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/3969080001-P0030004P021014?P1=0817",
+   "url": "https://toshima-theatre.jp/event/001375/",
    "note": "",
    "genre": "ミュージカル",
    "cast": [],
@@ -4861,9 +5241,10 @@
    "p": "day",
    "co": "takara",
    "src": [
+    "劇場公式",
     "宝塚歌劇"
    ],
-   "url": "https://kageki.hankyu.co.jp/revue/2027/avemare/index.html",
+   "url": "https://toshima-theatre.jp/event/001429/",
    "note": "",
    "genre": "ミュージカル",
    "cast": [
@@ -4873,15 +5254,16 @@
   },
   {
    "t": "東京建物ブリリアホール",
-   "title": "LA VIOLETERA",
+   "title": "『LA VIOLETERA(ラ・ヴィオレテラ)』",
    "from": "2027-02-23",
    "to": "2027-02-28",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/4614050001-P0030002P021014?P1=0817",
+   "url": "https://www.umegei.com/schedule/1398",
    "note": "",
    "genre": "ミュージカル",
    "cast": [],
@@ -4891,7 +5273,7 @@
    "t": "東京建物ブリリアホール",
    "title": "花ざかりの君たちへ",
    "from": "2027-03-13",
-   "to": "2027-03-21",
+   "to": "2027-03-22",
    "p": "day",
    "co": "other",
    "src": [
@@ -4905,15 +5287,16 @@
   },
   {
    "t": "東京芸術劇場 シアターウエスト",
-   "title": "FOUR MINUTES -4分間のピアニスト-",
-   "from": "2026-12-19",
+   "title": "『FOUR MINUTES -4分間のピアニスト-』",
+   "from": "2026-12-07",
    "to": "2026-12-27",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/4583500001-P0030001P021006?P1=0817",
+   "url": "https://www.umegei.com/fourminutesjp/",
    "note": "",
    "genre": "ミュージカル",
    "cast": [],
@@ -5035,16 +5418,17 @@
   {
    "t": "東急シアターオーブ",
    "title": "ブロードウェイ クリスマス・ワンダーランド2026",
-   "from": "2026-12-19",
+   "from": "2026-12-12",
    "to": "2026-12-25",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/1993720001-P0030023P021007?P1=0817",
+   "url": "https://theatre-orb.com/lineup/26_bcw/",
    "note": "",
-   "genre": "ミュージカル",
+   "genre": "演劇・その他",
    "cast": [],
    "beyond": false
   },
@@ -5056,9 +5440,10 @@
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/1705990010-P0030043P021002?P1=0817",
+   "url": "https://theatre-orb.com/lineup/27_nymc/",
    "note": "",
    "genre": "ミュージカル",
    "cast": [],
@@ -5072,9 +5457,10 @@
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/4625190001-P0030001P021050?P1=0817",
+   "url": "https://theatre-orb.com/lineup/27_mjthemusical/",
    "note": "",
    "genre": "ミュージカル",
    "cast": [],
@@ -5082,17 +5468,18 @@
   },
   {
    "t": "東急シアターオーブ",
-   "title": "マジシャンズ・エレファント~ピーターと象と魔術師~",
+   "title": "ミュージカル マジシャンズ・エレファント~ピーターと象と魔術師~",
    "from": "2027-04-12",
    "to": "2027-05-03",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/4649960002-P0030001P021023?P1=0817",
+   "url": "https://theatre-orb.com/lineup/27_magicians-elephant/",
    "note": "",
-   "genre": "演劇・その他",
+   "genre": "ミュージカル",
    "cast": [],
    "beyond": false
   },
@@ -5104,11 +5491,44 @@
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/4650240001-P0030001P021004?P1=0817",
+   "url": "https://theatre-orb.com/lineup/27_rentinconcert/",
    "note": "",
    "genre": "コンサート",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "東急シアターオーブ",
+   "title": "ミュージカル HADESTOWN",
+   "from": "2027-06-01",
+   "to": "2027-06-27",
+   "p": "month",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://theatre-orb.com/lineup/27_hadestown/",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "東急シアターオーブ",
+   "title": "ブロードウェイ・ミュージカル「キンキーブーツ」",
+   "from": "2027-07-06",
+   "to": "2027-07-25",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://theatre-orb.com/lineup/27_kinkyboots/",
+   "note": "",
+   "genre": "ミュージカル",
    "cast": [],
    "beyond": false
   },
@@ -5120,9 +5540,10 @@
    "p": "month",
    "co": "toho",
    "src": [
+    "劇場公式",
     "東宝"
    ],
-   "url": "https://www.tohostage.com/lesmiserables/",
+   "url": "https://theatre-orb.com/lineup/27_lesmiserables/",
    "note": "2027年10・11月上演決定！",
    "genre": "ミュージカル",
    "cast": [],
@@ -5140,21 +5561,22 @@
    ],
    "url": "https://eplus.jp/sf/detail/3913560001-P0030006P021029?P1=0817",
    "note": "",
-   "genre": "ミュージカル",
+   "genre": "演劇・その他",
    "cast": [],
    "beyond": false
   },
   {
    "t": "梅田芸術劇場 シアター・ドラマシティ",
-   "title": "FOUR MINUTES -4分間のピアニスト-",
+   "title": "『FOUR MINUTES -4分間のピアニスト-』",
    "from": "2027-01-10",
    "to": "2027-01-11",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/4583500001-P0030002P021026?P1=0817",
+   "url": "https://www.umegei.com/fourminutesjp/",
    "note": "",
    "genre": "ミュージカル",
    "cast": [],
@@ -5226,15 +5648,16 @@
   },
   {
    "t": "梅田芸術劇場 シアター・ドラマシティ",
-   "title": "LA VIOLETERA",
+   "title": "『LA VIOLETERA(ラ・ヴィオレテラ)』",
    "from": "2027-02-12",
    "to": "2027-02-17",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/4614050001-P0030001P021005?P1=0817",
+   "url": "https://www.umegei.com/schedule/1398",
    "note": "",
    "genre": "ミュージカル",
    "cast": [],
@@ -5299,9 +5722,10 @@
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/0295410001-P0030024P021007?P1=0817",
+   "url": "https://www.umegei.com/schedule/1411/",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -5412,15 +5836,16 @@
   },
   {
    "t": "梅田芸術劇場 メインホール",
-   "title": "ラ・カージュ・オ・フォール 籠の中の道化たち",
+   "title": "『ラ・カージュ・オ・フォール 籠の中の道化たち』",
    "from": "2027-01-19",
    "to": "2027-01-24",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/0231790001-P0030038P021002?P1=0817",
+   "url": "https://www.umegei.com/schedule/1367",
    "note": "",
    "genre": "ミュージカル",
    "cast": [],
@@ -5444,15 +5869,16 @@
   },
   {
    "t": "梅田芸術劇場 メインホール",
-   "title": "ファインディング・ネバーランド",
+   "title": "ミュージカル『ファインディング・ネバーランド』",
    "from": "2027-02-11",
    "to": "2027-02-15",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/3777090005-P0030018P021001?P1=0817",
+   "url": "https://www.umegei.com/schedule/1399/",
    "note": "",
    "genre": "ミュージカル",
    "cast": [],
@@ -5496,17 +5922,18 @@
   },
   {
    "t": "梅田芸術劇場 メインホール",
-   "title": "RRR",
+   "title": "ミュージカル『RRR』",
    "from": "2027-03-29",
    "to": "2027-04-13",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/4624130001-P0030001P021009?P1=0817",
+   "url": "https://www.umegei.com/musical-rrr/",
    "note": "",
-   "genre": "演劇・その他",
+   "genre": "ミュージカル",
    "cast": [],
    "beyond": false
   },
@@ -5580,15 +6007,16 @@
   },
   {
    "t": "紀伊國屋サザンシアター",
-   "title": "百年の庭",
-   "from": "2026-12-19",
+   "title": "劇団民藝公演「百年の庭」",
+   "from": "2026-12-11",
    "to": "2026-12-20",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/4619030001-P0030001P021009?P1=0817",
+   "url": "https://www.kinokuniya.co.jp/event/1787970585/",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -5596,15 +6024,48 @@
   },
   {
    "t": "紀伊國屋サザンシアター",
-   "title": "二兎社公演50 見よ、飛行機の高く飛べるを",
+   "title": "劇団仲間公演「森は生きている(十二月物語)」",
+   "from": "2026-12-24",
+   "to": "2026-12-27",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://www.kinokuniya.co.jp/event/1790753880/",
+   "note": "",
+   "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "紀伊國屋サザンシアター",
+   "title": "朗読劇『メタモルフォーゼの縁側』",
+   "from": "2027-01-06",
+   "to": "2027-01-11",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://www.kinokuniya.co.jp/event/1794363995/",
+   "note": "",
+   "genre": "朗読劇",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "紀伊國屋サザンシアター",
+   "title": "二兎社公演「見よ、飛行機の高く飛べるを」",
    "from": "2027-01-16",
    "to": "2027-01-31",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/0783470001-P0030020P021014?P1=0817",
+   "url": "https://www.kinokuniya.co.jp/event/1785902411/",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -5612,15 +6073,16 @@
   },
   {
    "t": "紀伊國屋サザンシアター",
-   "title": "劇団民藝 クランクアップ?!",
+   "title": "劇団民藝公演「クランクアップ?!」",
    "from": "2027-02-05",
    "to": "2027-02-13",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/4630270001-P0030001P021001?P1=0817",
+   "url": "https://www.kinokuniya.co.jp/event/1793499226/",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -5628,15 +6090,16 @@
   },
   {
    "t": "紀伊國屋サザンシアター",
-   "title": "消えた花をさがして",
+   "title": "オフィス3〇〇公演「消えた花をさがして」",
    "from": "2027-02-27",
    "to": "2027-03-14",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/4635460002-P0030002P021014?P1=0817",
+   "url": "https://www.kinokuniya.co.jp/event/1794453620/",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -5644,15 +6107,32 @@
   },
   {
    "t": "紀伊國屋サザンシアター",
-   "title": "もうひとつの場所",
+   "title": "H&A企画「紺屋高尾」",
+   "from": "2027-04-04",
+   "to": "2027-04-25",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://www.kinokuniya.co.jp/event/1796781253/",
+   "note": "",
+   "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "紀伊國屋サザンシアター",
+   "title": "舞台『「もうひとつの場所」-The Other Place- after Antigone』",
    "from": "2027-05-01",
    "to": "2027-05-16",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/4643090001-P0030001P021016?P1=0817",
+   "url": "https://www.kinokuniya.co.jp/event/1795158558/",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
