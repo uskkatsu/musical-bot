@@ -66,7 +66,7 @@ class Fetcher:
     """robots.txt 遵守・ホストごとの間隔・429 で当該ホストを停止する取得器。"""
 
     # 負荷に敏感なサイトは間隔を広げる（秒）
-    HOST_DELAY = {"t.pia.jp": 6.0, "l-tike.com": 4.0}
+    HOST_DELAY = {"t.pia.jp": 6.0, "l-tike.com": 4.0, "eplus.jp": 4.0}
 
     def __init__(self, delay_sec: float = 2.0, timeout: int = 20):
         self.delay = delay_sec
@@ -121,6 +121,14 @@ class Fetcher:
         try:
             return self._raw(url, headers=headers)
         except urllib.error.HTTPError as e:
+            if e.code in (502, 503, 504):
+                # 一時的な過負荷: 20秒待って1回だけ再試行
+                time.sleep(20)
+                try:
+                    return self._raw(url, headers=headers)
+                except Exception as e2:
+                    log(f"  [error] {url}: 再試行も失敗 {e2}")
+                    return None
             if e.code == 429:
                 self.blocked.add(host)
                 log(f"  [429] {host} がアクセス過多を返したため、この実行では以後アクセスしません")
