@@ -167,12 +167,15 @@ def eplus_runs(perfs: list[tw.Perf], theater: str, min_perfs: int) -> list[Run]:
     return runs
 
 
-def collect_eplus_venue(f: bot.Fetcher, venue_id: int, max_pages: int) -> list[tw.Perf]:
+def collect_eplus_venue(f: bot.Fetcher, venue_id: int, max_pages: int) -> list[tw.Perf] | None:
+    """取得できなければ None（0件とは区別する）。2ページ目以降の失敗は取れた分だけ返す。"""
     out = []
     for p in range(1, max_pages + 1):
         url = f"https://eplus.jp/sf/venue/{venue_id}/events" + ("" if p == 1 else f"/p{p}")
         body = f.get(url)
         if not body:
+            if p == 1:
+                return None
             break
         got = tw.parse_eplus_list(body.decode("utf-8", "replace"), require_venue=False, keep_lottery=True)
         out += got
@@ -294,15 +297,31 @@ def run(cfg: dict, offline: dict | None = None) -> dict:
             log(f"劇団四季: {len(got)}件")
             runs += got
         n = 0
+        cache_path = ROOT / "state" / "eplus_venues.json"
+        cache = json.loads(cache_path.read_text("utf-8")) if cache_path.exists() else {}
         for t in cfg["schedule"]["theaters"]:
             if not t.get("eplus"):
                 continue
+            key = str(t["eplus"])
             perfs = collect_eplus_venue(f, t["eplus"], cfg["schedule"].get("eplus_max_pages", 4))
+            if perfs is None:
+                c = cache.get(key)
+                if c and (today - dt.date.fromisoformat(c["date"])).days <= 7:
+                    perfs = [tw.Perf(x["title"], dt.date.fromisoformat(x["d"]), x["time"], "", x["st"], "e+", x["url"])
+                             for x in c["perfs"]]
+                    log(f"  e+ {t['name']}: 取得失敗のため {c['date']} 時点のデータを使用")
+                else:
+                    perfs = []
+            else:
+                cache[key] = {"date": today.isoformat(), "perfs": [
+                    {"title": p.title, "d": p.date.isoformat(), "time": p.time, "st": p.status, "url": p.url} for p in perfs]}
             got = eplus_runs(perfs, t["name"], 3)
             n += len(got)
             log(f"  e+ {t['name']}: {len(perfs)}公演回 → {len(got)}作品")
             runs += got
         log(f"e+: {n}作品")
+        cache_path.parent.mkdir(exist_ok=True)
+        cache_path.write_text(json.dumps(cache, ensure_ascii=False), "utf-8")
     data = build(cfg, merge(runs), today, now)
     out = ROOT / "docs" / "schedule"
     out.mkdir(parents=True, exist_ok=True)
