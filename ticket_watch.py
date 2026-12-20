@@ -491,7 +491,7 @@ def render_html(shows: list[Show], start: dt.date, days: int, generated: dt.date
         rows.append(f'<tr><th class="show"><a href="{html.escape(s.url)}" rel="nofollow">{html.escape(s.title)}</a>'
                     f'<small>{html.escape(s.venue)}{genre_tag(s)}</small></th>{"".join(cells)}</tr>')
     return f"""<!DOCTYPE html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>主要劇場 向こう1週間の販売状況</title>
 <style>
 body{{font-family:system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;margin:16px;color:#1a1a1a}}
