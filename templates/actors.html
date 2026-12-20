@@ -19,7 +19,7 @@ h1{font-size:20px;margin:0 0 4px}
 .bar-ctl label{color:var(--ink);cursor:pointer}
 .sw{display:inline-block;width:28px;height:11px;border-radius:3px;vertical-align:middle;margin-right:5px}
 .count{margin-left:auto}
-.wrap{overflow:visible}   /* ページ全体でスクロールさせ、月（上）と名前（左）を固定する */
+.wrap{overflow:auto;max-height:100vh;max-height:100dvh}   /* 表の中でスクロールさせ、月（上）と名前（左）を固定する */
 .chart{position:relative;padding:0 24px 30px}
 .axis{display:flex;position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 .axis .yr{font-size:11px;color:var(--sub);padding-top:8px;height:24px}

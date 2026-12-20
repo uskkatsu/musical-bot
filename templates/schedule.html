@@ -26,7 +26,7 @@ h1{font-size:20px;margin:0 0 4px;letter-spacing:.02em}
 .dot{width:10px;height:10px;border-radius:50%;display:inline-block}
 .ctl{margin-left:auto;display:flex;gap:12px}
 .ctl label{cursor:pointer;color:var(--ink)}
-.wrap{overflow:visible}   /* ページ全体でスクロールさせ、月（上）と名前（左）を固定する */
+.wrap{overflow:auto;max-height:100vh;max-height:100dvh}   /* 表の中でスクロールさせ、月（上）と名前（左）を固定する */
 .chart{position:relative;padding:0 24px 40px}
 .axis{display:flex;position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 .axis .yr{font-size:11px;color:var(--sub);padding-top:8px;height:24px}
