@@ -54,4 +54,10 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           mkdir -p state archive docs && git add state archive docs
           git diff --cached --quiet || git commit -m "digest $(TZ=Asia/Tokyo date +%F)"
-          git push
+          # 実行中に main が進んでいても、生成物は今回の結果を優先して載せる
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          exit 1
