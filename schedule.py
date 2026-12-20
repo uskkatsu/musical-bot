@@ -4,21 +4,25 @@
 
 取得元（いずれもログイン不要の公開ページ。2026-12-20 に構造確認）
   東宝     : https://www.toho.co.jp/stage/lineup/json/lineup.json
-             「2027年3月9日～28日」（日程確定）「2027年10・11月上演決定」（月）「2027年夏上演決定」（季節）
+             「2027年3月9日～28日」「2027年10・11月上演決定」「2027年夏上演決定」
+  宝塚歌劇 : https://kageki.hankyu.co.jp/revue/index.html と other.html（主な出演者つき）
+  松竹     : https://www.shochiku.co.jp/play/schedules/（歌舞伎・演劇・ミュージカルの別つき）
+  劇団四季 : 公式の公演一覧データ
   e+       : 劇場ごとの会場ページ /sf/venue/<番号>/events（販売登録済みの全公演回）
-  劇団四季 : 公式の公演一覧データ（劇場ごとの公演期間）
+             と /sf/play/musical（ミュージカルかどうかの判定に使用）
+ミュージカル以外の公演（歌舞伎・演劇・コンサート等）も捨てずに灰色で種別つき表示する。
 出力: docs/schedule/index.html, docs/schedule/schedule.json
 """
 from __future__ import annotations
 
 import datetime as dt
-import html
+import html as htmlmod
 import json
-import os
 import re
+import time
 import tomllib
 import unicodedata
-from dataclasses import dataclass, field, asdict
+from dataclasses import dataclass, field
 from pathlib import Path
 
 import bot
@@ -29,6 +33,7 @@ JST = bot.JST
 log = bot.log
 
 SEASON = {"春": (3, 5), "夏": (6, 8), "秋": (9, 11), "冬": (12, 14)}  # 冬は12月〜翌2月
+MUSICAL = "ミュージカル"
 
 
 @dataclass
@@ -43,6 +48,8 @@ class Run:
     url: str = ""
     note: str = ""
     perfs: int = 0
+    genre: str = ""              # "ミュージカル" / 歌舞伎 / 演劇・その他 / コンサート / … / ""=未判定
+    cast: list = field(default_factory=list)
 
 
 def nfkc(s: str) -> str:
@@ -53,14 +60,43 @@ def squash(s: str) -> str:
     return re.sub(r"[\s・･\-—_]", "", nfkc(s)).lower()
 
 
-def month_end(y: int, m: int) -> dt.date:
-    y2, m2 = (y + (m - 1) // 12, (m - 1) % 12 + 1)
-    nxt = dt.date(y2 + (m2 == 12), m2 % 12 + 1, 1)
-    return nxt - dt.timedelta(days=1)
-
-
 def month_start(y: int, m: int) -> dt.date:
     return dt.date(y + (m - 1) // 12, (m - 1) % 12 + 1, 1)
+
+
+def month_end(y: int, m: int) -> dt.date:
+    return month_start(y, m + 1) - dt.timedelta(days=1)
+
+
+def html_lines(page: str) -> list[str]:
+    t = re.sub(r"<!--.*?-->", "", page, flags=re.S)
+    t = re.sub(r"<(br|/p|/h\d|/div|/li|/strong|/section|/a)\b[^>]*>", "\n", t, flags=re.I)
+    t = htmlmod.unescape(re.sub(r"<[^>]+>", " ", t))
+    return [re.sub(r"\s+", " ", nfkc(x)).strip() for x in t.split("\n") if x.strip()]
+
+
+# ---------------------------------------------------------------- ジャンル判定
+GENRE_WORDS = [
+    ("歌舞伎", ("歌舞伎",)),
+    ("コンサート", ("コンサート", "concert", "live", "ライブ", "リサイタル", "ファンミーティング", "fan meeting", "fan-con")),
+    ("バレエ・ダンス", ("バレエ", "ballet", "ダンス", "dance")),
+    ("演芸", ("落語", "寄席", "講談", "漫才", "独演会")),
+    ("朗読劇", ("朗読",)),
+    ("オペラ", ("オペラ", "opera")),
+]
+
+
+def classify(title: str, musical_keys: set[str], watch_keys: list[str]) -> str:
+    t = nfkc(title).lower()
+    k = tw.show_key(title)
+    if any(w in t for w in ("ミュージカル", "音楽劇", "musical")):
+        return MUSICAL
+    if k and (k in musical_keys or any(w and len(w) >= 3 and (w in k or k in w) for w in watch_keys)):
+        return MUSICAL
+    for g, words in GENRE_WORDS:
+        if any(w in t for w in words):
+            return g
+    return "演劇・その他"
 
 
 # ---------------------------------------------------------------- 劇場名の照合
@@ -81,10 +117,12 @@ class TheaterIndex:
         return best[0] if best else None
 
 
-# ---------------------------------------------------------------- 東宝ラインナップ
+# ---------------------------------------------------------------- 期間の文字列
 RE_DAYRANGE = re.compile(r"(\d{4})年(\d{1,2})月(\d{1,2})日[^～〜~]*?[～〜~]\s*(?:(\d{4})年)?(?:(\d{1,2})月)?(\d{1,2})日")
 RE_DAYLIST = re.compile(r"(\d{4})年(\d{1,2})月(\d{1,2})日((?:[・、]\d{1,2}日)+)")
+RE_ONEDAY = re.compile(r"(\d{4})年(\d{1,2})月(\d{1,2})日")
 RE_UNTIL = re.compile(r"[～〜~]\s*(\d{4})年(\d{1,2})月(\d{1,2})日")
+RE_MONTHRANGE = re.compile(r"(\d{4})年(\d{1,2})月\s*[～〜~]\s*(?:(\d{4})年)?(\d{1,2})月")
 RE_MONTH = re.compile(r"(\d{4})年(\d{1,2})((?:[・、]\d{1,2})*)月")
 RE_SEASON = re.compile(r"(\d{4})年(春|夏|秋|冬)")
 
@@ -95,7 +133,7 @@ def parse_period(text: str, today: dt.date) -> tuple[dt.date, dt.date, str] | No
         y, mo, d, y2, mo2, d2 = m.groups()
         a = dt.date(int(y), int(mo), int(d))
         b = dt.date(int(y2 or y), int(mo2 or mo), int(d2))
-        if b < a and not y2:          # 「12月19日～1月5日」で年をまたぐ
+        if b < a and not y2:
             b = dt.date(b.year + 1, b.month, b.day)
         return a, b, "day"
     if m := RE_DAYLIST.search(t):
@@ -105,6 +143,16 @@ def parse_period(text: str, today: dt.date) -> tuple[dt.date, dt.date, str] | No
     if "上演中" in t and (m := RE_UNTIL.search(t)):
         y, mo, d = map(int, m.groups())
         return month_start(today.year, today.month), dt.date(y, mo, d), "day"
+    if m := RE_MONTHRANGE.search(t):
+        y, mo, y2, mo2 = m.groups()
+        a = month_start(int(y), int(mo))
+        b = month_end(int(y2 or y), int(mo2))
+        if b < a:
+            b = month_end(int(y) + 1, int(mo2))
+        return a, b, "month"
+    if m := RE_ONEDAY.search(t):
+        d = dt.date(*map(int, m.groups()))
+        return d, d, "day"
     if m := RE_SEASON.search(t):
         y, s = int(m.group(1)), m.group(2)
         a, b = SEASON[s]
@@ -116,6 +164,7 @@ def parse_period(text: str, today: dt.date) -> tuple[dt.date, dt.date, str] | No
     return None
 
 
+# ---------------------------------------------------------------- 東宝
 def parse_toho(items: list[dict], index: TheaterIndex, today: dt.date) -> list[Run]:
     runs = []
     for it in items:
@@ -124,7 +173,6 @@ def parse_toho(items: list[dict], index: TheaterIndex, today: dt.date) -> list[R
         url = (re.search(r'href="(https?://[^"]+)"[^>]*works-link-001__btn', it.get("html", "")) or [None, ""])[1]
         if not subs:
             continue
-        # 「会場A：期間、会場B：期間」形式
         segs = []
         if "：" in subs[0] or ":" in subs[0]:
             for part in re.split(r"[、,]\s*(?=[^、,：:]+[：:])", subs[0]):
@@ -136,9 +184,7 @@ def parse_toho(items: list[dict], index: TheaterIndex, today: dt.date) -> list[R
             segs.append((venue_line, subs[0]))
         for venue_text, period in segs:
             theater = index.find(venue_text)
-            if not theater:
-                continue
-            pr = parse_period(period, today)
+            pr = parse_period(period, today) if theater else None
             if not pr:
                 continue
             a, b, prec = pr
@@ -149,21 +195,69 @@ def parse_toho(items: list[dict], index: TheaterIndex, today: dt.date) -> list[R
     return runs
 
 
-# ---------------------------------------------------------------- e+ 会場ページ
-def eplus_runs(perfs: list[tw.Perf], theater: str, min_perfs: int) -> list[Run]:
+# ---------------------------------------------------------------- 宝塚歌劇
+RE_TZ_VENUE = re.compile(r"^(.+?)\s*\((東京都|兵庫県|大阪府|愛知県|神奈川県|福岡県|京都府|千葉県)\)$")
+
+
+def parse_takarazuka(page: str, index: TheaterIndex, today: dt.date, base: str) -> list[Run]:
+    runs = []
+    for block in re.split(r"公演詳細を見る", page):
+        lines = html_lines(block)
+        titles = [l for l in lines if l.startswith("『")]
+        if not titles:
+            continue
+        title = " / ".join(dict.fromkeys(titles))
+        cast = []
+        if "主な出演者" in lines:
+            i = lines.index("主な出演者")
+            if i + 1 < len(lines):
+                cast = [re.sub(r"\s+", "", c) for c in re.split(r"[、,]", lines[i + 1]) if c.strip()]
+        url = (re.search(r'href="(/revue/[^"]+)"', block) or [None, ""])[1]
+        for i, l in enumerate(lines):
+            m = RE_TZ_VENUE.match(l)
+            if not m or i + 1 >= len(lines):
+                continue
+            theater = index.find(m.group(1))
+            pr = parse_period(lines[i + 1], today) if theater else None
+            if not pr:
+                continue
+            runs.append(Run(theater, title, pr[0], pr[1], pr[2], {"宝塚歌劇"}, "takara",
+                            base + url if url else "", "", 0, MUSICAL, cast))
+    return runs
+
+
+# ---------------------------------------------------------------- 松竹
+GENRE_SHOCHIKU = {"ミュージカル": MUSICAL, "歌舞伎": "歌舞伎", "演劇": "演劇・その他"}
+
+
+def parse_shochiku(page: str, index: TheaterIndex, today: dt.date) -> list[Run]:
+    runs = []
+    for m in re.finditer(r'<div class="info">([\s\S]*?)<span class="time">([^<]*)</span>', page):
+        body, period = m.groups()
+        genre = (re.search(r'<p class="general_theater">([^<]*)</p>', body) or [None, ""])[1].strip()
+        a = re.search(r'<a class="description" href="([^"]+)">([\s\S]*?)</a>', body)
+        venue = (re.search(r'class="venue">[\s\S]*?<span>([^<]*)</span>', body) or [None, ""])[1]
+        theater = index.find(venue)
+        pr = parse_period(period, today) if theater and a else None
+        if not pr:
+            continue
+        title = " ".join(html_lines(a.group(2)))
+        runs.append(Run(theater, title, pr[0], pr[1], pr[2], {"松竹"}, "other", a.group(1), "", 0,
+                        GENRE_SHOCHIKU.get(genre, "演劇・その他")))
+    return runs
+
+
+# ---------------------------------------------------------------- e+
+def eplus_runs(perfs: list[tw.Perf], theater: str) -> list[Run]:
     groups: dict[str, list[tw.Perf]] = {}
     for p in perfs:
         groups.setdefault(tw.show_key(p.title) or squash(p.title), []).append(p)
     runs = []
     for k, ps in groups.items():
         ps.sort(key=lambda x: x.date)
-        days = {p.date for p in ps}
-        title = tw.display_title(ps[0].title)
-        musical = "ミュージカル" in nfkc(ps[0].title) or "音楽劇" in nfkc(ps[0].title)
-        if len(days) < min_perfs and not musical:
-            continue  # 1〜2日だけの催し（コンサート・講演等）は省く
         producer = "takara" if "宝塚" in ps[0].title else "other"
-        runs.append(Run(theater, title, ps[0].date, ps[-1].date, "day", {"e+"}, producer, ps[0].url, "", len(ps)))
+        runs.append(Run(theater, tw.display_title(ps[0].title), ps[0].date, ps[-1].date, "day", {"e+"}, producer,
+                        ps[0].url, "", len(ps), MUSICAL if producer == "takara" else ""))
     return runs
 
 
@@ -184,6 +278,19 @@ def collect_eplus_venue(f: bot.Fetcher, venue_id: int, max_pages: int) -> list[t
     return out
 
 
+def collect_musical_keys(f: bot.Fetcher, pages: int) -> set[str]:
+    keys = set()
+    for p in range(1, pages + 1):
+        body = f.get("https://eplus.jp/sf/play/musical" + ("" if p == 1 else f"/p{p}"))
+        if not body:
+            continue
+        got = tw.parse_eplus_list(body.decode("utf-8", "replace"), require_venue=False, keep_lottery=True)
+        if not got:
+            break
+        keys |= {tw.show_key(x.title) for x in got if tw.show_key(x.title)}
+    return keys
+
+
 # ---------------------------------------------------------------- 劇団四季
 def shiki_runs(stage_list: dict, index: TheaterIndex) -> list[Run]:
     runs = []
@@ -197,14 +304,14 @@ def shiki_runs(stage_list: dict, index: TheaterIndex) -> list[Run]:
             title = re.sub(r"\s*" + tw.REGION + r"$", "", nfkc(s["koen_name"]).strip())
             url = "https://www.shiki.jp" + s["applause_url"] if s.get("applause_url") else ""
             runs.append(Run(theater, title, dt.datetime.strptime(s["from"], "%Y%m%d").date(),
-                            dt.datetime.strptime(s["to"], "%Y%m%d").date(), "day", {"劇団四季"}, "shiki", url))
-    uniq = {(r.theater, r.title, r.start): r for r in runs}
-    return list(uniq.values())
+                            dt.datetime.strptime(s["to"], "%Y%m%d").date(), "day", {"劇団四季"}, "shiki", url,
+                            "", 0, MUSICAL))
+    return list({(r.theater, r.title, r.start): r for r in runs}.values())
 
 
 # ---------------------------------------------------------------- 統合
 def merge(runs: list[Run]) -> list[Run]:
-    """同じ劇場・同じ作品（照合キーの前方一致）を1本に。日程確定があれば月・季節の予定は捨てる。"""
+    """同じ劇場・同じ作品（名前の前方一致、または期間がほぼ一致）を1本に。日程確定があれば月・季節は捨てる。"""
     by_theater: dict[str, list[Run]] = {}
     for r in runs:
         by_theater.setdefault(r.theater, []).append(r)
@@ -214,33 +321,43 @@ def merge(runs: list[Run]) -> list[Run]:
         for r in sorted(rs, key=lambda x: (len(tw.show_key(x.title)), x.start)):
             k = tw.show_key(r.title)
             for g in groups:
-                gk = tw.show_key(g[0].title)
-                near = abs((r.start - g[0].start).days) < 200
+                g0 = g[0]
+                gk = tw.show_key(g0.title)
+                near = abs((r.start - g0.start).days) < 200
                 same_name = k and gk and (k.startswith(gk) or gk.startswith(k)) and len(min(k, gk, key=len)) >= 3
-                # 名前の表記が違っても、同じ劇場で期間がほぼ一致すれば同一公演
-                inter = (min(r.end, g[0].end) - max(r.start, g[0].start)).days + 1
-                union = (max(r.end, g[0].end) - min(r.start, g[0].start)).days + 1
-                same_dates = r.precision == g[0].precision == "day" and inter > 0 and inter / union >= 0.8
+                inter = (min(r.end, g0.end) - max(r.start, g0.start)).days + 1
+                union = (max(r.end, g0.end) - min(r.start, g0.start)).days + 1
+                same_dates = r.precision == g0.precision == "day" and inter > 0 and inter / union >= 0.8 and union >= 4
                 if (same_name and near) or same_dates:
                     g.append(r)
                     break
             else:
                 groups.append([r])
         for g in groups:
-            exact = [x for x in g if x.precision == "day"]
-            base = exact or g
-            pick = min(base, key=lambda x: x.producer == "other")
-            m = Run(theater, pick.title, min(x.start for x in base), max(x.end for x in base), pick.precision,
-                    set().union(*[x.source for x in g]),
-                    next((x.producer for x in g if x.producer != "other"), "other"),
-                    next((x.url for x in g if x.url), ""), next((x.note for x in g if x.note), ""),
-                    sum(x.perfs for x in g))
-            out.append(m)
+            base = [x for x in g if x.precision == "day"] or g
+            pick = min(base, key=lambda x: (x.producer == "other", "e+" in x.source))
+            genres = [x.genre for x in g if x.genre]
+            out.append(Run(theater, pick.title, min(x.start for x in base), max(x.end for x in base), pick.precision,
+                           set().union(*[x.source for x in g]),
+                           next((x.producer for x in g if x.producer != "other"), "other"),
+                           next((x.url for x in g if x.url and "e+" not in x.source),
+                                next((x.url for x in g if x.url), "")),
+                           next((x.note for x in g if x.note), ""), sum(x.perfs for x in g),
+                           MUSICAL if MUSICAL in genres else (genres[0] if genres else ""),
+                           list(dict.fromkeys(c for x in g for c in x.cast))))
     return out
 
 
+def classify_all(runs: list[Run], musical_keys: set[str], watch: list[str]) -> list[Run]:
+    wk = [tw.show_key(w) for w in watch]
+    for r in runs:
+        if not r.genre:
+            r.genre = classify(r.title, musical_keys, wk)
+    return runs
+
+
 # ---------------------------------------------------------------- 出力
-def build(cfg: dict, runs: list[Run], today: dt.date, generated: dt.datetime) -> dict:
+def build(cfg: dict, runs: list[Run], today: dt.date, generated: dt.datetime, failed=()) -> dict:
     sc = cfg["schedule"]
     theaters = sc["theaters"]
     for t in theaters:
@@ -257,10 +374,11 @@ def build(cfg: dict, runs: list[Run], today: dt.date, generated: dt.datetime) ->
     return {
         "generated": generated.isoformat(timespec="minutes"),
         "today": today.isoformat(), "start": start.isoformat(), "end": end.isoformat(),
-        "theaters": [{"region": t["region"], "name": t["name"], "size": t.get("size", "M")} for t in theaters],
+        "theaters": [{"region": t["region"], "name": t["name"], "size": t.get("size", "M"),
+                      "failed": t["name"] in failed} for t in theaters],
         "runs": [{"t": r.theater, "title": r.title, "from": r.start.isoformat(), "to": r.end.isoformat(),
                   "p": r.precision, "co": r.producer, "src": sorted(r.source), "url": r.url, "note": r.note,
-                  "beyond": r.end >= end}
+                  "genre": r.genre or "演劇・その他", "cast": r.cast, "beyond": r.end >= end}
                  for r in sorted(keep, key=lambda x: (x.theater, x.start))],
     }
 
@@ -271,58 +389,96 @@ def render(data: dict) -> str:
     return tpl.replace("/*__DATA__*/null", payload)
 
 
-def run(cfg: dict, offline: dict | None = None) -> dict:
+def run(cfg: dict) -> dict:
     now = dt.datetime.now(JST)
     today = now.date()
-    index = TheaterIndex(cfg["schedule"]["theaters"])
+    sc = cfg["schedule"]
+    index = TheaterIndex(sc["theaters"])
+    f = bot.Fetcher(cfg["fetch"]["delay_sec"])
     runs: list[Run] = []
-    if offline is not None:
-        runs += parse_toho(offline.get("toho", []), index, today)
-        runs += shiki_runs(offline.get("shiki", {}), index)
-        for name, perfs in offline.get("eplus", {}).items():
-            runs += eplus_runs(perfs, name, 3)
-    else:
-        f = bot.Fetcher(cfg["fetch"]["delay_sec"])
+    failed: list[str] = []
+
+    def source(name, fn):
+        try:
+            got = fn()
+            log(f"{name}: {len(got)}件")
+            return got
+        except Exception as e:
+            log(f"{name}: 取得失敗 {e!r}")
+            return []
+
+    def toho():
         body = f.get("https://www.toho.co.jp/stage/lineup/json/lineup.json")
-        if body:
-            try:
-                got = parse_toho(json.loads(body), index, today)
-                log(f"東宝: {len(got)}件")
-                runs += got
-            except Exception as e:
-                log(f"東宝: 解析失敗 {e!r}")
+        return parse_toho(json.loads(body), index, today) if body else []
+
+    def shiki():
         body = f.get("https://www.shiki.jp/api_stage_list", headers=tw.SHIKI_XHR)
-        if body:
-            got = shiki_runs(json.loads(body), index)
-            log(f"劇団四季: {len(got)}件")
-            runs += got
-        n = 0
-        cache_path = ROOT / "state" / "eplus_venues.json"
-        cache = json.loads(cache_path.read_text("utf-8")) if cache_path.exists() else {}
-        for t in cfg["schedule"]["theaters"]:
-            if not t.get("eplus"):
-                continue
-            key = str(t["eplus"])
-            perfs = collect_eplus_venue(f, t["eplus"], cfg["schedule"].get("eplus_max_pages", 4))
+        return shiki_runs(json.loads(body), index) if body else []
+
+    def takara():
+        out = []
+        for path in ("/revue/index.html", "/revue/other.html"):
+            body = f.get("https://kageki.hankyu.co.jp" + path)
+            if body:
+                out += parse_takarazuka(body.decode("utf-8", "replace"), index, today, "https://kageki.hankyu.co.jp")
+        return out
+
+    def shochiku():
+        out = []
+        for p in range(1, 6):
+            body = f.get("https://www.shochiku.co.jp/play/schedules/" + ("" if p == 1 else f"?pageno={p}"))
+            if not body:
+                break
+            page = body.decode("utf-8", "replace")
+            out += parse_shochiku(page, index, today)
+            if f"pageno={p + 1}" not in page:
+                break
+        return out
+
+    runs += source("東宝", toho)
+    runs += source("劇団四季", shiki)
+    runs += source("宝塚歌劇", takara)
+    runs += source("松竹", shochiku)
+    musical_keys = collect_musical_keys(f, sc.get("musical_list_pages", 12))
+    log(f"e+ ミュージカル判定用: {len(musical_keys)}作品")
+
+    cache_path = ROOT / "state" / "eplus_venues.json"
+    cache = json.loads(cache_path.read_text("utf-8")) if cache_path.exists() else {}
+    targets = [t for t in sc["theaters"] if t.get("eplus")]
+    pending: list[dict] = []
+    for attempt in (1, 2):           # 失敗した劇場は最後にもう一度
+        if attempt == 2:
+            if not pending:
+                break
+            log(f"e+ 取得失敗 {len(pending)}館を60秒後に再取得します")
+            time.sleep(60)
+            targets, pending = pending, []
+        for t in targets:
+            perfs = collect_eplus_venue(f, t["eplus"], sc.get("eplus_max_pages", 4))
             if perfs is None:
-                c = cache.get(key)
-                if c and (today - dt.date.fromisoformat(c["date"])).days <= 7:
-                    perfs = [tw.Perf(x["title"], dt.date.fromisoformat(x["d"]), x["time"], "", x["st"], "e+", x["url"])
-                             for x in c["perfs"]]
-                    log(f"  e+ {t['name']}: 取得失敗のため {c['date']} 時点のデータを使用")
-                else:
-                    perfs = []
-            else:
-                cache[key] = {"date": today.isoformat(), "perfs": [
-                    {"title": p.title, "d": p.date.isoformat(), "time": p.time, "st": p.status, "url": p.url} for p in perfs]}
-            got = eplus_runs(perfs, t["name"], 3)
-            n += len(got)
-            log(f"  e+ {t['name']}: {len(perfs)}公演回 → {len(got)}作品")
+                pending.append(t)
+                continue
+            cache[str(t["eplus"])] = {"date": today.isoformat(), "perfs": [
+                {"title": p.title, "d": p.date.isoformat(), "time": p.time, "st": p.status, "url": p.url}
+                for p in perfs]}
+            got = eplus_runs(perfs, t["name"])
+            log(f"  e+ {t['name']}: {len(perfs)}公演回 → {len(got)}本")
             runs += got
-        log(f"e+: {n}作品")
-        cache_path.parent.mkdir(exist_ok=True)
-        cache_path.write_text(json.dumps(cache, ensure_ascii=False), "utf-8")
-    data = build(cfg, merge(runs), today, now)
+    for t in pending:
+        c = cache.get(str(t["eplus"]))
+        if c and (today - dt.date.fromisoformat(c["date"])).days <= 7:
+            perfs = [tw.Perf(x["title"], dt.date.fromisoformat(x["d"]), x["time"], "", x["st"], "e+", x["url"])
+                     for x in c["perfs"]]
+            runs += eplus_runs(perfs, t["name"])
+            log(f"  e+ {t['name']}: 取得失敗のため {c['date']} 時点のデータを使用")
+        else:
+            failed.append(t["name"])
+            log(f"  e+ {t['name']}: 取得失敗（前回データなし）")
+    cache_path.parent.mkdir(exist_ok=True)
+    cache_path.write_text(json.dumps(cache, ensure_ascii=False), "utf-8")
+
+    runs = classify_all(runs, musical_keys, cfg["filter"]["watchlist"])
+    data = build(cfg, merge(runs), today, now, failed)
     out = ROOT / "docs" / "schedule"
     out.mkdir(parents=True, exist_ok=True)
     (out / "index.html").write_text(render(data), "utf-8")

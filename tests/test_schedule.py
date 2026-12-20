@@ -34,6 +34,7 @@ class Period(unittest.TestCase):
         self.assertEqual(self.p("2027年夏上演決定！"), (dt.date(2027, 6, 1), dt.date(2027, 8, 31), "season"))
         self.assertEqual(self.p("2028年冬上演"), (dt.date(2028, 12, 1), dt.date(2029, 2, 28), "season"))
         self.assertIsNone(self.p("全国ツアー中！"))
+        self.assertEqual(self.p("2027年2月～6月"), (dt.date(2027, 2, 1), dt.date(2027, 6, 30), "month"))
 
 
 class Sources(unittest.TestCase):
@@ -66,8 +67,8 @@ class Sources(unittest.TestCase):
 
     def test_eplus_and_merge(self):
         perfs = tw.parse_eplus_list((FX / "tickets" / "eplus_list.html").read_text("utf-8"), require_venue=False, keep_lottery=True)
-        ep = sc.eplus_runs([p for p in perfs if "ラ･カージュ" in p.title], "日生劇場", 3)
-        self.assertEqual(len(ep), 1)                     # ミュージカルなので1公演回でも残す
+        ep = sc.eplus_runs([p for p in perfs if "ラ･カージュ" in p.title], "日生劇場")
+        self.assertEqual(len(ep), 1)
         items = json.loads((FX / "schedule" / "toho_lineup.json").read_text("utf-8"))
         merged = sc.merge(ep + sc.parse_toho(items, IDX, TODAY))
         lac = [r for r in merged if r.theater == "日生劇場" and "カージュ" in r.title]
@@ -75,6 +76,39 @@ class Sources(unittest.TestCase):
         self.assertEqual(lac[0].producer, "toho")
         self.assertEqual(lac[0].source, {"e+", "東宝"})
         self.assertEqual(lac[0].start, dt.date(2026, 12, 9))
+
+    def test_takarazuka(self):
+        a = sc.parse_takarazuka((FX / "schedule" / "takarazuka_revue.html").read_text("utf-8"), IDX, TODAY, "https://kageki.hankyu.co.jp")
+        b = sc.parse_takarazuka((FX / "schedule" / "takarazuka_other.html").read_text("utf-8"), IDX, TODAY, "https://kageki.hankyu.co.jp")
+        got = {(r.theater, r.start.isoformat()): r for r in a + b}
+        art = got[("東京宝塚劇場", "2027-02-13")]
+        self.assertIn("『天穹のアルテミス』", art.title)
+        self.assertEqual(art.end, dt.date(2027, 3, 28))
+        self.assertEqual(art.cast, ["鳳月杏", "天紫珠李"])
+        self.assertEqual(art.producer, "takara")
+        self.assertIn(("宝塚大劇場", "2026-12-12"), got)
+        self.assertIn(("東京国際フォーラム ホールC", "2027-01-07"), got)
+        self.assertIn(("東京建物ブリリアホール", "2027-02-09"), got)
+        self.assertIn(("梅田芸術劇場 シアター・ドラマシティ", "2027-02-25"), got)
+        self.assertIn(("日本青年館ホール", "2027-04-05"), got)
+        self.assertFalse(any("エールの残照" in r.title for r in b))   # 全国ツアーは劇場なし
+
+    def test_shochiku(self):
+        rs = sc.parse_shochiku((FX / "schedule" / "shochiku_schedules.html").read_text("utf-8"), IDX, TODAY)
+        got = [(r.theater, r.genre, r.start.isoformat(), r.end.isoformat()) for r in rs]
+        self.assertIn(("新橋演舞場", "演劇・その他", "2026-11-14", "2026-12-25"), got)
+        self.assertIn(("新橋演舞場", "歌舞伎", "2027-01-03", "2027-01-27"), got)
+        self.assertIn(("新橋演舞場", "ミュージカル", "2027-02-03", "2027-02-26"), got)
+        self.assertFalse(any(t == "歌舞伎座" for t, *_ in got))       # 対象外の劇場
+
+    def test_classify(self):
+        c = lambda t, keys=set(): sc.classify(t, keys, [tw.show_key(w) for w in CFG["filter"]["watchlist"]])
+        self.assertEqual(c("ミュージカル『RRR』"), "ミュージカル")
+        self.assertEqual(c("RRR", {"rrr"}), "ミュージカル")             # e+ ミュージカル一覧にあれば
+        self.assertEqual(c("日生劇場 四月陽春歌舞伎"), "歌舞伎")
+        self.assertEqual(c("STOMP ストンプ"), "演劇・その他")
+        self.assertEqual(c("Naoto Kaiho Concert “ever after”"), "コンサート")
+        self.assertEqual(c("レ・ミゼラブル"), "ミュージカル")             # 注目作品リスト
 
     def test_render(self):
         items = json.loads((FX / "schedule" / "toho_lineup.json").read_text("utf-8"))

@@ -134,6 +134,7 @@ pia_bundles = []              # 同上: ぴあ作品ページURLの eventBundleC
 months_min = 12        # 最低でも何か月先まで表示するか
 months_max = 30        # 最長表示（これより先の予定は右端に「以降あり」）
 eplus_max_pages = 4    # e+ 会場ページを劇場ごとに何ページまで読むか（1ページ50公演回）
+musical_list_pages = 12  # ミュージカル判定に使う e+ ミュージカル一覧のページ数
 
 [[schedule.theaters]]
 region = "東京"

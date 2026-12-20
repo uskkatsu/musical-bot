@@ -7,7 +7,7 @@
 <style>
 :root{
   --bg:#fbfaf7; --ink:#1d1b18; --sub:#6d675f; --line:#e7e2da; --grid:#efebe4; --today:#c8102e;
-  --shiki:#1f6f5c; --toho:#8a2232; --takara:#b5527a; --other:#5f6b7a;
+  --shiki:#1f6f5c; --toho:#8a2232; --takara:#b5527a; --other:#3f5f8a; --nonmus:#c9c2b6;
   --label:236px;
 }
 *{box-sizing:border-box}
@@ -46,9 +46,11 @@ body.showS .row.S{display:flex}
 .bar{position:absolute;height:22px;border-radius:4px;color:#fff;font-size:11.5px;line-height:22px;padding:0 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}
 .bar.month{padding:0 14px}
 .bar.season{text-align:center;font-weight:600;padding:0 18%}
+.bar.nm{background:var(--nonmus)!important;color:#4a453e}
 .bar.beyond::after{content:"▶";position:absolute;right:3px;font-size:9px}
 .today{position:absolute;top:0;bottom:0;width:2px;background:var(--today);z-index:4;pointer-events:none}
 .today span{position:absolute;top:-2px;left:4px;font-size:10.5px;color:var(--today);font-weight:700;white-space:nowrap;background:var(--bg)}
+.lab .fail{font-size:10.5px;color:#b00020}
 .free{position:absolute;height:22px;border:1px dashed #cfc7ba;border-radius:4px;font-size:10.5px;color:#a39a8c;line-height:20px;padding:0 6px;white-space:nowrap;overflow:hidden}
 #tip{position:fixed;z-index:20;pointer-events:none;background:#1d1b18;color:#fff;font-size:12px;padding:8px 10px;border-radius:6px;max-width:320px;display:none;line-height:1.6}
 #tip b{font-size:13px}
@@ -70,7 +72,8 @@ footer{padding:0 24px 30px;color:var(--sub);font-size:11.5px}
   <span class="k"><span class="dot" style="background:var(--shiki)"></span>劇団四季</span>
   <span class="k"><span class="dot" style="background:var(--toho)"></span>東宝</span>
   <span class="k"><span class="dot" style="background:var(--takara)"></span>宝塚歌劇</span>
-  <span class="k"><span class="dot" style="background:var(--other)"></span>その他</span>
+  <span class="k"><span class="dot" style="background:var(--other)"></span>その他のミュージカル</span>
+  <span class="k"><span class="sw" style="background:var(--nonmus)"></span>ミュージカル以外（［歌舞伎］など種別を表示）</span>
   <span class="ctl"><label><input type="checkbox" id="showS"> 小劇場（500席未満）も表示</label></span>
 </div>
 <div class="wrap"><div class="chart" id="chart"></div></div>
@@ -115,7 +118,7 @@ DATA.theaters.forEach(th => {
   const lanes = [];
   runs.forEach(s => { let i = lanes.findIndex(e => e <= s.a); if (i < 0) { i = lanes.length; lanes.push(0); } lanes[i] = s.b; s.lane = i; });
   const row = document.createElement("div"); row.className = "row " + th.size;
-  row.innerHTML = `<div class="lab"><span class="name">${th.name}</span><span class="cap ${th.size}">${SZ[th.size]||""}</span></div>`;
+  row.innerHTML = `<div class="lab"><span class="name">${th.name}${th.failed ? '<br><span class="fail">今回の取得に失敗</span>' : ''}</span><span class="cap ${th.size}">${SZ[th.size]||""}</span></div>`;
   const track = document.createElement("div"); track.className = "track";
   track.style.cssText = `width:${W}px;flex:none;height:${Math.max(1, lanes.length) * 28 + 6}px`;
   for (let i = 0; i < nMonths; i++) {
@@ -125,15 +128,18 @@ DATA.theaters.forEach(th => {
   runs.forEach(s => {
     const el = document.createElement("div");
     const cls = s.p === "closed" ? "closed" : s.p === "day" ? "" : s.p;
-    el.className = "bar " + cls + (s.beyond ? " beyond" : "");
+    const nm = s.p !== "closed" && s.genre !== "ミュージカル";
+    el.className = "bar " + cls + (s.beyond ? " beyond" : "") + (nm ? " nm" : "");
     const x0 = Math.max(0, xOf(s.a)), x1 = Math.min(W, xOf(s.b));
     el.style.left = x0 + "px"; el.style.width = Math.max(6, x1 - x0 - 1) + "px"; el.style.top = (4 + s.lane * 28) + "px";
     if (s.p !== "closed") el.style.background = COL[s.co] || COL.other;
-    el.textContent = s.p === "season" ? `${s.title}（${s.a.getFullYear()}年${SEASON(s.a.getMonth())}）` : s.title;
+    const label = (nm ? `［${s.genre}］` : "") + s.title;
+    el.textContent = s.p === "season" ? `${label}（${s.a.getFullYear()}年${SEASON(s.a.getMonth())}）` : label;
     const period = s.p === "day" || s.p === "closed" ? `${fmtD(s.a)} 〜 ${fmtD(new Date(s.b - 864e5))}`
       : s.p === "month" ? `${s.a.getFullYear()}年${s.a.getMonth()+1}月${s.a.getMonth() !== new Date(s.b-864e5).getMonth() ? "〜" + (new Date(s.b-864e5).getMonth()+1) + "月" : ""}（日程未発表）`
       : `${s.a.getFullYear()}年${SEASON(s.a.getMonth())}（時期のみ発表）`;
-    el.dataset.tip = `<b>${s.title}</b><br>${th.name}<br>${period}` + (CO[s.co] ? `<br><span class="p">${CO[s.co]}</span>` : "")
+    el.dataset.tip = `<b>${s.title}</b><br>${th.name}<br>${period}<br><span class="p">${s.genre}${CO[s.co] ? "・" + CO[s.co] : ""}</span>`
+      + (s.cast && s.cast.length ? `<br>出演: ${s.cast.join("、")}` : "")
       + (s.note ? `<br><span class="p">${s.note}</span>` : "") + (s.src.length ? `<br><span class="p">出典: ${s.src.join("・")}</span>` : "");
     if (s.url) el.onclick = () => window.open(s.url, "_blank", "noopener");
     track.appendChild(el);
@@ -143,7 +149,7 @@ DATA.theaters.forEach(th => {
   if (W - fx > 120 && !runs.some(r => r.p === "closed" && r.b >= END)) {
     const f = document.createElement("div"); f.className = "free";
     f.style.left = fx + 4 + "px"; f.style.width = (W - fx - 8) + "px"; f.style.top = "4px";
-    f.textContent = "以降の予定は未発表"; track.appendChild(f);
+    f.textContent = th.failed ? "取得失敗（次回の更新で再取得）" : "この先は取得元に未掲載"; track.appendChild(f);
   }
   const t = document.createElement("div"); t.className = "today"; t.style.left = xOf(TODAY) + "px";
   if (first) { t.innerHTML = "<span>今日</span>"; first = false; }
@@ -161,8 +167,8 @@ chart.addEventListener("mousemove", e => {
 chart.addEventListener("mouseleave", () => tip.style.display = "none");
 document.getElementById("showS").addEventListener("change", e => document.body.classList.toggle("showS", e.target.checked));
 document.getElementById("foot").textContent =
-  `更新: ${DATA.generated.replace("T", " ")} JST ／ 出典: 東宝公式ラインナップ・劇団四季公式・e+ 会場別公演一覧。` +
-  `e+ は販売登録済みの公演のみのため、発売前の公演は各社公式の発表分だけ表示されます。1〜2日だけの催し（コンサート等）は省略。`;
+  `更新: ${DATA.generated.replace("T", " ")} JST ／ 出典: 東宝・宝塚歌劇・松竹・劇団四季の各公式、e+ 会場別公演一覧。` +
+  `「この先は取得元に未掲載」は、上の取得元にまだ載っていないという意味で、劇場が空いているとは限りません。`;
 </script>
 </body>
 </html>
