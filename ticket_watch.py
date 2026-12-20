@@ -388,6 +388,9 @@ def build_post(shows: list[Show], start: dt.date, days: int, limit_weight: int |
 
 def render_html(shows: list[Show], start: dt.date, days: int, generated: dt.datetime) -> str:
     dates = [start + dt.timedelta(days=i) for i in range(days)]
+    order = ["e+", "ローチケ", "ぴあ", "劇団四季"]
+    got = {src for s in shows for _, srcs in s.perfs.values() for src in srcs}
+    used = [{"ぴあ": "チケットぴあ", "劇団四季": "劇団四季公式"}.get(x, x) for x in order if x in got]
     wd = "月火水木金土日"
     th = "".join(f"<th>{d.month}/{d.day}<br>({wd[d.weekday()]})</th>" for d in dates)
     rows = []
@@ -420,7 +423,7 @@ th.show{{text-align:left;position:sticky;left:0;background:#fff}} th.show small{
 <div class="wrap"><table><tr><th>作品</th>{th}</tr>
 {chr(10).join(rows)}
 </table></div>
-<p class="note">e+・ローチケ・チケットぴあ・劇団四季公式の公開ページに表示された販売状況を集計したものです。
+<p class="note">{"・".join(used) or "各社"}の公開ページに表示された販売状況を集計したものです。
 各社の取扱分の状況で、劇場全体の残席を示すものではありません。同じ回で表示が異なる場合は「あり」側を採用しています。
 購入・最新状況は各公式ページでご確認ください。</p>
 </body></html>"""
