@@ -108,6 +108,7 @@ const CO = {shiki:"劇団四季", toho:"東宝", takara:"宝塚歌劇", other:""
 const SZ = {L:"大", M:"中", S:"小"};
 const SEASON = m => ["冬","冬","春","春","春","夏","夏","夏","秋","秋","秋","冬"][m];
 const D = s => new Date(s + "T00:00:00");
+const shortT = t => { const m = t.match(/[『「“〈《]([^』」”〉》]+)/); return (m ? m[1] : t.replace(/^(ミュージカル|舞台|音楽劇|ブロードウェイ・?ミュージカル)\s*/, "")).trim(); };
 const fmtD = d => `${d.getFullYear()}/${d.getMonth()+1}/${d.getDate()}`;
 
 const chart = document.getElementById("chart");
@@ -150,7 +151,7 @@ DATA.theaters.forEach(th => {
     const x0 = Math.max(0, xOf(s.a)), x1 = Math.min(W, xOf(s.b));
     el.style.left = x0 + "px"; el.style.width = Math.max(6, x1 - x0 - 1) + "px"; el.style.top = (4 + s.lane * 28) + "px";
     if (s.p !== "closed") el.style.background = COL[s.co] || COL.other;
-    const label = (nm && !MOBILE ? `［${s.genre}］` : "") + s.title;
+    const label = MOBILE ? shortT(s.title) : (nm ? `［${s.genre}］` : "") + s.title;
     el.textContent = s.p === "season" ? `${label}（${s.a.getFullYear()}年${SEASON(s.a.getMonth())}）` : label;
     const period = s.p === "day" || s.p === "closed" ? `${fmtD(s.a)} 〜 ${fmtD(new Date(s.b - 864e5))}`
       : s.p === "month" ? `${s.a.getFullYear()}年${s.a.getMonth()+1}月${s.a.getMonth() !== new Date(s.b-864e5).getMonth() ? "〜" + (new Date(s.b-864e5).getMonth()+1) + "月" : ""}（日程未発表）`
