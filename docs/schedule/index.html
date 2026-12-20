@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>主要劇場 上演スケジュール（見本）</title>
+<style>
+:root{
+  --bg:#fbfaf7; --ink:#1d1b18; --sub:#6d675f; --line:#e7e2da; --grid:#efebe4; --today:#c8102e;
+  --shiki:#1f6f5c; --toho:#8a2232; --horipro:#2f4f8f; --umegei:#7a4b9a; --takara:#b5527a; --other:#6e6a62;
+  --row:34px; --lane:26px; --label:228px;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 "Hiragino Sans","Noto Sans JP",system-ui,sans-serif}
+header{padding:20px 24px 8px}
+h1{font-size:20px;margin:0 0 4px;letter-spacing:.02em}
+.lead{color:var(--sub);font-size:12.5px;margin:0}
+.badge-sample{display:inline-block;font-size:11px;background:#fff3cd;color:#7a5b00;border:1px solid #f0dc9a;border-radius:4px;padding:1px 6px;margin-left:8px;vertical-align:2px}
+.legend{display:flex;flex-wrap:wrap;gap:14px 20px;padding:10px 24px 14px;font-size:12px;color:var(--sub);border-bottom:1px solid var(--line)}
+.legend .k{display:inline-flex;align-items:center;gap:6px}
+.sw{display:inline-block;width:38px;height:12px;border-radius:3px;background:#8a8378}
+.sw.exact{}
+.sw.month{-webkit-mask:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent);mask:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent)}
+.sw.season{opacity:.45;-webkit-mask:linear-gradient(90deg,transparent,#000 40%,#000 60%,transparent);mask:linear-gradient(90deg,transparent,#000 40%,#000 60%,transparent)}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.wrap{overflow-x:auto}
+.chart{position:relative;min-width:1180px;padding:0 24px 40px}
+.axis{display:grid;position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.axis .yr{font-size:11px;color:var(--sub);padding-top:8px}
+.axis .mo{font-size:12px;padding:2px 0 6px;color:var(--ink)}
+.region{margin-top:18px;font-weight:700;font-size:13px;letter-spacing:.1em;color:var(--sub);padding:6px 0;border-bottom:2px solid var(--ink);width:var(--label)}
+.row{display:flex;border-bottom:1px solid var(--line);min-height:var(--row)}
+.row:hover{background:#f4f1ea}
+.lab{width:var(--label);flex:none;padding:7px 10px 7px 0;display:flex;align-items:flex-start;gap:6px}
+.lab .name{font-weight:600;font-size:13px}
+.lab .cap{font-size:10.5px;color:var(--sub);border:1px solid var(--line);border-radius:3px;padding:0 4px;white-space:nowrap;margin-top:2px}
+.lab .cap.L{color:#fff;background:var(--ink);border-color:var(--ink)}
+.track{position:relative;flex:1}
+.gridline{position:absolute;top:0;bottom:0;width:1px;background:var(--grid)}
+.gridline.yr{background:#d9d2c6}
+.bar{position:absolute;height:20px;border-radius:4px;color:#fff;font-size:11.5px;line-height:20px;padding:0 7px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:default}
+.bar.month{-webkit-mask:linear-gradient(90deg,transparent 0,#000 18px,#000 calc(100% - 18px),transparent 100%);mask:linear-gradient(90deg,transparent 0,#000 18px,#000 calc(100% - 18px),transparent 100%);padding:0 18px}
+.bar.season{opacity:.5;-webkit-mask:linear-gradient(90deg,transparent 0,#000 35%,#000 65%,transparent 100%);mask:linear-gradient(90deg,transparent 0,#000 35%,#000 65%,transparent 100%);text-align:center;color:#fff;font-weight:600}
+.bar.closed{background:repeating-linear-gradient(135deg,#d8d2c8 0 6px,#e9e4dc 6px 12px)!important;color:#6d675f}
+.today{position:absolute;top:0;bottom:0;width:2px;background:var(--today);z-index:4;pointer-events:none}
+.today span{position:absolute;top:-2px;left:4px;font-size:10.5px;color:var(--today);font-weight:700;white-space:nowrap}
+.free{position:absolute;height:20px;border:1px dashed #cfc7ba;border-radius:4px;font-size:10.5px;color:#a39a8c;line-height:18px;padding:0 6px;white-space:nowrap;overflow:hidden}
+#tip{position:fixed;z-index:20;pointer-events:none;background:#1d1b18;color:#fff;font-size:12px;padding:8px 10px;border-radius:6px;max-width:300px;display:none;line-height:1.55}
+#tip b{font-size:13px}
+#tip .p{color:#d9d2c6}
+footer{padding:0 24px 30px;color:var(--sub);font-size:11.5px}
+</style>
+</head>
+<body>
+<header>
+  <h1>主要劇場 上演スケジュール<span class="badge-sample">見本</span></h1>
+  <p class="lead">東名阪の主要劇場ごとに、発表済みの上演予定を最も先まで表示。日付確定は実線、月だけ・季節だけの発表はぼかして表示。バーにカーソルで詳細。</p>
+</header>
+<div class="legend">
+  <span class="k"><span class="sw exact"></span>日程確定</span>
+  <span class="k"><span class="sw month"></span>月まで発表（例：2027年4月上演）</span>
+  <span class="k"><span class="sw season"></span>季節・時期のみ（例：2027年秋）</span>
+  <span class="k"><span class="sw closed" style="background:repeating-linear-gradient(135deg,#d8d2c8 0 4px,#e9e4dc 4px 8px)"></span>休館・開場前</span>
+  <span class="k"><span class="dot" style="background:var(--shiki)"></span>劇団四季</span>
+  <span class="k"><span class="dot" style="background:var(--toho)"></span>東宝</span>
+  <span class="k"><span class="dot" style="background:var(--horipro)"></span>ホリプロ</span>
+  <span class="k"><span class="dot" style="background:var(--umegei)"></span>梅田芸術劇場</span>
+  <span class="k"><span class="dot" style="background:var(--takara)"></span>宝塚歌劇</span>
+  <span class="k"><span class="dot" style="background:var(--other)"></span>その他</span>
+</div>
+<div class="wrap"><div class="chart" id="chart"></div></div>
+<div id="tip"></div>
+<footer>見本データ（2026-12-20時点の公開情報）：東宝作品は東宝公式ラインナップ、劇団四季は公式スケジュール、その他はe+・ぴあの販売ページ。灰色の点線枠は「発表済みの予定なし」。見本のため劇場は20館に絞っています。</footer>
+
+<script>
+// ---- 表示範囲 ----
+const START = new Date(2026, 11, 1);   // 2026-12
+const END   = new Date(2028, 0, 1);    // 2027-12 末まで（データの最遠月に合わせて自動延長予定）
+const TODAY = new Date(2026, 11, 20);
+
+// ---- 劇場（規模: L=1000席以上 M=500〜999）----
+const THEATERS = [
+  {region:"東京", name:"シアタークリエ", cap:"M"},
+  {region:"東京", name:"日生劇場", cap:"L"},
+  {region:"東京", name:"EX THEATER ARIAKE", cap:"L"},
+  {region:"東京", name:"東急シアターオーブ", cap:"L"},
+  {region:"東京", name:"東京芸術劇場 プレイハウス", cap:"M"},
+  {region:"東京", name:"TBS赤坂ACTシアター", cap:"L"},
+  {region:"東京", name:"明治座", cap:"L"},
+  {region:"東京", name:"帝国劇場", cap:"L"},
+  {region:"東京", name:"有明四季劇場", cap:"L"},
+  {region:"東京", name:"電通四季劇場［海］", cap:"L"},
+  {region:"東京", name:"JR東日本四季劇場［春］", cap:"L"},
+  {region:"東京", name:"JR東日本四季劇場［秋］", cap:"L"},
+  {region:"東京", name:"自由劇場", cap:"M"},
+  {region:"首都圏", name:"舞浜アンフィシアター", cap:"L"},
+  {region:"名古屋", name:"MTG名古屋四季劇場", cap:"L"},
+  {region:"名古屋", name:"愛知県芸術劇場 大ホール", cap:"L"},
+  {region:"名古屋", name:"ナゴヤ劇場 by PARCO", cap:"L"},
+  {region:"大阪", name:"大阪四季劇場", cap:"L"},
+  {region:"大阪", name:"梅田芸術劇場 メインホール", cap:"L"},
+  {region:"大阪", name:"SkyシアターMBS", cap:"L"},
+];
+
+// ---- 公演（precision: day=日程確定 / month=月まで / season=季節のみ）----
+const SHOWS = [
+  // シアタークリエ（東宝公式ラインナップ 2026-12-20 時点）
+  {t:"シアタークリエ", title:"Naoto Kaiho Concert『ever after』", co:"toho", from:"2026-12-19", to:"2027-01-05", p:"day"},
+  {t:"シアタークリエ", title:"FREEDOM OF CHOICE", co:"toho", from:"2027-01-12", to:"2027-02-14", p:"day"},
+  {t:"シアタークリエ", title:"GHOST CLUB", co:"toho", from:"2027-02-20", to:"2027-03-01", p:"day", note:"一般前売 2027/1/16〜"},
+  {t:"シアタークリエ", title:"リラティブリー・スピーキング", co:"toho", from:"2027-03-09", to:"2027-03-28", p:"day", note:"一般前売 12/19〜"},
+  {t:"シアタークリエ", title:"音楽劇『春琴抄』", co:"toho", from:"2027-04-03", to:"2027-04-25", p:"day", note:"一般前売 2027/2/6〜"},
+  {t:"シアタークリエ", title:"Nostalgic Cabaret", co:"toho", from:"2027-04-29", to:"2027-05-06", p:"day", note:"一般前売 2027/2/27〜"},
+  {t:"シアタークリエ", title:"長い長い夜", co:"toho", from:"2027-06-08", to:"2027-07-02", p:"day"},
+  // 日生劇場
+  {t:"日生劇場", title:"ラ・カージュ・オ・フォール", co:"toho", from:"2026-12-09", to:"2026-12-29", p:"day"},
+  {t:"日生劇場", title:"ファインディング・ネバーランド", co:"horipro", from:"2027-01-08", to:"2027-01-30", p:"day"},
+  {t:"日生劇場", title:"モーツァルト！", co:"toho", from:"2027-02-10", to:"2027-03-27", p:"day", note:"一般前売 2027/1/9〜"},
+  // EX THEATER ARIAKE
+  {t:"EX THEATER ARIAKE", title:"ミー&マイガール", co:"toho", from:"2026-12-06", to:"2026-12-27", p:"day"},
+  {t:"EX THEATER ARIAKE", title:"SPAMALOT", co:"other", from:"2027-01", to:"2027-01", p:"month", note:"1/6開幕（千秋楽は未確認）"},
+  {t:"EX THEATER ARIAKE", title:"ムーラン・ルージュ！", co:"toho", from:"2027-06", to:"2027-08", p:"season", note:"2027年夏上演決定"},
+  // 東急シアターオーブ
+  {t:"東急シアターオーブ", title:"クリスマス・ワンダーランド", co:"other", from:"2026-12", to:"2026-12", p:"month"},
+  {t:"東急シアターオーブ", title:"レ・ミゼラブル", co:"toho", from:"2027-10", to:"2027-11", p:"month", note:"2027年10・11月上演決定"},
+  // その他東京
+  {t:"東京芸術劇場 プレイハウス", title:"ラグタイム", co:"toho", from:"2027-03-10", to:"2027-04-04", p:"day", note:"一般前売 12/26〜"},
+  {t:"TBS赤坂ACTシアター", title:"ハリー・ポッターと呪いの子（舞台）", co:"other", from:"2026-07-01", to:"2026-12-27", p:"day"},
+  {t:"TBS赤坂ACTシアター", title:"ジョジョの奇妙な冒険", co:"toho", from:"2027-06", to:"2027-07", p:"month", note:"2027年6・7月上演決定"},
+  {t:"帝国劇場", title:"建て替えのため休館（2030年度再開目標）", co:"closed", from:"2025-02-28", to:"2027-12-31", p:"day"},
+  // 劇団四季（公式API 2026-12-20 時点）
+  {t:"有明四季劇場", title:"ライオンキング", co:"shiki", from:"2026-07-01", to:"2027-06-30", p:"day"},
+  {t:"電通四季劇場［海］", title:"アラジン", co:"shiki", from:"2026-07-01", to:"2027-06-30", p:"day"},
+  {t:"JR東日本四季劇場［春］", title:"アナと雪の女王", co:"shiki", from:"2026-09-02", to:"2027-01-17", p:"day"},
+  {t:"JR東日本四季劇場［秋］", title:"バック・トゥ・ザ・フューチャー", co:"shiki", from:"2026-10-01", to:"2027-09-30", p:"day"},
+  {t:"自由劇場", title:"ロボット・イン・ザ・ガーデン", co:"shiki", from:"2026-11-07", to:"2027-02-13", p:"day"},
+  {t:"自由劇場", title:"エルコスの祈り", co:"shiki", from:"2027-03-13", to:"2027-04-04", p:"day"},
+  {t:"舞浜アンフィシアター", title:"リトルマーメイド", co:"shiki", from:"2026-08-26", to:"2027-09-30", p:"day"},
+  {t:"MTG名古屋四季劇場", title:"オペラ座の怪人", co:"shiki", from:"2026-07-05", to:"2027-08-08", p:"day"},
+  {t:"大阪四季劇場", title:"ノートルダムの鐘", co:"shiki", from:"2026-12-02", to:"2027-02-07", p:"day"},
+  // 名古屋・大阪
+  {t:"愛知県芸術劇場 大ホール", title:"ファインディング・ネバーランド", co:"horipro", from:"2027-02-19", to:"2027-02-21", p:"day"},
+  {t:"ナゴヤ劇場 by PARCO", title:"開場前（2027年7月開場予定）", co:"closed", from:"2026-12-01", to:"2027-06-30", p:"day"},
+  {t:"梅田芸術劇場 メインホール", title:"宝塚雪組 Monte-Cristo", co:"takara", from:"2026-12-27", to:"2026-12-30", p:"day", note:"1月以降の日程は未確認"},
+  {t:"梅田芸術劇場 メインホール", title:"ファインディング・ネバーランド", co:"horipro", from:"2027-02-11", to:"2027-02-15", p:"day"},
+  {t:"SkyシアターMBS", title:"三銃士：Reborn", co:"other", from:"2027-01-15", to:"2027-01-24", p:"day"},
+];
+
+const COL = {shiki:"var(--shiki)", toho:"var(--toho)", horipro:"var(--horipro)", umegei:"var(--umegei)", takara:"var(--takara)", other:"var(--other)", closed:"#ccc"};
+const CO_NAME = {shiki:"劇団四季", toho:"東宝", horipro:"ホリプロ", umegei:"梅田芸術劇場", takara:"宝塚歌劇", other:"その他", closed:""};
+
+// ---- 日付 → 位置 ----
+const SPAN = END - START;
+const pct = d => Math.max(0, Math.min(100, (d - START) / SPAN * 100));
+function parse(s, edge){           // "2027-03" は月初/月末、"2027-03-13" はその日
+  const [y,m,d] = s.split("-").map(Number);
+  if (d) return new Date(y, m-1, d + (edge==="end"?1:0));
+  return edge==="end" ? new Date(y, m, 1) : new Date(y, m-1, 1);
+}
+const fmt = s => s.length===7 ? s.replace("-", "年").replace(/^(\d+)年0?/, "$1年")+"月" : s.replaceAll("-", "/");
+const SEASON = m => ["冬","冬","春","春","春","夏","夏","夏","秋","秋","秋","冬"][m];
+
+// ---- 描画 ----
+const chart = document.getElementById("chart");
+// 目盛り
+const months = [];
+for (let d = new Date(START); d < END; d = new Date(d.getFullYear(), d.getMonth()+1, 1)) months.push(new Date(d));
+const axis = document.createElement("div");
+axis.className = "axis";
+axis.style.gridTemplateColumns = `var(--label) 1fr`;
+const axL = document.createElement("div"); axis.appendChild(axL);
+const axR = document.createElement("div"); axR.style.position = "relative"; axR.style.height = "42px";
+months.forEach(m => {
+  const x = pct(m), w = pct(new Date(m.getFullYear(), m.getMonth()+1, 1)) - x;
+  const el = document.createElement("div");
+  el.style.cssText = `position:absolute;left:${x}%;width:${w}%;top:0`;
+  el.innerHTML = (m.getMonth()===0 || +m===+START ? `<div class="yr">${m.getFullYear()}</div>` : `<div class="yr">&nbsp;</div>`) + `<div class="mo">${m.getMonth()+1}月</div>`;
+  axR.appendChild(el);
+});
+axis.appendChild(axR);
+chart.appendChild(axis);
+
+let region = "";
+THEATERS.forEach(th => {
+  if (th.region !== region) {
+    region = th.region;
+    const r = document.createElement("div"); r.className = "region"; r.textContent = region; chart.appendChild(r);
+  }
+  const shows = SHOWS.filter(s => s.t === th.name)
+    .map(s => ({...s, a: parse(s.from, "start"), b: parse(s.to, "end")}))
+    .sort((x, y) => x.a - y.a);
+  // 重なる公演は段を分ける
+  const lanes = [];
+  shows.forEach(s => { let i = lanes.findIndex(e => e <= s.a); if (i < 0) { i = lanes.length; lanes.push(0); } lanes[i] = s.b; s.lane = i; });
+  const nLane = Math.max(1, lanes.length);
+
+  const row = document.createElement("div"); row.className = "row";
+  row.innerHTML = `<div class="lab"><span class="name">${th.name}</span><span class="cap ${th.cap}">${th.cap==="L"?"大":"中"}</span></div>`;
+  const track = document.createElement("div"); track.className = "track";
+  track.style.height = (nLane * 26 + 8) + "px";
+  months.forEach(m => { const g = document.createElement("div"); g.className = "gridline" + (m.getMonth()===0?" yr":""); g.style.left = pct(m) + "%"; track.appendChild(g); });
+
+  shows.forEach(s => {
+    const el = document.createElement("div");
+    el.className = "bar " + (s.co === "closed" ? "closed" : s.p === "day" ? "" : s.p);
+    el.style.left = pct(s.a) + "%";
+    el.style.width = Math.max(0.6, pct(s.b) - pct(s.a)) + "%";
+    el.style.top = (4 + s.lane * 26) + "px";
+    el.style.background = COL[s.co];
+    const label = s.p === "season" ? `${s.title}（${s.a.getFullYear()}年${SEASON(s.a.getMonth())}頃）` : s.title;
+    el.textContent = label;
+    const period = s.p === "day" ? `${fmt(s.from)} 〜 ${fmt(s.to)}`
+      : s.p === "month" ? `${fmt(s.from)}${s.from!==s.to?" 〜 "+fmt(s.to):""}（日程未発表）`
+      : `${s.a.getFullYear()}年${SEASON(s.a.getMonth())}頃（時期のみ発表）`;
+    el.dataset.tip = `<b>${s.title}</b><br>${th.name}<br>${period}${CO_NAME[s.co]?"<br><span class='p'>"+CO_NAME[s.co]+"</span>":""}${s.note?"<br><span class='p'>"+s.note+"</span>":""}`;
+    track.appendChild(el);
+  });
+
+  // 最後の公演の後は「予定未発表」
+  const lastEnd = shows.reduce((m, s) => s.b > m ? s.b : m, TODAY);
+  if (lastEnd < END && pct(END) - pct(lastEnd) > 6) {
+    const f = document.createElement("div"); f.className = "free";
+    f.style.left = pct(lastEnd) + 0.4 + "%"; f.style.width = (pct(END) - pct(lastEnd) - 0.8) + "%"; f.style.top = "4px";
+    f.textContent = "以降の予定は未発表";
+    track.appendChild(f);
+  }
+  const t = document.createElement("div"); t.className = "today"; t.style.left = pct(TODAY) + "%";
+  if (th === THEATERS[0]) t.innerHTML = "<span>今日</span>";
+  track.appendChild(t);
+  row.appendChild(track);
+  chart.appendChild(row);
+});
+
+// ツールチップ
+const tip = document.getElementById("tip");
+chart.addEventListener("mousemove", e => {
+  const b = e.target.closest(".bar");
+  if (!b) { tip.style.display = "none"; return; }
+  tip.innerHTML = b.dataset.tip; tip.style.display = "block";
+  tip.style.left = Math.min(e.clientX + 14, innerWidth - 320) + "px"; tip.style.top = e.clientY + 14 + "px";
+});
+chart.addEventListener("mouseleave", () => tip.style.display = "none");
+</script>
+</body>
+</html>
