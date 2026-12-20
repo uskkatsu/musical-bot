@@ -70,6 +70,7 @@ def month_end(y: int, m: int) -> dt.date:
 
 def html_lines(page: str) -> list[str]:
     t = re.sub(r"<!--.*?-->", "", page, flags=re.S)
+    t = re.sub(r"\s+", " ", t)              # HTML 内の改行は区切りではない
     t = re.sub(r"<(br|/p|/h\d|/div|/li|/strong|/section|/a)\b[^>]*>", "\n", t, flags=re.I)
     t = htmlmod.unescape(re.sub(r"<[^>]+>", " ", t))
     return [re.sub(r"\s+", " ", nfkc(x)).strip() for x in t.split("\n") if x.strip()]
