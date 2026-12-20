@@ -663,6 +663,74 @@ def enrich_from_eplus(f: bot.Fetcher, runs: list[Run], today: dt.date, max_fetch
     return fetched
 
 
+# ---------------------------------------------------------------- 作品公式サイトの出演者欄
+RE_CAST_START = re.compile(r'id="cast"|id="CAST"|<h\d[^>]*>(?:\s|<[^>]+>)*(?:CAST|Cast|キャスト|出演者?)(?:\s|<[^>]+>)*', re.I)
+RE_CAST_END = re.compile(r'id="(?:staff|creative|creatives|ticket|schedule|story|access|news)"|<h\d[^>]*>(?:\s|<[^>]+>)*'
+                         r'(?:STAFF|Staff|スタッフ|CREATIVES?|クリエイティブ|TICKET|チケット|SCHEDULE|スケジュール|STORY)', re.I)
+RE_NAME_CLASS = re.compile(r'class="[^"]*\b(?:name|cast-name|castname|cast_name)\b[^"]*"[^>]*>\s*([^<]{2,24}?)\s*<')
+RE_JNAME = re.compile(r"^[一-龥々〆ヵヶぁ-んァ-ヴー・=A-Za-z]{2,12}$")
+
+
+def parse_official_cast(page: str) -> tuple[list[str], str | None]:
+    """作品公式ページの出演者欄から名前を取る。見つからず別ページの出演者一覧へのリンクがあれば、その URL を返す。"""
+    m = RE_CAST_START.search(page)
+    if not m:
+        link = re.search(r'href="([^"#]*cast[^"#]*\.html?|[^"#]*/cast/?)"', page, re.I)
+        return [], (link.group(1) if link else None)
+    sec = page[m.start():m.start() + 60000]
+    e = RE_CAST_END.search(sec, m.end() - m.start())
+    if e:
+        sec = sec[:e.start()]
+    names = [htmlmod.unescape(x).strip() for x in RE_NAME_CLASS.findall(sec)]
+    if len(names) < 2:                       # 名前のクラスが無いページ：行ごとに「出演：A／B」か、名前だけの行
+        lines = html_lines(sec)
+        names = []
+        for l in lines:
+            if re.search(r"出\s*演|キャスト", l) and re.search(r"[／/、]", l):
+                names += split_cast(l)
+        if not names:
+            names = [re.sub(r"\s+", "", l) for l in lines if RE_JNAME.match(re.sub(r"\s+", "", l))
+                     and not re.search(r"役|CAST|キャスト|出演|Wキャスト|トリプル|ほか|COMMENT|PROFILE", l)]
+    out = []
+    for n in names:
+        n = re.sub(r"\s+", "", nfkc(n))
+        n = re.sub(r"[(（].*?[)）]", "", n)
+        if 2 <= len(n) <= 15 and n not in out:
+            out.append(n)
+    return out, None
+
+
+def enrich_from_official(f: bot.Fetcher, runs: list[Run], today: dt.date, max_fetch: int) -> int:
+    cache_p = ROOT / "state" / "official_cast.json"
+    cache = json.loads(cache_p.read_text("utf-8")) if cache_p.exists() else {}
+    fetched = 0
+    for r in runs:
+        u = r.url or ""
+        if not u.startswith("http") or "eplus.jp" in u or r.producer in ("shiki", "takara") or r.cast:
+            continue
+        if re.search(r"(misonoza|nissaytheatre|toshima-theatre|gingeki|kinokuniya|hakuhinkan|yaesu|tokyu-kabukicho|"
+                     r"shochiku\.co\.jp/play/schedules/?$|theater-h\.jp/schedule)", u) and not re.search(r"/(lineup|event|archives)/.+", u):
+            continue                          # 劇場の一覧ページそのもの
+        c = cache.get(u)
+        if (not c or (today - dt.date.fromisoformat(c["date"])).days > 7) and fetched < max_fetch:
+            body = f.get(u)
+            fetched += 1
+            cast, sub = parse_official_cast(body.decode("utf-8", "replace")) if body else ([], None)
+            if not cast and sub and fetched < max_fetch:
+                body2 = f.get(urllib.parse.urljoin(u, sub))
+                fetched += 1
+                if body2:
+                    cast, _ = parse_official_cast(body2.decode("utf-8", "replace"))
+            c = {"date": today.isoformat(), "cast": cast}
+            cache[u] = c
+        for n in (c or {}).get("cast", []):
+            if n not in r.cast:
+                r.cast.append(n)
+    cache_p.parent.mkdir(exist_ok=True)
+    cache_p.write_text(json.dumps(cache, ensure_ascii=False), "utf-8")
+    return fetched
+
+
 def classify_all(runs: list[Run], musical_keys: set[str], watch: list[str]) -> list[Run]:
     wk = [tw.show_key(w) for w in watch]
     for r in runs:
@@ -809,6 +877,8 @@ def run(cfg: dict) -> dict:
 
     n = enrich_from_eplus(f, runs, today, sc.get("eplus_detail_max_fetch", 150))
     log(f"e+ 作品ページ（ジャンル・出演者）: 新規取得 {n}件")
+    n = enrich_from_official(f, runs, today, sc.get("official_cast_max_fetch", 120))
+    log(f"作品公式サイト（出演者）: 新規取得 {n}件")
     runs = classify_all(runs, musical_keys, cfg["filter"]["watchlist"])
     data = build(cfg, merge(runs), today, now, failed)
     out = ROOT / "docs" / "schedule"

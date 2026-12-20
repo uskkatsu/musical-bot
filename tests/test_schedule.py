@@ -155,6 +155,13 @@ class Sources(unittest.TestCase):
     def test_split_cast_spaces(self):
         self.assertEqual(sc.split_cast("出演 貫地谷しほり 増子倭文江 佐藤 大"), ["貫地谷しほり", "増子倭文江", "佐藤大"])
 
+    def test_official_cast(self):
+        page = ('<a id="cast"></a><h1><span>CAST</span></h1><dl><dt>ジョナサン</dt><dd><span class="name">松下優也</span>'
+                '<span class="name">有澤樟太郎</span></dd></dl><a id="staff"></a><span class="name">演出家</span>')
+        self.assertEqual(sc.parse_official_cast(page), (["松下優也", "有澤樟太郎"], None))
+        self.assertEqual(sc.parse_official_cast('<h2>キャスト</h2><p>加藤和樹</p><p>城田優</p><p>ファントム役</p><h2>STAFF</h2><p>演出家</p>')[0],
+                         ["加藤和樹", "城田優"])
+
     def test_classify(self):
         c = lambda t, keys=set(): sc.classify(t, keys, [tw.show_key(w) for w in CFG["filter"]["watchlist"]])
         self.assertEqual(c("ミュージカル『RRR』"), "ミュージカル")
