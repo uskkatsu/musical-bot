@@ -492,7 +492,7 @@ def render_html(shows: list[Show], start: dt.date, days: int, generated: dt.date
                     f'<small>{html.escape(s.venue)}{genre_tag(s)}</small></th>{"".join(cells)}</tr>')
     return f"""<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>主要劇場 向こう1週間の販売状況</title>
+<title>KTKS｜向こう1週間の販売状況</title>
 <style>
 body{{font-family:system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;margin:16px;color:#1a1a1a}}
 h1{{font-size:1.2rem}} .note{{font-size:.8rem;color:#555}}
@@ -501,8 +501,9 @@ th,td{{border:1px solid #ddd;padding:4px 6px;text-align:center;vertical-align:to
 th.show{{text-align:left;position:sticky;left:0;background:#fff}} th.show small{{display:block;color:#777;font-weight:normal}}
 .avail{{color:#0a7d32;font-weight:bold}} .few{{color:#b26a00;font-weight:bold}} .soldout{{color:#b00020}}
 .closed,.before{{color:#888}} td.none{{background:#f6f6f6}} td.unk{{color:#777;background:#fafafa;text-align:left}} .g{{color:#8a7f70}}
+.brand{{display:inline-block;background:#c8102e;color:#fff;font-weight:800;letter-spacing:.12em;padding:0 8px;margin-right:6px;border-radius:3px}}
 </style></head><body>
-<h1>主要劇場 向こう1週間の販売状況</h1>
+<h1><span class="brand">KTKS</span> 向こう1週間の販売状況</h1>
 <p class="note">東名阪の主要劇場で今週上演中の舞台（劇場順。ミュージカル以外は［種別］付き、コンサート等は除外）。<a href="../schedule/">長期スケジュール</a>・<a href="../actors/">俳優別</a><br>○あり △残りわずか ×その取扱先の予定枚数終了 －販売終了（当日券は劇場へ） 前＝発売前　／ 更新: {generated:%Y-%m-%d %H:%M} JST</p>
 <div class="wrap"><table><tr><th>作品</th>{th}</tr>
 {chr(10).join(rows)}
