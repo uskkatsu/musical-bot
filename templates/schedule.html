@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>主要劇場 上演スケジュール</title>
+<style>
+:root{
+  --bg:#fbfaf7; --ink:#1d1b18; --sub:#6d675f; --line:#e7e2da; --grid:#efebe4; --today:#c8102e;
+  --shiki:#1f6f5c; --toho:#8a2232; --takara:#b5527a; --other:#5f6b7a;
+  --label:236px;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 "Hiragino Sans","Noto Sans JP",system-ui,sans-serif}
+header{padding:20px 24px 8px}
+h1{font-size:20px;margin:0 0 4px;letter-spacing:.02em}
+.lead{color:var(--sub);font-size:12.5px;margin:0}
+.nav{font-size:12.5px;margin-top:6px}
+.nav a{color:var(--toho)}
+.legend{display:flex;flex-wrap:wrap;gap:12px 20px;padding:10px 24px 14px;font-size:12px;color:var(--sub);border-bottom:1px solid var(--line);align-items:center}
+.legend .k{display:inline-flex;align-items:center;gap:6px}
+.sw{display:inline-block;width:40px;height:12px;border-radius:3px;background:#6b645a}
+.sw.month,.bar.month{-webkit-mask:linear-gradient(90deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%);mask:linear-gradient(90deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%)}
+.sw.season,.bar.season{background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.28) 0 6px,transparent 6px 12px)!important;-webkit-mask:linear-gradient(90deg,transparent 0,rgba(0,0,0,.9) 22%,#000 50%,rgba(0,0,0,.9) 78%,transparent 100%);mask:linear-gradient(90deg,transparent 0,rgba(0,0,0,.9) 22%,#000 50%,rgba(0,0,0,.9) 78%,transparent 100%)}
+.sw.closed,.bar.closed{background:repeating-linear-gradient(135deg,#d8d2c8 0 6px,#ece7df 6px 12px)!important;color:#6d675f}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.ctl{margin-left:auto;display:flex;gap:12px}
+.ctl label{cursor:pointer;color:var(--ink)}
+.wrap{overflow-x:auto}
+.chart{position:relative;padding:0 24px 40px}
+.axis{display:flex;position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.axis .yr{font-size:11px;color:var(--sub);padding-top:8px;height:24px}
+.axis .mo{font-size:12px;padding:0 0 6px;color:var(--ink)}
+.region{margin-top:18px;font-weight:700;font-size:13px;letter-spacing:.1em;color:var(--sub);padding:6px 0;border-bottom:2px solid var(--ink);width:var(--label)}
+.row{display:flex;border-bottom:1px solid var(--line)}
+.row:hover{background:#f4f1ea}
+.row.S{display:none}
+body.showS .row.S{display:flex}
+.lab{width:var(--label);flex:none;padding:7px 10px 7px 0;display:flex;align-items:flex-start;gap:6px}
+.lab .name{font-weight:600;font-size:13px}
+.lab .cap{font-size:10.5px;color:var(--sub);border:1px solid var(--line);border-radius:3px;padding:0 4px;white-space:nowrap;margin-top:2px}
+.lab .cap.L{color:#fff;background:var(--ink);border-color:var(--ink)}
+.track{position:relative;flex:1}
+.gridline{position:absolute;top:0;bottom:0;width:1px;background:var(--grid)}
+.gridline.yr{background:#d4ccbf}
+.bar{position:absolute;height:22px;border-radius:4px;color:#fff;font-size:11.5px;line-height:22px;padding:0 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}
+.bar.month{padding:0 14px}
+.bar.season{text-align:center;font-weight:600;padding:0 18%}
+.bar.beyond::after{content:"▶";position:absolute;right:3px;font-size:9px}
+.today{position:absolute;top:0;bottom:0;width:2px;background:var(--today);z-index:4;pointer-events:none}
+.today span{position:absolute;top:-2px;left:4px;font-size:10.5px;color:var(--today);font-weight:700;white-space:nowrap;background:var(--bg)}
+.free{position:absolute;height:22px;border:1px dashed #cfc7ba;border-radius:4px;font-size:10.5px;color:#a39a8c;line-height:20px;padding:0 6px;white-space:nowrap;overflow:hidden}
+#tip{position:fixed;z-index:20;pointer-events:none;background:#1d1b18;color:#fff;font-size:12px;padding:8px 10px;border-radius:6px;max-width:320px;display:none;line-height:1.6}
+#tip b{font-size:13px}
+#tip .p{color:#d9d2c6}
+footer{padding:0 24px 30px;color:var(--sub);font-size:11.5px}
+</style>
+</head>
+<body>
+<header>
+  <h1>主要劇場 上演スケジュール</h1>
+  <p class="lead">東名阪の主要劇場ごとに、発表済みの上演予定を最も先まで表示。日付確定は実線、月だけ・季節だけの発表はぼかして表示。バーにカーソルで詳細、クリックで公式・販売ページ。</p>
+  <p class="nav"><a href="../tickets/">→ 向こう1週間のチケット販売状況</a></p>
+</header>
+<div class="legend">
+  <span class="k"><span class="sw"></span>日程確定</span>
+  <span class="k"><span class="sw month"></span>月まで発表</span>
+  <span class="k"><span class="sw season"></span>季節のみ発表</span>
+  <span class="k"><span class="sw closed"></span>休館・開場前</span>
+  <span class="k"><span class="dot" style="background:var(--shiki)"></span>劇団四季</span>
+  <span class="k"><span class="dot" style="background:var(--toho)"></span>東宝</span>
+  <span class="k"><span class="dot" style="background:var(--takara)"></span>宝塚歌劇</span>
+  <span class="k"><span class="dot" style="background:var(--other)"></span>その他</span>
+  <span class="ctl"><label><input type="checkbox" id="showS"> 小劇場（500席未満）も表示</label></span>
+</div>
+<div class="wrap"><div class="chart" id="chart"></div></div>
+<div id="tip"></div>
+<footer id="foot"></footer>
+<script>
+const DATA = /*__DATA__*/null;
+const MONTH_W = 92;                       // 1か月の幅(px)
+const START = new Date(DATA.start + "T00:00:00"), END = new Date(DATA.end + "T00:00:00"), TODAY = new Date(DATA.today + "T00:00:00");
+const nMonths = (END.getFullYear() - START.getFullYear()) * 12 + END.getMonth() - START.getMonth();
+const W = nMonths * MONTH_W;
+const xOf = d => (d - START) / (END - START) * W;
+const COL = {shiki:"var(--shiki)", toho:"var(--toho)", takara:"var(--takara)", other:"var(--other)", closed:"#ccc"};
+const CO = {shiki:"劇団四季", toho:"東宝", takara:"宝塚歌劇", other:"", closed:""};
+const SZ = {L:"大", M:"中", S:"小"};
+const SEASON = m => ["冬","冬","春","春","春","夏","夏","夏","秋","秋","秋","冬"][m];
+const D = s => new Date(s + "T00:00:00");
+const fmtD = d => `${d.getFullYear()}/${d.getMonth()+1}/${d.getDate()}`;
+
+const chart = document.getElementById("chart");
+chart.style.minWidth = `calc(var(--label) + ${W + 48}px)`;
+// 目盛り
+const axis = document.createElement("div"); axis.className = "axis";
+axis.innerHTML = `<div style="width:var(--label);flex:none"></div>`;
+const axR = document.createElement("div"); axR.style.cssText = `position:relative;width:${W}px;height:46px`;
+for (let i = 0; i < nMonths; i++) {
+  const m = new Date(START.getFullYear(), START.getMonth() + i, 1);
+  const el = document.createElement("div");
+  el.style.cssText = `position:absolute;left:${i*MONTH_W}px;width:${MONTH_W}px;top:0;padding-left:4px`;
+  el.innerHTML = `<div class="yr">${m.getMonth()===0||i===0 ? m.getFullYear() : ""}</div><div class="mo">${m.getMonth()+1}月</div>`;
+  axR.appendChild(el);
+}
+axis.appendChild(axR); chart.appendChild(axis);
+
+let region = "", first = true;
+DATA.theaters.forEach(th => {
+  if (th.region !== region) {
+    region = th.region;
+    const r = document.createElement("div"); r.className = "region"; r.textContent = region; chart.appendChild(r);
+  }
+  const runs = DATA.runs.filter(r => r.t === th.name).map(r => ({...r, a: D(r.from), b: new Date(D(r.to).getTime() + 864e5)})).sort((x, y) => x.a - y.a);
+  const lanes = [];
+  runs.forEach(s => { let i = lanes.findIndex(e => e <= s.a); if (i < 0) { i = lanes.length; lanes.push(0); } lanes[i] = s.b; s.lane = i; });
+  const row = document.createElement("div"); row.className = "row " + th.size;
+  row.innerHTML = `<div class="lab"><span class="name">${th.name}</span><span class="cap ${th.size}">${SZ[th.size]||""}</span></div>`;
+  const track = document.createElement("div"); track.className = "track";
+  track.style.cssText = `width:${W}px;flex:none;height:${Math.max(1, lanes.length) * 28 + 6}px`;
+  for (let i = 0; i < nMonths; i++) {
+    const m = new Date(START.getFullYear(), START.getMonth() + i, 1);
+    const g = document.createElement("div"); g.className = "gridline" + (m.getMonth()===0 ? " yr" : ""); g.style.left = i*MONTH_W + "px"; track.appendChild(g);
+  }
+  runs.forEach(s => {
+    const el = document.createElement("div");
+    const cls = s.p === "closed" ? "closed" : s.p === "day" ? "" : s.p;
+    el.className = "bar " + cls + (s.beyond ? " beyond" : "");
+    const x0 = Math.max(0, xOf(s.a)), x1 = Math.min(W, xOf(s.b));
+    el.style.left = x0 + "px"; el.style.width = Math.max(6, x1 - x0 - 1) + "px"; el.style.top = (4 + s.lane * 28) + "px";
+    if (s.p !== "closed") el.style.background = COL[s.co] || COL.other;
+    el.textContent = s.p === "season" ? `${s.title}（${s.a.getFullYear()}年${SEASON(s.a.getMonth())}）` : s.title;
+    const period = s.p === "day" || s.p === "closed" ? `${fmtD(s.a)} 〜 ${fmtD(new Date(s.b - 864e5))}`
+      : s.p === "month" ? `${s.a.getFullYear()}年${s.a.getMonth()+1}月${s.a.getMonth() !== new Date(s.b-864e5).getMonth() ? "〜" + (new Date(s.b-864e5).getMonth()+1) + "月" : ""}（日程未発表）`
+      : `${s.a.getFullYear()}年${SEASON(s.a.getMonth())}（時期のみ発表）`;
+    el.dataset.tip = `<b>${s.title}</b><br>${th.name}<br>${period}` + (CO[s.co] ? `<br><span class="p">${CO[s.co]}</span>` : "")
+      + (s.note ? `<br><span class="p">${s.note}</span>` : "") + (s.src.length ? `<br><span class="p">出典: ${s.src.join("・")}</span>` : "");
+    if (s.url) el.onclick = () => window.open(s.url, "_blank", "noopener");
+    track.appendChild(el);
+  });
+  const lastEnd = runs.filter(r => r.p !== "closed").reduce((m, s) => s.b > m ? s.b : m, TODAY);
+  const fx = xOf(lastEnd);
+  if (W - fx > 120 && !runs.some(r => r.p === "closed" && r.b >= END)) {
+    const f = document.createElement("div"); f.className = "free";
+    f.style.left = fx + 4 + "px"; f.style.width = (W - fx - 8) + "px"; f.style.top = "4px";
+    f.textContent = "以降の予定は未発表"; track.appendChild(f);
+  }
+  const t = document.createElement("div"); t.className = "today"; t.style.left = xOf(TODAY) + "px";
+  if (first) { t.innerHTML = "<span>今日</span>"; first = false; }
+  track.appendChild(t);
+  row.appendChild(track); chart.appendChild(row);
+});
+
+const tip = document.getElementById("tip");
+chart.addEventListener("mousemove", e => {
+  const b = e.target.closest(".bar");
+  if (!b) { tip.style.display = "none"; return; }
+  tip.innerHTML = b.dataset.tip; tip.style.display = "block";
+  tip.style.left = Math.min(e.clientX + 14, innerWidth - 330) + "px"; tip.style.top = e.clientY + 14 + "px";
+});
+chart.addEventListener("mouseleave", () => tip.style.display = "none");
+document.getElementById("showS").addEventListener("change", e => document.body.classList.toggle("showS", e.target.checked));
+document.getElementById("foot").textContent =
+  `更新: ${DATA.generated.replace("T", " ")} JST ／ 出典: 東宝公式ラインナップ・劇団四季公式・e+ 会場別公演一覧。` +
+  `e+ は販売登録済みの公演のみのため、発売前の公演は各社公式の発表分だけ表示されます。1〜2日だけの催し（コンサート等）は省略。`;
+</script>
+</body>
+</html>

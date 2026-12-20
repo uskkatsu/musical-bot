@@ -93,7 +93,7 @@ def in_window(d: dt.date, start: dt.date, days: int) -> bool:
 EPLUS_STATUS = {"accepting": "avail", "end": "soldout", "before": "before"}
 
 
-def parse_eplus_list(page: str) -> list[Perf]:
+def parse_eplus_list(page: str, require_venue: bool = True, keep_lottery: bool = False) -> list[Perf]:
     out = []
     for m in re.finditer(r'<a class="ticket-item[^"]*" href="([^"]+)">([\s\S]*?)</a>', page):
         href, body = m.groups()
@@ -105,11 +105,11 @@ def parse_eplus_list(page: str) -> list[Perf]:
         if not (yyyy and mmdd and st and title_raw):
             continue
         label = re.search(r'<span class="label-ticket">([^<]*)</span>', title_raw.group(1))
-        if label and "抽選" in label.group(1):
+        if label and "抽選" in label.group(1) and not keep_lottery:
             continue  # 抽選受付中は「今買える」ではないため除外
         title = strip_tags(re.sub(r'<span class="label-ticket">[^<]*</span>', "", title_raw.group(1)))
         venue = strip_tags(re.search(r'ticket-item__venue">([\s\S]*?)</div>', body).group(1)) if "ticket-item__venue" in body else ""
-        if not venue:
+        if not venue and require_venue:
             continue  # 配信（Streaming+）は会場なし
         tm = re.search(r"開演[：:]\s*(\d{1,2}:\d{2})", body)
         out.append(Perf(title, dt.date(int(yyyy), int(mmdd.group(1)), int(mmdd.group(2))),

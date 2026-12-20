@@ -124,3 +124,254 @@ pia_bundles = []              # 同上: ぴあ作品ページURLの eventBundleC
 "ローチケ" = true
 "ぴあ" = true
 "劇団四季" = true
+
+# ===== 長期スケジュール（劇場別のバー表示 docs/schedule/） =====
+# size: L=1000席以上 M=500〜999 S=500未満（表示上の目安）
+# eplus: e+ 会場ページの番号（https://eplus.jp/sf/venue/番号）。四季の劇場は四季公式から取るので不要
+# aliases: 東宝ラインナップ等での劇場名の別表記
+# closed: 休館・開場前の期間 "開始〜終了" と表示文
+[schedule]
+months_min = 12        # 最低でも何か月先まで表示するか
+months_max = 30        # 最長表示（これより先の予定は右端に「以降あり」）
+eplus_max_pages = 4    # e+ 会場ページを劇場ごとに何ページまで読むか（1ページ50公演回）
+
+[[schedule.theaters]]
+region = "東京"
+name = "日生劇場"
+size = "L"
+eplus = 1000160
+[[schedule.theaters]]
+region = "東京"
+name = "シアタークリエ"
+size = "M"
+eplus = 1000340
+[[schedule.theaters]]
+region = "東京"
+name = "東京宝塚劇場"
+size = "L"
+eplus = 1000130
+[[schedule.theaters]]
+region = "東京"
+name = "明治座"
+size = "L"
+eplus = 1030020
+[[schedule.theaters]]
+region = "東京"
+name = "新橋演舞場"
+size = "L"
+eplus = 1040130
+[[schedule.theaters]]
+region = "東京"
+name = "東急シアターオーブ"
+size = "L"
+eplus = 1502140
+[[schedule.theaters]]
+region = "東京"
+name = "EX THEATER ARIAKE"
+size = "L"
+eplus = 1351470
+aliases = ["EXシアター有明"]
+[[schedule.theaters]]
+region = "東京"
+name = "TBS赤坂ACTシアター"
+size = "L"
+eplus = 1070370
+aliases = ["赤坂ACTシアター"]
+[[schedule.theaters]]
+region = "東京"
+name = "東京建物ブリリアホール"
+size = "L"
+eplus = 1700730
+aliases = ["東京建物 Brillia HALL"]
+[[schedule.theaters]]
+region = "東京"
+name = "東京国際フォーラム ホールC"
+size = "L"
+eplus = 1000122
+[[schedule.theaters]]
+region = "東京"
+name = "Kanadevia Hall"
+size = "L"
+eplus = 1120090
+aliases = ["カナデビアホール"]
+[[schedule.theaters]]
+region = "東京"
+name = "日本青年館ホール"
+size = "L"
+eplus = 1602330
+[[schedule.theaters]]
+region = "東京"
+name = "新国立劇場 中劇場"
+size = "L"
+eplus = 1510061
+[[schedule.theaters]]
+region = "東京"
+name = "東京建物 ぴあ シアター"
+size = "M"
+[[schedule.theaters]]
+region = "東京"
+name = "東京芸術劇場 プレイハウス"
+size = "M"
+eplus = 1710091
+[[schedule.theaters]]
+region = "東京"
+name = "THEATER MILANO-Za"
+size = "M"
+eplus = 1602890
+[[schedule.theaters]]
+region = "東京"
+name = "サンシャイン劇場"
+size = "M"
+eplus = 1700060
+[[schedule.theaters]]
+region = "東京"
+name = "シアターH"
+size = "M"
+eplus = 1400400
+[[schedule.theaters]]
+region = "東京"
+name = "天王洲 銀河劇場"
+size = "M"
+eplus = 1400010
+aliases = ["銀河劇場"]
+[[schedule.theaters]]
+region = "東京"
+name = "IMM THEATER"
+size = "M"
+eplus = 1120400
+[[schedule.theaters]]
+region = "東京"
+name = "ヒューリックホール東京"
+size = "M"
+eplus = 1000890
+[[schedule.theaters]]
+region = "東京"
+name = "THEATRE 1010"
+size = "M"
+eplus = 1200030
+aliases = ["シアター1010"]
+[[schedule.theaters]]
+region = "東京"
+name = "PARCO劇場"
+size = "M"
+eplus = 1500371
+[[schedule.theaters]]
+region = "東京"
+name = "世田谷パブリックシアター"
+size = "M"
+eplus = 1540080
+[[schedule.theaters]]
+region = "東京"
+name = "よみうり大手町ホール"
+size = "M"
+eplus = 1000560
+[[schedule.theaters]]
+region = "東京"
+name = "三越劇場"
+size = "M"
+eplus = 1030010
+[[schedule.theaters]]
+region = "東京"
+name = "紀伊國屋サザンシアター"
+size = "S"
+eplus = 1510010
+[[schedule.theaters]]
+region = "東京"
+name = "博品館劇場"
+size = "S"
+eplus = 1040200
+[[schedule.theaters]]
+region = "東京"
+name = "東京芸術劇場 シアターウエスト"
+size = "S"
+eplus = 1710093
+[[schedule.theaters]]
+region = "東京"
+name = "帝国劇場"
+size = "L"
+closed = ["2025-02-28", "2031-03-31", "建て替えのため休館（2030年度再開目標）"]
+[[schedule.theaters]]
+region = "東京（劇団四季）"
+name = "JR東日本四季劇場［春］"
+size = "L"
+shiki = true
+[[schedule.theaters]]
+region = "東京（劇団四季）"
+name = "JR東日本四季劇場［秋］"
+size = "L"
+shiki = true
+[[schedule.theaters]]
+region = "東京（劇団四季）"
+name = "電通四季劇場［海］"
+size = "L"
+shiki = true
+[[schedule.theaters]]
+region = "東京（劇団四季）"
+name = "有明四季劇場"
+size = "L"
+shiki = true
+[[schedule.theaters]]
+region = "東京（劇団四季）"
+name = "自由劇場"
+size = "M"
+shiki = true
+[[schedule.theaters]]
+region = "東京（劇団四季）"
+name = "舞浜アンフィシアター"
+size = "L"
+shiki = true
+[[schedule.theaters]]
+region = "名古屋"
+name = "MTG名古屋四季劇場"
+size = "L"
+shiki = true
+[[schedule.theaters]]
+region = "名古屋"
+name = "御園座"
+size = "L"
+eplus = 4601910
+[[schedule.theaters]]
+region = "名古屋"
+name = "愛知県芸術劇場 大ホール"
+size = "L"
+eplus = 4610010
+[[schedule.theaters]]
+region = "名古屋"
+name = "ナゴヤ劇場 by PARCO"
+size = "L"
+closed = ["2026-01-01", "2027-06-30", "開場前（2027年7月開場予定）"]
+[[schedule.theaters]]
+region = "大阪"
+name = "大阪四季劇場"
+size = "L"
+shiki = true
+[[schedule.theaters]]
+region = "大阪"
+name = "梅田芸術劇場 メインホール"
+size = "L"
+eplus = 5300290
+[[schedule.theaters]]
+region = "大阪"
+name = "梅田芸術劇場 シアター・ドラマシティ"
+size = "M"
+eplus = 5300190
+[[schedule.theaters]]
+region = "大阪"
+name = "SkyシアターMBS"
+size = "L"
+eplus = 5302070
+[[schedule.theaters]]
+region = "大阪"
+name = "新歌舞伎座"
+size = "L"
+eplus = 5420190
+[[schedule.theaters]]
+region = "大阪"
+name = "オリックス劇場"
+size = "L"
+eplus = 5500240
+[[schedule.theaters]]
+region = "兵庫"
+name = "宝塚大劇場"
+size = "L"
+eplus = 6650010
