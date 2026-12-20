@@ -156,10 +156,11 @@ DATA.theaters.forEach(th => {
     const period = s.p === "day" || s.p === "closed" ? `${fmtD(s.a)} 〜 ${fmtD(new Date(s.b - 864e5))}`
       : s.p === "month" ? `${s.a.getFullYear()}年${s.a.getMonth()+1}月${s.a.getMonth() !== new Date(s.b-864e5).getMonth() ? "〜" + (new Date(s.b-864e5).getMonth()+1) + "月" : ""}（日程未発表）`
       : `${s.a.getFullYear()}年${SEASON(s.a.getMonth())}（時期のみ発表）`;
+    const cast = (s.cast || []).map(n => n.replace(/^.*[:：]/, "")).filter(n => n && !/^※/.test(n));
     el.dataset.tip = `<b>${s.title}</b><br>${th.name}<br>${period}<br><span class="p">${s.genre}${CO[s.co] ? "・" + CO[s.co] : ""}</span>`
-      + (s.cast && s.cast.length ? `<br>出演: ${s.cast.join("、")}` : "")
+      + (cast.length ? `<br>出演: ${cast.slice(0, 15).join("、")}${cast.length > 15 ? ` ほか${cast.length - 15}人` : ""}` : "")
       + (s.note ? `<br><span class="p">${s.note}</span>` : "") + (s.src.length ? `<br><span class="p">出典: ${s.src.join("・")}</span>` : "");
-    el.dataset.url = s.url || "";
+    el.dataset.url = s.url || ""; el.dataset.short = shortT(s.title); el.dataset.cast = cast.length ? "1" : "";
     if (s.url && !TOUCH) el.onclick = () => window.open(s.url, "_blank", "noopener");
     track.appendChild(el);
   });
@@ -181,7 +182,8 @@ if (TOUCH) {   // スマホ：タップで下に詳細、そこから公式・�
   chart.addEventListener("click", e => {
     const b = e.target.closest(".bar"); if (!b) return;
     tip.innerHTML = `<span class="x" id="tipx">×</span>` + b.dataset.tip +
-      (b.dataset.url ? `<br><a href="${b.dataset.url}" target="_blank" rel="noopener">公式・販売ページを開く →</a>` : "");
+      (b.dataset.url ? `<br><a href="${b.dataset.url}" target="_blank" rel="noopener">公式・販売ページを開く →</a>` : "") +
+      (b.dataset.cast === "1" ? `<br><a href="../actors/#show=${encodeURIComponent(b.dataset.short)}">出演者の今後の出演予定 →</a>` : "");
     tip.style.display = "block";
     document.getElementById("tipx").onclick = () => tip.style.display = "none";
   });
