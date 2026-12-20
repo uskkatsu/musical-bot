@@ -364,8 +364,6 @@ region = "名古屋"
 name = "愛知県芸術劇場 大ホール"
 size = "L"
 eplus = 4610010
-official = "blocks"
-official_spec = { url = "https://www-stage.aac.pref.aichi.jp/event/", block = '<a href="detail/', title = 'blockTextImg06_text">([\s\S]*?)</p>', date = 'blockTextImg06_date">([\s\S]*?)</p>' }
 [[schedule.theaters]]
 region = "名古屋"
 name = "ナゴヤ劇場 by PARCO"
