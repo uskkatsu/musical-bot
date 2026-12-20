@@ -15,7 +15,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -37,6 +37,9 @@ jobs:
       - name: Long-range schedule
         continue-on-error: true
         run: python schedule.py
+      - name: Actors
+        continue-on-error: true
+        run: python actors.py
       - name: Ticket status (1 week)
         continue-on-error: true      # 販売状況の取得失敗でニュース側を止めない
         env:

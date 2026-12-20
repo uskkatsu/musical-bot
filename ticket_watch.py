@@ -503,7 +503,7 @@ th.show{{text-align:left;position:sticky;left:0;background:#fff}} th.show small{
 .closed,.before{{color:#888}} td.none{{background:#f6f6f6}} td.unk{{color:#777;background:#fafafa;text-align:left}} .g{{color:#8a7f70}}
 </style></head><body>
 <h1>主要劇場 向こう1週間の販売状況</h1>
-<p class="note">東名阪の主要劇場で今週上演中の舞台（劇場順。ミュージカル以外は［種別］付き、コンサート等は除外）。<a href="../schedule/">長期スケジュール</a><br>○あり △残りわずか ×その取扱先の予定枚数終了 －販売終了（当日券は劇場へ） 前＝発売前　／ 更新: {generated:%Y-%m-%d %H:%M} JST</p>
+<p class="note">東名阪の主要劇場で今週上演中の舞台（劇場順。ミュージカル以外は［種別］付き、コンサート等は除外）。<a href="../schedule/">長期スケジュール</a>・<a href="../actors/">俳優別</a><br>○あり △残りわずか ×その取扱先の予定枚数終了 －販売終了（当日券は劇場へ） 前＝発売前　／ 更新: {generated:%Y-%m-%d %H:%M} JST</p>
 <div class="wrap"><table><tr><th>作品</th>{th}</tr>
 {chr(10).join(rows)}
 </table></div>

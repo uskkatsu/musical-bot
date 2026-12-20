@@ -135,6 +135,7 @@ months_min = 12        # 最低でも何か月先まで表示するか
 months_max = 30        # 最長表示（これより先の予定は右端に「以降あり」）
 eplus_max_pages = 4    # e+ 会場ページを劇場ごとに何ページまで読むか（1ページ50公演回）
 musical_list_pages = 12  # ミュージカル判定に使う e+ ミュージカル一覧のページ数
+eplus_detail_max_fetch = 400   # e+作品ページ（ジャンル・出演者）の1回あたりの新規取得上限
 
 [[schedule.theaters]]
 region = "東京"
