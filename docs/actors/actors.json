@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-20T19:53+09:00",
- "today": "2026-12-20",
+ "generated": "2026-12-21T10:59+09:00",
+ "today": "2026-12-21",
  "start": "2026-12-01",
- "end": "2028-08-01",
+ "end": "2028-01-01",
  "actors": [
   {
    "name": "加藤和樹",
@@ -85,93 +85,6 @@
      "p": "month",
      "co": "other",
      "url": "https://www.umegei.com/phantom2027/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 8,
-   "musical": true
-  },
-  {
-   "name": "太田基裕",
-   "runs": [
-    {
-     "title": "ミュージカル『ジョン&ジェン』",
-     "t": "よみうり大手町ホール",
-     "from": "2026-12-04",
-     "to": "2026-12-20",
-     "p": "day",
-     "co": "other",
-     "url": "https://yomi.otemachi-hall.com/event/post_208.html",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ジョン&ジェン",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2026-12-24",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/3913560001-P0030006P021029?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『GHOST CLUB』",
-     "t": "シアタークリエ",
-     "from": "2027-02-20",
-     "to": "2027-03-01",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/ghostclub/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "メアリ・シェリー",
-     "t": "TBS赤坂ACTシアター",
-     "from": "2027-04-24",
-     "to": "2027-05-03",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4637290003-P0030002P021001?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル 『メアリ・シェリー』",
-     "t": "御園座",
-     "from": "2027-05-08",
-     "to": "2027-05-10",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month270508.html",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『メアリ・シェリー』",
-     "t": "博多座",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/170",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "メアリ・シェリー",
-     "t": "SkyシアターMBS",
-     "from": "2027-05-21",
-     "to": "2027-05-23",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4637290002-P0030001P021001?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『十二国記 -月の影 影の海-』ARENA LIVE",
-     "t": "東京ガーデンシアター",
-     "from": "2027-07-17",
-     "to": "2027-07-18",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/12kokuki_Live/",
      "genre": "ミュージカル"
     }
    ],
@@ -266,6 +179,83 @@
    "musical": true
   },
   {
+   "name": "太田基裕",
+   "runs": [
+    {
+     "title": "ジョン&ジェン",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2026-12-24",
+     "to": "2026-12-27",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/3913560001-P0030006P021029?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『GHOST CLUB』",
+     "t": "シアタークリエ",
+     "from": "2027-02-20",
+     "to": "2027-03-01",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/ghostclub/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "メアリ・シェリー",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-04-24",
+     "to": "2027-05-03",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4637290003-P0030002P021001?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル 『メアリ・シェリー』",
+     "t": "御園座",
+     "from": "2027-05-08",
+     "to": "2027-05-10",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.misonoza.co.jp/lineup/month270508.html",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『メアリ・シェリー』",
+     "t": "博多座",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/170",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "メアリ・シェリー",
+     "t": "SkyシアターMBS",
+     "from": "2027-05-21",
+     "to": "2027-05-23",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4637290002-P0030001P021001?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『十二国記 -月の影 影の海-』ARENA LIVE",
+     "t": "東京ガーデンシアター",
+     "from": "2027-07-17",
+     "to": "2027-07-18",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/12kokuki_Live/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 7,
+   "musical": true
+  },
+  {
    "name": "柚香光",
    "runs": [
     {
@@ -343,73 +333,6 @@
    "musical": true
   },
   {
-   "name": "小南満佑子",
-   "runs": [
-    {
-     "title": "The Cousin’s Story ミュージカルコンサート",
-     "t": "新宿文化センター 大ホール",
-     "from": "2027-03-10",
-     "to": "2027-03-10",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4642000001-P0030001P021001?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
-     "t": "博多座",
-     "from": "2027-04-21",
-     "to": "2027-04-29",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/141",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ファントム』2027年公演",
-     "t": "東京国際フォーラム ホールC",
-     "from": "2027-08-01",
-     "to": "2027-09-30",
-     "p": "month",
-     "co": "other",
-     "url": "https://www.umegei.com/phantom2027/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ファントム』2027年公演",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-09-01",
-     "to": "2027-10-31",
-     "p": "month",
-     "co": "other",
-     "url": "https://www.umegei.com/phantom2027/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 6,
-   "musical": true
-  },
-  {
    "name": "平間壮一",
    "runs": [
     {
@@ -477,8 +400,18 @@
    "musical": true
   },
   {
-   "name": "城田優",
+   "name": "小南満佑子",
    "runs": [
+    {
+     "title": "The Cousin’s Story ミュージカルコンサート",
+     "t": "新宿文化センター 大ホール",
+     "from": "2027-03-10",
+     "to": "2027-03-10",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4642000001-P0030001P021001?P1=0817",
+     "genre": "ミュージカル"
+    },
     {
      "title": "ミュージカル『RRR』",
      "t": "梅田芸術劇場 メインホール",
@@ -497,16 +430,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.hakataza.co.jp/lineup/141",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     },
     {
@@ -534,26 +457,26 @@
    "musical": true
   },
   {
-   "name": "平野綾",
+   "name": "明日海りお",
    "runs": [
     {
-     "title": "ミュージカル『ジョン&ジェン』",
-     "t": "よみうり大手町ホール",
-     "from": "2026-12-04",
-     "to": "2026-12-20",
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
      "p": "day",
      "co": "other",
-     "url": "https://yomi.otemachi-hall.com/event/post_208.html",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
      "genre": "ミュージカル"
     },
     {
-     "title": "ジョン&ジェン",
+     "title": "詩と音楽の光景-エレクトラ-",
      "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2026-12-24",
-     "to": "2026-12-27",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/3913560001-P0030006P021029?P1=0817",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     },
     {
@@ -903,6 +826,53 @@
    "musical": true
   },
   {
+   "name": "城田優",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
+     "t": "博多座",
+     "from": "2027-04-21",
+     "to": "2027-04-29",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/141",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『ファントム』2027年公演",
+     "t": "東京国際フォーラム ホールC",
+     "from": "2027-08-01",
+     "to": "2027-09-30",
+     "p": "month",
+     "co": "other",
+     "url": "https://www.umegei.com/phantom2027/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『ファントム』2027年公演",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-09-01",
+     "to": "2027-10-31",
+     "p": "month",
+     "co": "other",
+     "url": "https://www.umegei.com/phantom2027/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 4,
+   "musical": true
+  },
+  {
    "name": "大塚悠斗",
    "runs": [
     {
@@ -1138,6 +1108,53 @@
    "musical": true
   },
   {
+   "name": "平野綾",
+   "runs": [
+    {
+     "title": "ジョン&ジェン",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2026-12-24",
+     "to": "2026-12-27",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/3913560001-P0030006P021029?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "9 to 5",
+     "t": "日本青年館ホール",
+     "from": "2027-02-23",
+     "to": "2027-03-10",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4113650001-P0030014P021015?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "9 to 5",
+     "t": "SkyシアターMBS",
+     "from": "2027-03-19",
+     "to": "2027-03-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4113650001-P0030016P021004?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『9 to 5』",
+     "t": "御園座",
+     "from": "2027-03-26",
+     "to": "2027-03-28",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.misonoza.co.jp/lineup/month270326.html",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 4,
+   "musical": true
+  },
+  {
    "name": "廣瀬友祐",
    "runs": [
     {
@@ -1178,100 +1195,6 @@
      "p": "month",
      "co": "toho",
      "url": "https://www.tohostage.com/jojo/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 4,
-   "musical": true
-  },
-  {
-   "name": "彩風咲奈",
-   "runs": [
-    {
-     "title": "ミュージカル『ジョン&ジェン』",
-     "t": "よみうり大手町ホール",
-     "from": "2026-12-04",
-     "to": "2026-12-20",
-     "p": "day",
-     "co": "other",
-     "url": "https://yomi.otemachi-hall.com/event/post_208.html",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ジョン&ジェン",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2026-12-24",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/3913560001-P0030006P021029?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『LA VIOLETERA(ラ・ヴィオレテラ)』",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-02-12",
-     "to": "2027-02-17",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/schedule/1398",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『LA VIOLETERA(ラ・ヴィオレテラ)』",
-     "t": "東京建物ブリリアホール",
-     "from": "2027-02-23",
-     "to": "2027-02-28",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/schedule/1398",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 4,
-   "musical": true
-  },
-  {
-   "name": "明日海りお",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "9 to 5",
-     "t": "日本青年館ホール",
-     "from": "2027-02-23",
-     "to": "2027-03-10",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4113650001-P0030014P021015?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "9 to 5",
-     "t": "SkyシアターMBS",
-     "from": "2027-03-19",
-     "to": "2027-03-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4113650001-P0030016P021004?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『9 to 5』",
-     "t": "御園座",
-     "from": "2027-03-26",
-     "to": "2027-03-28",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month270326.html",
      "genre": "ミュージカル"
     }
    ],
@@ -1554,6 +1477,53 @@
      "p": "day",
      "co": "other",
      "url": "https://www.hakataza.co.jp/lineup/170",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 4,
+   "musical": true
+  },
+  {
+   "name": "渡邉蒼",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『スウィーニー・トッド フリート街の悪魔の理髪師』",
+     "t": "東京国際フォーラム ホールC",
+     "from": "2027-03-16",
+     "to": "2027-03-28",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.t-i-forum.co.jp/visitors/event/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "スウィーニー・トッド フリート街の悪魔の理髪師",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-04-17",
+     "to": "2027-04-18",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/3983770003-P0030008P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -1998,81 +1968,7 @@
    "musical": true
   },
   {
-   "name": "ジュリアン",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
-     "t": "博多座",
-     "from": "2027-04-21",
-     "to": "2027-04-29",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/141",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
    "name": "チャンヘ",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
-     "t": "博多座",
-     "from": "2027-04-21",
-     "to": "2027-04-29",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/141",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
-   "name": "トラウデン直美",
    "runs": [
     {
      "title": "ミュージカル『RRR』",
@@ -2731,43 +2627,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
-   "name": "和田琢磨",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
-     "t": "博多座",
-     "from": "2027-04-21",
-     "to": "2027-04-29",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/141",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     }
    ],
@@ -3515,43 +3374,6 @@
    "musical": true
   },
   {
-   "name": "尾上松也",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
-     "t": "博多座",
-     "from": "2027-04-21",
-     "to": "2027-04-29",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/141",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
    "name": "山崎育三郎",
    "runs": [
     {
@@ -3922,6 +3744,43 @@
    "musical": true
   },
   {
+   "name": "彩風咲奈",
+   "runs": [
+    {
+     "title": "ジョン&ジェン",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2026-12-24",
+     "to": "2026-12-27",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/3913560001-P0030006P021029?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "『LA VIOLETERA(ラ・ヴィオレテラ)』",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-02-12",
+     "to": "2027-02-17",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/schedule/1398",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "『LA VIOLETERA(ラ・ヴィオレテラ)』",
+     "t": "東京建物ブリリアホール",
+     "from": "2027-02-23",
+     "to": "2027-02-28",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/schedule/1398",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
    "name": "後藤晋彦",
    "runs": [
     {
@@ -4256,43 +4115,6 @@
   },
   {
    "name": "松島蘭",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
-     "t": "博多座",
-     "from": "2027-04-21",
-     "to": "2027-04-29",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/141",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
-   "name": "松崎悠希",
    "runs": [
     {
      "title": "ミュージカル『RRR』",
@@ -4951,43 +4773,6 @@
      "p": "day",
      "co": "other",
      "url": "https://theatre-orb.com/lineup/27_magicians-elephant/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
-   "name": "渡邉蒼",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『スウィーニー・トッド フリート街の悪魔の理髪師』",
-     "t": "東京国際フォーラム ホールC",
-     "from": "2027-03-16",
-     "to": "2027-03-28",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.t-i-forum.co.jp/visitors/event/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "スウィーニー・トッド フリート街の悪魔の理髪師",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-04-17",
-     "to": "2027-04-18",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/3983770003-P0030008P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -6068,73 +5853,36 @@
    "musical": true
   },
   {
-   "name": "高岡早紀",
+   "name": "高山裕生",
    "runs": [
     {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
+     "title": "ミュージカル『モンティ・パイソンのSPAMALOT』",
+     "t": "EX THEATER ARIAKE",
+     "from": "2027-01-06",
+     "to": "2027-01-31",
      "p": "day",
      "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
+     "url": "https://www.spamalot.jp/",
      "genre": "ミュージカル"
     },
     {
-     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
-     "t": "博多座",
-     "from": "2027-04-21",
-     "to": "2027-04-29",
+     "title": "モンティ・パイソンのSPAMALOT",
+     "t": "オリックス劇場",
+     "from": "2027-02-05",
+     "to": "2027-02-08",
      "p": "day",
      "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/141",
+     "url": "https://eplus.jp/sf/detail/0642060001-P0030024P021006?P1=0817",
      "genre": "ミュージカル"
     },
     {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
+     "title": "RIKA RISE",
+     "t": "よみうり大手町ホール",
+     "from": "2027-03-13",
+     "to": "2027-03-14",
      "p": "day",
      "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
-   "name": "高野菜々",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
-     "t": "博多座",
-     "from": "2027-04-21",
-     "to": "2027-04-29",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/141",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
+     "url": "https://eplus.jp/sf/detail/3571290001-P0030003P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -6317,33 +6065,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/schedule/1398",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "UENO",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     }
    ],
@@ -6594,6 +6315,33 @@
    "musical": true
   },
   {
+   "name": "キムラ緑子",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "グロリア",
    "runs": [
     {
@@ -6614,6 +6362,33 @@
      "p": "day",
      "co": "other",
      "url": "https://horipro-stage.jp/stage/jacktheripper2026/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "ジュリアン",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
+     "t": "博多座",
+     "from": "2027-04-21",
+     "to": "2027-04-29",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/141",
      "genre": "ミュージカル"
     }
    ],
@@ -6722,6 +6497,33 @@
      "p": "day",
      "co": "other",
      "url": "https://theatre-orb.com/lineup/27_kinkyboots/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "トラウデン直美",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
+     "t": "博多座",
+     "from": "2027-04-21",
+     "to": "2027-04-29",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/141",
      "genre": "ミュージカル"
     }
    ],
@@ -6857,6 +6659,33 @@
      "p": "day",
      "co": "other",
      "url": "https://horipro-stage.jp/stage/jacktheripper2026/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "ユーリック武蔵",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -7053,6 +6882,33 @@
    "musical": true
   },
   {
+   "name": "上條駿",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "上田一豪",
    "runs": [
     {
@@ -7127,6 +6983,33 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/2787340001-P0030004P021014?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "中尾明慶",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -7235,33 +7118,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "丸山果里菜",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     }
    ],
@@ -7431,6 +7287,33 @@
    "musical": true
   },
   {
+   "name": "俵和也",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "元木聖也",
    "runs": [
     {
@@ -7451,6 +7334,33 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/4638540001-P0030002P021028?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "元榮菜摘",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -7802,6 +7712,33 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "和田琢磨",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
+     "t": "博多座",
+     "from": "2027-04-21",
+     "to": "2027-04-29",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/141",
      "genre": "ミュージカル"
     }
    ],
@@ -8187,6 +8124,33 @@
    "musical": true
   },
   {
+   "name": "安福毅",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "安西慎太郎",
    "runs": [
     {
@@ -8430,6 +8394,33 @@
    "musical": true
   },
   {
+   "name": "尾上松也",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
+     "t": "博多座",
+     "from": "2027-04-21",
+     "to": "2027-04-29",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/141",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "山下幸輝",
    "runs": [
     {
@@ -8484,33 +8475,6 @@
    "musical": true
   },
   {
-   "name": "山崎玲奈",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "山田美貴",
    "runs": [
     {
@@ -8531,6 +8495,33 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/0642060001-P0030024P021006?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "山西惇",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -8754,6 +8745,33 @@
    "musical": true
   },
   {
+   "name": "徳重聡",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "感音",
    "runs": [
     {
@@ -8909,33 +8927,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "星駿成",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     }
    ],
@@ -9240,6 +9231,33 @@
    "musical": true
   },
   {
+   "name": "松崎悠希",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
+     "t": "博多座",
+     "from": "2027-04-21",
+     "to": "2027-04-29",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/141",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "松本ユキ子",
    "runs": [
     {
@@ -9324,13 +9342,13 @@
    "name": "松村雄基",
    "runs": [
     {
-     "title": "ALICE ~不思議の国のアリスより~",
+     "title": "ミュージカル「ALICE ~不思議の国のアリスより~」東京公演",
      "t": "シアターH",
      "from": "2027-02-11",
      "to": "2027-02-14",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/1859830001-P0030022P021001?P1=0817",
+     "url": "https://www.nib.jp/nib_nagasaki/alice/tokyo/",
      "genre": "ミュージカル"
     },
     {
@@ -9449,6 +9467,33 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/fourminutesjp/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "栗山絵美",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -9638,33 +9683,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "武井ダマセノ瑠珂",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     }
    ],
@@ -9881,6 +9899,33 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/schedule/1398",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "湊陽奈",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -10131,6 +10176,33 @@
    "musical": true
   },
   {
+   "name": "町屋美咲",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "畠中洋",
    "runs": [
     {
@@ -10205,6 +10277,33 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/schedule/1398",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "真琴つばさ",
+   "runs": [
+    {
+     "title": "ミュージカル『ヘブン・キャン・ウェイト』",
+     "t": "EX THEATER ARIAKE",
+     "from": "2027-03-09",
+     "to": "2027-03-28",
+     "p": "day",
+     "co": "other",
+     "url": "https://tdp.tv-asahi.co.jp/heavencanwait/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "RIKA RISE",
+     "t": "よみうり大手町ホール",
+     "from": "2027-03-13",
+     "to": "2027-03-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/3571290001-P0030003P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -10428,60 +10527,6 @@
    "musical": true
   },
   {
-   "name": "福澤果歩",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "福田龍世",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "立石俊樹",
    "runs": [
     {
@@ -10583,6 +10628,33 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/schedule/1398",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "紫吹淳",
+   "runs": [
+    {
+     "title": "リーディングドラマ「ナビレラ」",
+     "t": "シアターH",
+     "from": "2027-03-03",
+     "to": "2027-03-07",
+     "p": "day",
+     "co": "other",
+     "url": "https://ml-geki.com/navillera/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "RIKA RISE",
+     "t": "よみうり大手町ホール",
+     "from": "2027-03-13",
+     "to": "2027-03-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/3571290001-P0030003P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -11076,6 +11148,33 @@
    "musical": true
   },
   {
+   "name": "豊原江理佳",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "豊田由佳乃",
    "runs": [
     {
@@ -11346,7 +11445,7 @@
    "musical": true
   },
   {
-   "name": "饗庭梨衣花",
+   "name": "高岡早紀",
    "runs": [
     {
      "title": "ミュージカル『RRR』",
@@ -11359,40 +11458,13 @@
      "genre": "ミュージカル"
     },
     {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
+     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
+     "t": "博多座",
+     "from": "2027-04-21",
+     "to": "2027-04-29",
      "p": "day",
      "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "高山裕生",
-   "runs": [
-    {
-     "title": "ミュージカル『モンティ・パイソンのSPAMALOT』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2027-01-06",
-     "to": "2027-01-31",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.spamalot.jp/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "モンティ・パイソンのSPAMALOT",
-     "t": "オリックス劇場",
-     "from": "2027-02-05",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/0642060001-P0030024P021006?P1=0817",
+     "url": "https://www.hakataza.co.jp/lineup/141",
      "genre": "ミュージカル"
     }
    ],
@@ -11427,33 +11499,6 @@
    "musical": true
   },
   {
-   "name": "高澤礁太",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "高田龍成",
    "runs": [
     {
@@ -11481,26 +11526,26 @@
    "musical": true
   },
   {
-   "name": "高野洸",
+   "name": "高野菜々",
    "runs": [
     {
-     "title": "ミュージカル『ジョン&ジェン』",
-     "t": "よみうり大手町ホール",
-     "from": "2026-12-04",
-     "to": "2026-12-20",
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
      "p": "day",
      "co": "other",
-     "url": "https://yomi.otemachi-hall.com/event/post_208.html",
+     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     },
     {
-     "title": "ジョン&ジェン",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2026-12-24",
-     "to": "2026-12-27",
+     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
+     "t": "博多座",
+     "from": "2027-04-21",
+     "to": "2027-04-29",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/3913560001-P0030006P021029?P1=0817",
+     "url": "https://www.hakataza.co.jp/lineup/141",
      "genre": "ミュージカル"
     }
    ],
@@ -11572,6 +11617,23 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/4620530001-P0030002P021003?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "Band",
+   "runs": [
+    {
+     "title": "RIKA RISE",
+     "t": "よみうり大手町ホール",
+     "from": "2027-03-13",
+     "to": "2027-03-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/3571290001-P0030003P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -11681,6 +11743,23 @@
    "musical": true
   },
   {
+   "name": "Forest",
+   "runs": [
+    {
+     "title": "RIKA RISE",
+     "t": "よみうり大手町ホール",
+     "from": "2027-03-13",
+     "to": "2027-03-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/3571290001-P0030003P021001?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "GUESTゲスト",
    "runs": [
     {
@@ -11691,6 +11770,23 @@
      "p": "day",
      "co": "toho",
      "url": "https://www.tohostage.com/12kokuki_Live/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "Gentle",
+   "runs": [
+    {
+     "title": "RIKA RISE",
+     "t": "よみうり大手町ホール",
+     "from": "2027-03-13",
+     "to": "2027-03-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/3571290001-P0030003P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -11759,6 +11855,23 @@
      "p": "day",
      "co": "other",
      "url": "https://musical-doriangray.jp/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "Jazz",
+   "runs": [
+    {
+     "title": "RIKA RISE",
+     "t": "よみうり大手町ホール",
+     "from": "2027-03-13",
+     "to": "2027-03-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/3571290001-P0030003P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -11871,13 +11984,13 @@
    "name": "ROLLY",
    "runs": [
     {
-     "title": "ALICE ~不思議の国のアリスより~",
+     "title": "ミュージカル「ALICE ~不思議の国のアリスより~」東京公演",
      "t": "シアターH",
      "from": "2027-02-11",
      "to": "2027-02-14",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/1859830001-P0030022P021001?P1=0817",
+     "url": "https://www.nib.jp/nib_nagasaki/alice/tokyo/",
      "genre": "ミュージカル"
     }
    ],
@@ -12014,6 +12127,23 @@
      "p": "day",
      "co": "other",
      "url": "https://musical-doriangray.jp/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "UENO",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     }
    ],
@@ -12667,23 +12797,6 @@
    "musical": true
   },
   {
-   "name": "キムラ緑子",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "キャサリン夫人",
    "runs": [
     {
@@ -12711,6 +12824,40 @@
      "p": "month",
      "co": "other",
      "url": "https://www.shochiku.co.jp/play/schedules/detail/202705_enbujo/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "キャリー・ホープ・フレッチャー",
+   "runs": [
+    {
+     "title": "Broadway Icons in Concert",
+     "t": "Kanadevia Hall",
+     "from": "2027-02-26",
+     "to": "2027-02-27",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4612630001-P0030001P021002?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "キリアン・ドネリー",
+   "runs": [
+    {
+     "title": "Broadway Icons in Concert",
+     "t": "Kanadevia Hall",
+     "from": "2027-02-26",
+     "to": "2027-02-27",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4612630001-P0030001P021002?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -12847,6 +12994,23 @@
      "p": "month",
      "co": "other",
      "url": "https://www.shochiku.co.jp/play/schedules/detail/202705_enbujo/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "ケリー・エリス",
+   "runs": [
+    {
+     "title": "Broadway Icons in Concert",
+     "t": "Kanadevia Hall",
+     "from": "2027-02-26",
+     "to": "2027-02-27",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4612630001-P0030001P021002?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -13204,6 +13368,23 @@
      "p": "day",
      "co": "other",
      "url": "https://www.shochiku.co.jp/play/schedules/detail/2702_enbujo/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "ジョン・オーウェン=ジョーンズ",
+   "runs": [
+    {
+     "title": "Broadway Icons in Concert",
+     "t": "Kanadevia Hall",
+     "from": "2027-02-26",
+     "to": "2027-02-27",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4612630001-P0030001P021002?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -13993,23 +14174,6 @@
    "musical": true
   },
   {
-   "name": "ユーリック武蔵",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "ラーマ",
    "runs": [
     {
@@ -14265,23 +14429,6 @@
    "musical": true
   },
   {
-   "name": "上條駿",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "上田竜也",
    "runs": [
     {
@@ -14367,23 +14514,6 @@
    "musical": true
   },
   {
-   "name": "中尾明慶",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "中島祐太",
    "runs": [
     {
@@ -14445,6 +14575,23 @@
      "p": "month",
      "co": "other",
      "url": "https://www.shochiku.co.jp/play/schedules/detail/202705_enbujo/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "丸山果里菜",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     }
    ],
@@ -14928,23 +15075,6 @@
    "musical": true
   },
   {
-   "name": "俵和也",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "個人情報保護方針",
    "runs": [
     {
@@ -14955,23 +15085,6 @@
      "p": "month",
      "co": "other",
      "url": "https://www.shochiku.co.jp/play/schedules/detail/202705_enbujo/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "元榮菜摘",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
      "genre": "ミュージカル"
     }
    ],
@@ -15424,13 +15537,13 @@
    "name": "吉田仁人",
    "runs": [
     {
-     "title": "ナビレラ",
+     "title": "リーディングドラマ「ナビレラ」",
      "t": "シアターH",
      "from": "2027-03-03",
      "to": "2027-03-07",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/4618780001-P0030002P021005?P1=0817",
+     "url": "https://ml-geki.com/navillera/",
      "genre": "ミュージカル"
     }
    ],
@@ -15492,13 +15605,13 @@
    "name": "吉田要士",
    "runs": [
     {
-     "title": "ALICE ~不思議の国のアリスより~",
+     "title": "ミュージカル「ALICE ~不思議の国のアリスより~」東京公演",
      "t": "シアターH",
      "from": "2027-02-11",
      "to": "2027-02-14",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/1859830001-P0030022P021001?P1=0817",
+     "url": "https://www.nib.jp/nib_nagasaki/alice/tokyo/",
      "genre": "ミュージカル"
     }
    ],
@@ -15628,13 +15741,13 @@
    "name": "土屋アンナ",
    "runs": [
     {
-     "title": "ALICE ~不思議の国のアリスより~",
+     "title": "ミュージカル「ALICE ~不思議の国のアリスより~」東京公演",
      "t": "シアターH",
      "from": "2027-02-11",
      "to": "2027-02-14",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/1859830001-P0030022P021001?P1=0817",
+     "url": "https://www.nib.jp/nib_nagasaki/alice/tokyo/",
      "genre": "ミュージカル"
     }
    ],
@@ -15958,23 +16071,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/4608140001-P0030001P021003?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "安福毅",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
      "genre": "ミュージカル"
     }
    ],
@@ -16339,6 +16435,23 @@
    "musical": true
   },
   {
+   "name": "山崎玲奈",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "山本亨",
    "runs": [
     {
@@ -16366,23 +16479,6 @@
      "p": "day",
      "co": "toho",
      "url": "https://www.tohostage.com/lacage/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "山西惇",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
      "genre": "ミュージカル"
     }
    ],
@@ -16536,6 +16632,23 @@
      "p": "day",
      "co": "other",
      "url": "https://www.misonoza.co.jp/lineup/month261225.html",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "岩切正一郎",
+   "runs": [
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -16791,23 +16904,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3432640002-P0030002P021007?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "徳重聡",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
      "genre": "ミュージカル"
     }
    ],
@@ -17104,6 +17200,23 @@
    "musical": true
   },
   {
+   "name": "星駿成",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "映画の世界",
    "runs": [
     {
@@ -17148,6 +17261,23 @@
      "p": "month",
      "co": "other",
      "url": "https://www.shochiku.co.jp/play/schedules/detail/202705_enbujo/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "映美くらら",
+   "runs": [
+    {
+     "title": "RIKA RISE",
+     "t": "よみうり大手町ホール",
+     "from": "2027-03-13",
+     "to": "2027-03-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/3571290001-P0030003P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -17818,23 +17948,6 @@
    "musical": true
   },
   {
-   "name": "栗山絵美",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "株主メモ",
    "runs": [
     {
@@ -18049,6 +18162,23 @@
      "p": "month",
      "co": "other",
      "url": "https://www.shochiku.co.jp/play/schedules/detail/202705_enbujo/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "武井ダマセノ瑠珂",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     }
    ],
@@ -18464,23 +18594,6 @@
    "musical": true
   },
   {
-   "name": "湊陽奈",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "溝渕俊介",
    "runs": [
     {
@@ -18705,13 +18818,13 @@
    "name": "田中夢羽",
    "runs": [
     {
-     "title": "ALICE ~不思議の国のアリスより~",
+     "title": "ミュージカル「ALICE ~不思議の国のアリスより~」東京公演",
      "t": "シアターH",
      "from": "2027-02-11",
      "to": "2027-02-14",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/1859830001-P0030022P021001?P1=0817",
+     "url": "https://www.nib.jp/nib_nagasaki/alice/tokyo/",
      "genre": "ミュージカル"
     }
    ],
@@ -18797,23 +18910,6 @@
      "p": "day",
      "co": "other",
      "url": "https://theatre-orb.com/lineup/27_magicians-elephant/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "町屋美咲",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
      "genre": "ミュージカル"
     }
    ],
@@ -18950,23 +19046,6 @@
      "p": "day",
      "co": "toho",
      "url": "https://www.tohostage.com/shunkinsho/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "真琴つばさ",
-   "runs": [
-    {
-     "title": "ミュージカル『ヘブン・キャン・ウェイト』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2027-03-09",
-     "to": "2027-03-28",
-     "p": "day",
-     "co": "other",
-     "url": "https://tdp.tv-asahi.co.jp/heavencanwait/",
      "genre": "ミュージカル"
     }
    ],
@@ -19178,6 +19257,40 @@
    "musical": true
   },
   {
+   "name": "福澤果歩",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "福田龍世",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "福間むつみ",
    "runs": [
     {
@@ -19239,23 +19352,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.misonoza.co.jp/lineup/month261225.html",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "紫吹淳",
-   "runs": [
-    {
-     "title": "ナビレラ",
-     "t": "シアターH",
-     "from": "2027-03-03",
-     "to": "2027-03-07",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4618780001-P0030002P021005?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -19691,13 +19787,13 @@
    "name": "藤田朋子",
    "runs": [
     {
-     "title": "ALICE ~不思議の国のアリスより~",
+     "title": "ミュージカル「ALICE ~不思議の国のアリスより~」東京公演",
      "t": "シアターH",
      "from": "2027-02-11",
      "to": "2027-02-14",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/1859830001-P0030022P021001?P1=0817",
+     "url": "https://www.nib.jp/nib_nagasaki/alice/tokyo/",
      "genre": "ミュージカル"
     }
    ],
@@ -19817,23 +19913,6 @@
      "p": "day",
      "co": "other",
      "url": "https://theatre-orb.com/lineup/27_magicians-elephant/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "豊原江理佳",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
      "genre": "ミュージカル"
     }
    ],
@@ -20269,13 +20348,30 @@
    "name": "風間杜夫",
    "runs": [
     {
-     "title": "ナビレラ",
+     "title": "リーディングドラマ「ナビレラ」",
      "t": "シアターH",
      "from": "2027-03-03",
      "to": "2027-03-07",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/4618780001-P0030002P021005?P1=0817",
+     "url": "https://ml-geki.com/navillera/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "饗庭梨衣花",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     }
    ],
@@ -20368,6 +20464,40 @@
    "musical": true
   },
   {
+   "name": "高橋亜子",
+   "runs": [
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "高橋伊久磨",
+   "runs": [
+    {
+     "title": "RIKA RISE",
+     "t": "よみうり大手町ホール",
+     "from": "2027-03-13",
+     "to": "2027-03-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/3571290001-P0030003P021001?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "高橋佑大朗",
    "runs": [
     {
@@ -20385,6 +20515,23 @@
    "musical": true
   },
   {
+   "name": "高澤礁太",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "高田正人",
    "runs": [
     {
@@ -20395,6 +20542,23 @@
      "p": "day",
      "co": "other",
      "url": "https://www.t-i-forum.co.jp/visitors/event/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "高野洸",
+   "runs": [
+    {
+     "title": "ジョン&ジェン",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2026-12-24",
+     "to": "2026-12-27",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/3913560001-P0030006P021029?P1=0817",
      "genre": "ミュージカル"
     }
    ],

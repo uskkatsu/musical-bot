@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-20T19:53+09:00",
- "today": "2026-12-20",
+ "generated": "2026-12-21T10:59+09:00",
+ "today": "2026-12-21",
  "start": "2026-12-01",
- "end": "2028-08-01",
+ "end": "2028-01-01",
  "theaters": [
   {
    "region": "東京",
@@ -933,8 +933,13 @@
    ],
    "url": "https://eplus.jp/sf/detail/4612630001-P0030001P021002?P1=0817",
    "note": "",
-   "genre": "コンサート",
-   "cast": [],
+   "genre": "ミュージカル",
+   "cast": [
+    "ジョン・オーウェン=ジョーンズ",
+    "ケリー・エリス",
+    "キリアン・ドネリー",
+    "キャリー・ホープ・フレッチャー"
+   ],
    "beyond": false
   },
   {
@@ -1007,14 +1012,14 @@
   {
    "t": "PARCO劇場",
    "title": "ずらかるやつら",
-   "from": "2026-12-19",
+   "from": "2026-12-20",
    "to": "2026-12-28",
    "p": "day",
    "co": "other",
    "src": [
     "e+"
    ],
-   "url": "https://eplus.jp/sf/detail/4602280001-P0030001P021014?P1=0817",
+   "url": "https://eplus.jp/sf/detail/4602280001-P0030001P021015?P1=0817",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -1381,12 +1386,11 @@
    "p": "day",
    "co": "other",
    "src": [
-    "e+",
     "劇場公式"
    ],
    "url": "https://homecomings.jp/live/2446/",
    "note": "",
-   "genre": "コンサート",
+   "genre": "演劇・その他",
    "cast": [],
    "beyond": false
   },
@@ -1545,7 +1549,6 @@
    "p": "day",
    "co": "other",
    "src": [
-    "e+",
     "劇場公式"
    ],
    "url": "https://narikomaya.jp/jishikoen/",
@@ -1557,14 +1560,14 @@
   {
    "t": "THEATRE 1010",
    "title": "小松亮太&オルケスタ・ティピカ アルゼンチンタンゴ日本渡来100周年 スペシャルゲスト:クミコ(シャンソン歌手)",
-   "from": "2026-12-19",
+   "from": "2026-12-20",
    "to": "2026-12-20",
    "p": "day",
    "co": "other",
    "src": [
     "e+"
    ],
-   "url": "https://eplus.jp/sf/detail/3228370002-P0030003P021002?P1=0817",
+   "url": "https://eplus.jp/sf/detail/3228370002-P0030003P021001?P1=0817",
    "note": "",
    "genre": "コンサート",
    "cast": [],
@@ -1653,16 +1656,15 @@
   },
   {
    "t": "よみうり大手町ホール",
-   "title": "ミュージカル『ジョン&ジェン』",
-   "from": "2026-12-04",
+   "title": "ジョン&ジェン",
+   "from": "2026-12-20",
    "to": "2026-12-20",
    "p": "day",
    "co": "other",
    "src": [
-    "e+",
-    "劇場公式"
+    "e+"
    ],
-   "url": "https://yomi.otemachi-hall.com/event/post_208.html",
+   "url": "https://eplus.jp/sf/detail/3913560001-P0030005P021007?P1=0817",
    "note": "",
    "genre": "ミュージカル",
    "cast": [
@@ -1765,8 +1767,18 @@
    ],
    "url": "https://eplus.jp/sf/detail/3571290001-P0030003P021001?P1=0817",
    "note": "",
-   "genre": "コンサート",
-   "cast": [],
+   "genre": "ミュージカル",
+   "cast": [
+    "紫吹淳",
+    "真琴つばさ",
+    "映美くらら",
+    "高橋伊久磨",
+    "高山裕生",
+    "Gentle",
+    "Forest",
+    "Jazz",
+    "Band"
+   ],
    "beyond": false
   },
   {
@@ -1798,22 +1810,6 @@
    "url": "https://eplus.jp/sf/detail/3756900016-P0030026P021001?P1=0817",
    "note": "",
    "genre": "演芸",
-   "cast": [],
-   "beyond": false
-  },
-  {
-   "t": "オリックス劇場",
-   "title": "syudou",
-   "from": "2026-12-19",
-   "to": "2026-12-19",
-   "p": "day",
-   "co": "other",
-   "src": [
-    "e+"
-   ],
-   "url": "https://eplus.jp/sf/detail/3789170001-P0030018P021001?P1=0817",
-   "note": "",
-   "genre": "コンサート",
    "cast": [],
    "beyond": false
   },
@@ -2027,14 +2023,14 @@
   {
    "t": "サンシャイン劇場",
    "title": "北の島から",
-   "from": "2026-12-19",
+   "from": "2026-12-20",
    "to": "2026-12-20",
    "p": "day",
    "co": "other",
    "src": [
     "e+"
    ],
-   "url": "https://eplus.jp/sf/detail/1049790001-P0030145P021004?P1=0817",
+   "url": "https://eplus.jp/sf/detail/1049790001-P0030145P021005?P1=0817",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -2150,15 +2146,16 @@
   },
   {
    "t": "シアターH",
-   "title": "文豪とアルケミスト 逆光者ノ残響(カルテット)",
+   "title": "舞台「文豪とアルケミスト 逆光者ノ残響(カルテット)」",
    "from": "2027-01-29",
    "to": "2027-02-07",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/4598160001-P0030001P021013?P1=0817",
+   "url": "https://bunal-butai.com/",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -2166,15 +2163,16 @@
   },
   {
    "t": "シアターH",
-   "title": "ALICE ~不思議の国のアリスより~",
+   "title": "ミュージカル「ALICE ~不思議の国のアリスより~」東京公演",
    "from": "2027-02-11",
    "to": "2027-02-14",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/1859830001-P0030022P021001?P1=0817",
+   "url": "https://www.nib.jp/nib_nagasaki/alice/tokyo/",
    "note": "",
    "genre": "ミュージカル",
    "cast": [
@@ -2189,15 +2187,16 @@
   },
   {
    "t": "シアターH",
-   "title": "ナビレラ",
+   "title": "リーディングドラマ「ナビレラ」",
    "from": "2027-03-03",
    "to": "2027-03-07",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/4618780001-P0030002P021005?P1=0817",
+   "url": "https://ml-geki.com/navillera/",
    "note": "",
    "genre": "ミュージカル",
    "cast": [
@@ -2205,6 +2204,70 @@
     "紫吹淳",
     "風間杜夫"
    ],
+   "beyond": false
+  },
+  {
+   "t": "シアターH",
+   "title": "2.5次元ダンスライブ「ツキウタ。」ステージ 10th anniversary Beyond the Harvest Moon",
+   "from": "2027-03-26",
+   "to": "2027-03-28",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://tsukino-pro.com/event/event-tsukista10th/",
+   "note": "",
+   "genre": "コンサート",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "シアターH",
+   "title": "ミュージカル『薄桜鬼 真改』風間千景 篇",
+   "from": "2027-04-10",
+   "to": "2027-04-18",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://www.marv.jp/special/m-hakuoki/",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "シアターH",
+   "title": "舞台『魔道祖師』残響編",
+   "from": "2027-06-04",
+   "to": "2027-06-13",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://stage.mdzs.jp",
+   "note": "",
+   "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "シアターH",
+   "title": "舞台「幻想水滸伝-デュナン統一戦争篇-」",
+   "from": "2027-07-03",
+   "to": "2027-07-19",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://suikoden-stage.com/",
+   "note": "",
+   "genre": "演劇・その他",
+   "cast": [],
    "beyond": false
   },
   {
@@ -2275,6 +2338,7 @@
    "p": "day",
    "co": "toho",
    "src": [
+    "e+",
     "東宝"
    ],
    "url": "https://www.tohostage.com/relatively_speaking/",
@@ -2291,6 +2355,7 @@
    "p": "day",
    "co": "toho",
    "src": [
+    "e+",
     "東宝"
    ],
    "url": "https://www.tohostage.com/shunkinsho/",
@@ -2314,6 +2379,7 @@
    "p": "day",
    "co": "toho",
    "src": [
+    "e+",
     "東宝"
    ],
    "url": "https://www.tohostage.com/nostalgic_cabaret/",
@@ -2354,22 +2420,6 @@
    "url": "",
    "note": "",
    "genre": "演劇・その他",
-   "cast": [],
-   "beyond": false
-  },
-  {
-   "t": "ヒューリックホール東京",
-   "title": "TEE",
-   "from": "2026-12-19",
-   "to": "2026-12-19",
-   "p": "day",
-   "co": "other",
-   "src": [
-    "e+"
-   ],
-   "url": "https://eplus.jp/sf/detail/0487910001-P0030127P021001?P1=0817",
-   "note": "",
-   "genre": "コンサート",
    "cast": [],
    "beyond": false
   },
@@ -2728,14 +2778,14 @@
   {
    "t": "三越劇場",
    "title": "望まぬ路線変更",
-   "from": "2026-12-19",
+   "from": "2026-12-20",
    "to": "2026-12-20",
    "p": "day",
    "co": "other",
    "src": [
     "e+"
    ],
-   "url": "https://eplus.jp/sf/detail/4631800001-P0030001P021003?P1=0817",
+   "url": "https://eplus.jp/sf/detail/4631800001-P0030001P021004?P1=0817",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -2966,14 +3016,14 @@
   {
    "t": "博品館劇場",
    "title": "ほっぺちゃん",
-   "from": "2026-12-19",
+   "from": "2026-12-20",
    "to": "2026-12-20",
    "p": "day",
    "co": "other",
    "src": [
     "e+"
    ],
-   "url": "https://eplus.jp/sf/detail/4616800001-P0030001P021002?P1=0817",
+   "url": "https://eplus.jp/sf/detail/4616800001-P0030001P021003?P1=0817",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -4283,14 +4333,14 @@
   {
    "t": "愛知県芸術劇場 大ホール",
    "title": "三浦大知",
-   "from": "2026-12-19",
+   "from": "2026-12-20",
    "to": "2026-12-20",
    "p": "day",
    "co": "other",
    "src": [
     "e+"
    ],
-   "url": "https://eplus.jp/sf/detail/0115690001-P0030334P021002?P1=0817",
+   "url": "https://eplus.jp/sf/detail/0115690001-P0030334P021001?P1=0817",
    "note": "",
    "genre": "コンサート",
    "cast": [],
@@ -4738,14 +4788,14 @@
   {
    "t": "新国立劇場 小劇場",
    "title": "ミノタウロスの皿",
-   "from": "2026-12-19",
+   "from": "2026-12-20",
    "to": "2026-12-28",
    "p": "day",
    "co": "other",
    "src": [
     "e+"
    ],
-   "url": "https://eplus.jp/sf/detail/4583990002-P0030002P021003?P1=0817",
+   "url": "https://eplus.jp/sf/detail/4583990002-P0030002P021008?P1=0817",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -4803,7 +4853,7 @@
    "t": "新国立劇場 小劇場",
    "title": "ナハトラント~ずっと夜の国~",
    "from": "2027-03-09",
-   "to": "2027-03-20",
+   "to": "2027-03-22",
    "p": "day",
    "co": "other",
    "src": [
@@ -4818,14 +4868,14 @@
   {
    "t": "新宿文化センター 大ホール",
    "title": "キーウ・クラシック・バレエ 2026",
-   "from": "2026-12-19",
+   "from": "2026-12-20",
    "to": "2026-12-20",
    "p": "day",
    "co": "other",
    "src": [
     "e+"
    ],
-   "url": "https://eplus.jp/sf/detail/0222900001-P0030247P021003?P1=0817",
+   "url": "https://eplus.jp/sf/detail/0222900001-P0030247P021006?P1=0817",
    "note": "",
    "genre": "バレエ・ダンス",
    "cast": [],
@@ -6021,7 +6071,6 @@
    "p": "day",
    "co": "other",
    "src": [
-    "e+",
     "劇場公式",
     "松竹"
    ],
@@ -6039,7 +6088,6 @@
    "p": "day",
    "co": "other",
    "src": [
-    "e+",
     "劇場公式"
    ],
    "url": "https://www.umegei.com/musical-rrr/",
@@ -6082,27 +6130,7 @@
     "谷口洋行",
     "田邊謙",
     "堤絆兎",
-    "藤榮史哉",
-    "尾上松也",
-    "城田優",
-    "小南満佑子",
-    "トラウデン直美",
-    "高野菜々",
-    "山崎玲奈",
-    "和田琢磨",
-    "ジュリアン",
-    "松崎悠希",
-    "高岡早紀",
-    "高澤礁太",
-    "YOH",
-    "UENO",
-    "*=オンステージスウィング",
-    "武井ダマセノ瑠珂",
-    "福田龍世",
-    "星駿成",
-    "饗庭梨衣花",
-    "福澤果歩",
-    "丸山果里菜"
+    "藤榮史哉"
    ],
    "beyond": false
   },
@@ -6141,14 +6169,14 @@
   {
    "t": "明治座",
    "title": "赤ひげ",
-   "from": "2026-12-19",
+   "from": "2026-12-20",
    "to": "2026-12-22",
    "p": "day",
    "co": "other",
    "src": [
     "e+"
    ],
-   "url": "https://eplus.jp/sf/detail/3931660001-P0030005P021012?P1=0817",
+   "url": "https://eplus.jp/sf/detail/3931660001-P0030005P021013?P1=0817",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -6670,6 +6698,22 @@
     "e+"
    ],
    "url": "https://eplus.jp/sf/detail/4647240001-P0030001P021001?P1=0817",
+   "note": "",
+   "genre": "コンサート",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "東京国際フォーラム ホールC",
+   "title": "東京21世紀管弦楽団 第17回紀定期演奏会",
+   "from": "2027-04-03",
+   "to": "2027-04-03",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "e+"
+   ],
+   "url": "https://eplus.jp/sf/detail/3308830001-P0030043P021001?P1=0817",
    "note": "",
    "genre": "コンサート",
    "cast": [],
@@ -7256,7 +7300,7 @@
    "t": "東京建物ブリリアホール",
    "title": "花ざかりの君たちへ",
    "from": "2027-03-13",
-   "to": "2027-03-21",
+   "to": "2027-03-22",
    "p": "day",
    "co": "other",
    "src": [
@@ -7378,22 +7422,6 @@
     "魔笛の台本作家)",
     "矢野耕我"
    ],
-   "beyond": false
-  },
-  {
-   "t": "東京芸術劇場 プレイハウス",
-   "title": "国立劇場主催 令和8年12月 文楽公演",
-   "from": "2026-12-19",
-   "to": "2026-12-19",
-   "p": "day",
-   "co": "other",
-   "src": [
-    "e+"
-   ],
-   "url": "https://eplus.jp/sf/detail/3993920001-P0030095P021014?P1=0817",
-   "note": "",
-   "genre": "コンサート",
-   "cast": [],
    "beyond": false
   },
   {
@@ -7824,8 +7852,26 @@
    ],
    "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
    "note": "",
-   "genre": "演劇・その他",
-   "cast": [],
+   "genre": "ミュージカル",
+   "cast": [
+    "岩切正一郎",
+    "高橋亜子",
+    "明日海りお",
+    "キムラ緑子",
+    "中尾明慶",
+    "渡邉蒼",
+    "徳重聡",
+    "豊原江理佳",
+    "山西惇",
+    "俵和也",
+    "上條駿",
+    "栗山絵美",
+    "町屋美咲",
+    "湊陽奈",
+    "元榮菜摘",
+    "安福毅",
+    "ユーリック武蔵"
+   ],
    "beyond": false
   },
   {
@@ -8506,16 +8552,15 @@
   },
   {
    "t": "紀伊國屋サザンシアター",
-   "title": "劇団民藝公演「百年の庭」",
-   "from": "2026-12-11",
+   "title": "百年の庭",
+   "from": "2026-12-20",
    "to": "2026-12-20",
    "p": "day",
    "co": "other",
    "src": [
-    "e+",
-    "劇場公式"
+    "e+"
    ],
-   "url": "https://www.kinokuniya.co.jp/event/1787970585/",
+   "url": "https://eplus.jp/sf/detail/4619030001-P0030001P021010?P1=0817",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
