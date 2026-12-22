@@ -1,29 +1,13 @@
 {
- "generated": "2026-12-21T11:15:22.353846+09:00",
- "start": "2026-12-21",
+ "generated": "2026-12-22T13:09:10.860071+09:00",
+ "start": "2026-12-22",
  "days": 7,
  "shows": [
   {
    "title": "ラ・カージュ・オ・フォール 籠の中の道化たち",
    "venue": "日生劇場",
-   "url": "https://eplus.jp/sf/detail/0231790009-P0030041P021013?P1=0817",
+   "url": "https://eplus.jp/sf/detail/0231790009-P0030041P021014?P1=0817",
    "perfs": [
-    {
-     "date": "2026-12-21",
-     "time": "13:00",
-     "status": "closed",
-     "sources": [
-      "e+"
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "18:00",
-     "status": "closed",
-     "sources": [
-      "e+"
-     ]
-    },
     {
      "date": "2026-12-22",
      "time": "13:00",
@@ -51,7 +35,7 @@
     {
      "date": "2026-12-25",
      "time": "13:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -59,6 +43,22 @@
     {
      "date": "2026-12-27",
      "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "18:00",
      "status": "soldout",
      "sources": [
       "e+"
@@ -80,7 +80,7 @@
     {
      "date": "2026-12-26",
      "time": "17:00",
-     "status": "soldout",
+     "status": "avail",
      "sources": [
       "e+"
      ]
@@ -92,26 +92,34 @@
      "sources": [
       "e+"
      ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "12:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "17:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
     }
    ]
   },
   {
    "title": "赤ひげ",
    "venue": "明治座",
-   "url": "https://eplus.jp/sf/detail/3931660001-P0030005P021019?P1=0817",
+   "url": "https://eplus.jp/sf/detail/3931660001-P0030005P021014?P1=0817",
    "perfs": [
-    {
-     "date": "2026-12-21",
-     "time": "17:30",
-     "status": "closed",
-     "sources": [
-      "e+"
-     ]
-    },
     {
      "date": "2026-12-22",
      "time": "12:00",
-     "status": "avail",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -175,8 +183,7 @@
      "time": "14:00",
      "status": "avail",
      "sources": [
-      "e+",
-      "ぴあ"
+      "e+"
      ]
     },
     {
@@ -184,8 +191,7 @@
      "time": "14:00",
      "status": "avail",
      "sources": [
-      "e+",
-      "ぴあ"
+      "e+"
      ]
     },
     {
@@ -193,8 +199,7 @@
      "time": "18:30",
      "status": "avail",
      "sources": [
-      "e+",
-      "ぴあ"
+      "e+"
      ]
     },
     {
@@ -202,8 +207,7 @@
      "time": "14:00",
      "status": "avail",
      "sources": [
-      "e+",
-      "ぴあ"
+      "e+"
      ]
     },
     {
@@ -211,8 +215,7 @@
      "time": "18:30",
      "status": "avail",
      "sources": [
-      "e+",
-      "ぴあ"
+      "e+"
      ]
     },
     {
@@ -220,8 +223,7 @@
      "time": "12:00",
      "status": "avail",
      "sources": [
-      "e+",
-      "ぴあ"
+      "e+"
      ]
     }
    ]
@@ -229,16 +231,8 @@
   {
    "title": "ミー&マイガール",
    "venue": "EX THEATER ARIAKE",
-   "url": "https://eplus.jp/sf/detail/4579540004-P0030003P021013?P1=0817",
+   "url": "https://eplus.jp/sf/detail/4579540004-P0030003P021014?P1=0817",
    "perfs": [
-    {
-     "date": "2026-12-21",
-     "time": "13:00",
-     "status": "closed",
-     "sources": [
-      "e+"
-     ]
-    },
     {
      "date": "2026-12-23",
      "time": "13:00",
@@ -266,7 +260,7 @@
     {
      "date": "2026-12-25",
      "time": "13:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -337,7 +331,7 @@
     {
      "date": "2026-12-25",
      "time": "12:15",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -345,7 +339,7 @@
     {
      "date": "2026-12-25",
      "time": "18:15",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -400,7 +394,7 @@
     {
      "date": "2026-12-26",
      "time": "12:00",
-     "status": "soldout",
+     "status": "avail",
      "sources": [
       "e+"
      ]
@@ -408,7 +402,7 @@
     {
      "date": "2026-12-26",
      "time": "16:00",
-     "status": "soldout",
+     "status": "avail",
      "sources": [
       "e+"
      ]
@@ -511,28 +505,12 @@
   {
    "title": "私、こんな役、演じてみたいんですけど。",
    "venue": "日本青年館ホール",
-   "url": "https://eplus.jp/sf/detail/4589890002-P0030004P021002?P1=0817",
+   "url": "https://eplus.jp/sf/detail/4589890002-P0030004P021001?P1=0817",
    "perfs": [
-    {
-     "date": "2026-12-21",
-     "time": "13:30",
-     "status": "closed",
-     "sources": [
-      "e+"
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "18:00",
-     "status": "closed",
-     "sources": [
-      "e+"
-     ]
-    },
     {
      "date": "2026-12-22",
      "time": "12:30",
-     "status": "avail",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -540,21 +518,6 @@
     {
      "date": "2026-12-22",
      "time": "17:00",
-     "status": "avail",
-     "sources": [
-      "e+"
-     ]
-    }
-   ]
-  },
-  {
-   "title": "ジャック・ザ・リッパー",
-   "venue": "彩の国さいたま芸術劇場 大ホール",
-   "url": "https://eplus.jp/sf/detail/0806820001-P0030002P021007?P1=0817",
-   "perfs": [
-    {
-     "date": "2026-12-21",
-     "time": "13:30",
      "status": "closed",
      "sources": [
       "e+"
@@ -565,16 +528,8 @@
   {
    "title": "ミノタウロスの皿",
    "venue": "新国立劇場 小劇場",
-   "url": "https://eplus.jp/sf/detail/4583990002-P0030002P021012?P1=0817",
+   "url": "https://eplus.jp/sf/detail/4583990002-P0030002P021013?P1=0817",
    "perfs": [
-    {
-     "date": "2026-12-21",
-     "time": "14:00",
-     "status": "closed",
-     "sources": [
-      "e+"
-     ]
-    },
     {
      "date": "2026-12-23",
      "time": "14:00",
@@ -594,7 +549,7 @@
     {
      "date": "2026-12-25",
      "time": "14:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -627,6 +582,14 @@
      "date": "2026-12-27",
      "time": "15:00",
      "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "14:00",
+     "status": "soldout",
      "sources": [
       "e+"
      ]
@@ -636,8 +599,49 @@
   {
    "title": "エレクトラ",
    "venue": "東京建物 ぴあ シアター",
-   "url": "https://horipro-stage.jp/stage/electra2026/",
-   "perfs": []
+   "url": "https://t.pia.jp/pia/ticketInformation.do?eventCd=2627237&rlsCd=008",
+   "perfs": [
+    {
+     "date": "2026-12-23",
+     "time": "13:00",
+     "status": "avail",
+     "sources": [
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "13:00",
+     "status": "avail",
+     "sources": [
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "18:00",
+     "status": "avail",
+     "sources": [
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "12:30",
+     "status": "avail",
+     "sources": [
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "17:30",
+     "status": "avail",
+     "sources": [
+      "ぴあ"
+     ]
+    }
+   ]
   },
   {
    "title": "あんさんぶるスターズ!!THE STAGE",
@@ -710,7 +714,7 @@
     {
      "date": "2026-12-23",
      "time": "19:00",
-     "status": "avail",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -855,16 +859,8 @@
   {
    "title": "ずらかるやつら",
    "venue": "PARCO劇場",
-   "url": "https://eplus.jp/sf/detail/4602280001-P0030001P021016?P1=0817",
+   "url": "https://eplus.jp/sf/detail/4602280001-P0030001P021017?P1=0817",
    "perfs": [
-    {
-     "date": "2026-12-21",
-     "time": "13:00",
-     "status": "closed",
-     "sources": [
-      "e+"
-     ]
-    },
     {
      "date": "2026-12-23",
      "time": "13:00",
@@ -884,7 +880,7 @@
     {
      "date": "2026-12-24",
      "time": "13:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -915,6 +911,14 @@
     },
     {
      "date": "2026-12-27",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-28",
      "time": "13:00",
      "status": "soldout",
      "sources": [
@@ -1014,7 +1018,7 @@
     {
      "date": "2026-12-22",
      "time": "18:00",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -1046,7 +1050,7 @@
     {
      "date": "2026-12-26",
      "time": "12:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -1077,7 +1081,7 @@
     {
      "date": "2026-12-22",
      "time": "18:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -1126,7 +1130,7 @@
     {
      "date": "2026-12-27",
      "time": "13:00",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -1149,7 +1153,7 @@
     {
      "date": "2026-12-23",
      "time": "13:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -1173,7 +1177,7 @@
     {
      "date": "2026-12-26",
      "time": "17:30",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -1181,7 +1185,7 @@
     {
      "date": "2026-12-27",
      "time": "13:00",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -1191,20 +1195,21 @@
   {
    "title": "ライオンキング",
    "venue": "有明四季劇場",
-   "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0057&ggc=4026",
+   "url": "https://t.pia.jp/pia/ticketInformation.do?eventCd=2608285&rlsCd=001",
    "perfs": [
     {
      "date": "2026-12-23",
      "time": "13:30",
      "status": "avail",
      "sources": [
+      "ぴあ",
       "劇団四季"
      ]
     },
     {
      "date": "2026-12-24",
      "time": "13:30",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -1214,6 +1219,7 @@
      "time": "13:30",
      "status": "few",
      "sources": [
+      "ぴあ",
       "劇団四季"
      ]
     },
@@ -1222,6 +1228,7 @@
      "time": "13:00",
      "status": "few",
      "sources": [
+      "ぴあ",
       "劇団四季"
      ]
     },
@@ -1230,6 +1237,7 @@
      "time": "13:00",
      "status": "few",
      "sources": [
+      "ぴあ",
       "劇団四季"
      ]
     }
@@ -1267,7 +1275,7 @@
     {
      "date": "2026-12-25",
      "time": "13:30",
-     "status": "avail",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -1306,7 +1314,7 @@
     {
      "date": "2026-12-22",
      "time": "17:00",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -1322,7 +1330,7 @@
     {
      "date": "2026-12-24",
      "time": "12:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -1338,7 +1346,7 @@
     {
      "date": "2026-12-26",
      "time": "12:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -1346,7 +1354,7 @@
     {
      "date": "2026-12-26",
      "time": "17:00",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -1354,7 +1362,7 @@
     {
      "date": "2026-12-27",
      "time": "12:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -1369,7 +1377,7 @@
     {
      "date": "2026-12-22",
      "time": "18:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -1377,7 +1385,7 @@
     {
      "date": "2026-12-23",
      "time": "13:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -1385,7 +1393,7 @@
     {
      "date": "2026-12-24",
      "time": "13:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -1401,7 +1409,7 @@
     {
      "date": "2026-12-26",
      "time": "13:00",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -1409,7 +1417,7 @@
     {
      "date": "2026-12-26",
      "time": "17:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -1438,7 +1446,7 @@
     {
      "date": "2026-12-22",
      "time": "18:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -1454,7 +1462,7 @@
     {
      "date": "2026-12-24",
      "time": "13:30",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -1470,7 +1478,7 @@
     {
      "date": "2026-12-26",
      "time": "17:30",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -1531,6 +1539,14 @@
     },
     {
      "date": "2026-12-27",
+     "time": "11:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-28",
      "time": "11:00",
      "status": "closed",
      "sources": [
@@ -1602,6 +1618,22 @@
     {
      "date": "2026-12-27",
      "time": "18:30",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "12:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "16:30",
      "status": "avail",
      "sources": [
       "e+"
