@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T12:17+09:00",
- "today": "2026-12-23",
+ "generated": "2026-12-24T12:11+09:00",
+ "today": "2026-12-24",
  "start": "2026-12-01",
  "end": "2028-03-01",
  "actors": [
@@ -128,7 +128,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-27",
+     "to": "2027-03-28",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -198,7 +198,7 @@
      "to": "2027-05-03",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/4637290003-P0030002P021001?P1=0817",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
      "genre": "ミュージカル"
     },
     {
@@ -275,7 +275,7 @@
      "to": "2027-05-03",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/4637290003-P0030002P021001?P1=0817",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
      "genre": "ミュージカル"
     },
     {
@@ -320,73 +320,6 @@
     }
    ],
    "n1y": 7,
-   "musical": true
-  },
-  {
-   "name": "小南満佑子",
-   "runs": [
-    {
-     "title": "The Cousin’s Story ミュージカルコンサート",
-     "t": "新宿文化センター 大ホール",
-     "from": "2027-03-10",
-     "to": "2027-03-10",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4642000001-P0030001P021001?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
-     "t": "博多座",
-     "from": "2027-04-21",
-     "to": "2027-04-29",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/141",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ファントム』2027年公演",
-     "t": "東京国際フォーラム ホールC",
-     "from": "2027-08-01",
-     "to": "2027-09-30",
-     "p": "month",
-     "co": "other",
-     "url": "https://www.umegei.com/phantom2027/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ファントム』2027年公演",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-09-01",
-     "to": "2027-10-31",
-     "p": "month",
-     "co": "other",
-     "url": "https://www.umegei.com/phantom2027/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 6,
    "musical": true
   },
   {
@@ -447,8 +380,18 @@
    "musical": true
   },
   {
-   "name": "城田優",
+   "name": "小南満佑子",
    "runs": [
+    {
+     "title": "The Cousin’s Story ミュージカルコンサート",
+     "t": "新宿文化センター 大ホール",
+     "from": "2027-03-10",
+     "to": "2027-03-10",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4642000001-P0030001P021001?P1=0817",
+     "genre": "ミュージカル"
+    },
     {
      "title": "ミュージカル『RRR』",
      "t": "梅田芸術劇場 メインホール",
@@ -467,16 +410,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.hakataza.co.jp/lineup/141",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     },
     {
@@ -523,7 +456,7 @@
      "to": "2027-05-03",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/4637290003-P0030002P021001?P1=0817",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
      "genre": "ミュージカル"
     },
     {
@@ -694,7 +627,7 @@
      "to": "2027-05-03",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/4637290003-P0030002P021001?P1=0817",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
      "genre": "ミュージカル"
     },
     {
@@ -725,6 +658,63 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/4637290002-P0030001P021001?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 5,
+   "musical": true
+  },
+  {
+   "name": "渡辺謙典",
+   "runs": [
+    {
+     "title": "ミュージカル『ミー&マイガール』",
+     "t": "EX THEATER ARIAKE",
+     "from": "2026-12-06",
+     "to": "2026-12-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/me_and_mygirl/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『ミー&マイガール』",
+     "t": "博多座",
+     "from": "2027-01-03",
+     "to": "2027-01-24",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/147",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "メアリ・シェリー",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-04-24",
+     "to": "2027-05-03",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『メアリ・シェリー』",
+     "t": "博多座",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/170",
      "genre": "ミュージカル"
     }
    ],
@@ -940,6 +930,53 @@
    "musical": true
   },
   {
+   "name": "城田優",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
+     "t": "博多座",
+     "from": "2027-04-21",
+     "to": "2027-04-29",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/141",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『ファントム』2027年公演",
+     "t": "東京国際フォーラム ホールC",
+     "from": "2027-08-01",
+     "to": "2027-09-30",
+     "p": "month",
+     "co": "other",
+     "url": "https://www.umegei.com/phantom2027/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『ファントム』2027年公演",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-09-01",
+     "to": "2027-10-31",
+     "p": "month",
+     "co": "other",
+     "url": "https://www.umegei.com/phantom2027/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 4,
+   "musical": true
+  },
+  {
    "name": "大塚悠斗",
    "runs": [
     {
@@ -1060,7 +1097,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-27",
+     "to": "2027-03-28",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -1090,7 +1127,7 @@
      "to": "2027-05-03",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/4637290003-P0030002P021001?P1=0817",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
      "genre": "ミュージカル"
     },
     {
@@ -1248,7 +1285,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-27",
+     "to": "2027-03-28",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -1457,53 +1494,6 @@
    "musical": true
   },
   {
-   "name": "渡辺謙典",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "博多座",
-     "from": "2027-01-03",
-     "to": "2027-01-24",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/147",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『メアリ・シェリー』",
-     "t": "博多座",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/170",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 4,
-   "musical": true
-  },
-  {
    "name": "渡邉蒼",
    "runs": [
     {
@@ -1654,7 +1644,7 @@
      "to": "2027-05-03",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/4637290003-P0030002P021001?P1=0817",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
      "genre": "ミュージカル"
     },
     {
@@ -1951,81 +1941,7 @@
    "musical": true
   },
   {
-   "name": "ジュリアン",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
-     "t": "博多座",
-     "from": "2027-04-21",
-     "to": "2027-04-29",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/141",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
    "name": "チャンヘ",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
-     "t": "博多座",
-     "from": "2027-04-21",
-     "to": "2027-04-29",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/141",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
-   "name": "トラウデン直美",
    "runs": [
     {
      "title": "ミュージカル『RRR』",
@@ -2236,7 +2152,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-27",
+     "to": "2027-03-28",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -2691,43 +2607,6 @@
    "musical": true
   },
   {
-   "name": "和田琢磨",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
-     "t": "博多座",
-     "from": "2027-04-21",
-     "to": "2027-04-29",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/141",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
    "name": "咲良",
    "runs": [
     {
@@ -2791,7 +2670,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-27",
+     "to": "2027-03-28",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -3468,6 +3347,43 @@
    "musical": true
   },
   {
+   "name": "小林風花",
+   "runs": [
+    {
+     "title": "メアリ・シェリー",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-04-24",
+     "to": "2027-05-03",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『メアリ・シェリー』",
+     "t": "博多座",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/170",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『十二国記 -月の影 影の海-』ARENA LIVE",
+     "t": "東京ガーデンシアター",
+     "from": "2027-07-17",
+     "to": "2027-07-18",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/12kokuki_Live/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
    "name": "小野田龍之介",
    "runs": [
     {
@@ -3498,43 +3414,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
-   "name": "尾上松也",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
-     "t": "博多座",
-     "from": "2027-04-21",
-     "to": "2027-04-29",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/141",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     }
    ],
@@ -3609,6 +3488,43 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
+   "name": "岡崎大樹",
+   "runs": [
+    {
+     "title": "ミュージカル『ラ・カージュ・オ・フォール』",
+     "t": "日生劇場",
+     "from": "2026-12-09",
+     "to": "2026-12-29",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/lacage/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "メアリ・シェリー",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-04-24",
+     "to": "2027-05-03",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『メアリ・シェリー』",
+     "t": "博多座",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/170",
      "genre": "ミュージカル"
     }
    ],
@@ -4197,7 +4113,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-27",
+     "to": "2027-03-28",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -4282,36 +4198,36 @@
    "musical": true
   },
   {
-   "name": "松崎悠希",
+   "name": "松村曜生",
    "runs": [
     {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
+     "title": "メアリ・シェリー",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-04-24",
+     "to": "2027-05-03",
      "p": "day",
      "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
      "genre": "ミュージカル"
     },
     {
-     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
+     "title": "ミュージカル『メアリ・シェリー』",
      "t": "博多座",
-     "from": "2027-04-21",
-     "to": "2027-04-29",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
      "p": "day",
      "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/141",
+     "url": "https://www.hakataza.co.jp/lineup/170",
      "genre": "ミュージカル"
     },
     {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
+     "title": "ミュージカル『十二国記 -月の影 影の海-』ARENA LIVE",
+     "t": "東京ガーデンシアター",
+     "from": "2027-07-17",
+     "to": "2027-07-18",
      "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
+     "co": "toho",
+     "url": "https://www.tohostage.com/12kokuki_Live/",
      "genre": "ミュージカル"
     }
    ],
@@ -4345,7 +4261,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-27",
+     "to": "2027-03-28",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -4382,7 +4298,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-27",
+     "to": "2027-03-28",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -4419,7 +4335,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-27",
+     "to": "2027-03-28",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -4789,7 +4705,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-27",
+     "to": "2027-03-28",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -5159,7 +5075,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-27",
+     "to": "2027-03-28",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -5984,80 +5900,6 @@
    "musical": true
   },
   {
-   "name": "高岡早紀",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
-     "t": "博多座",
-     "from": "2027-04-21",
-     "to": "2027-04-29",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/141",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
-   "name": "高野菜々",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
-     "t": "博多座",
-     "from": "2027-04-21",
-     "to": "2027-04-29",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/141",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
    "name": "髙澤礁太",
    "runs": [
     {
@@ -6240,33 +6082,6 @@
    "musical": true
   },
   {
-   "name": "UENO",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "index.html",
    "runs": [
     {
@@ -6402,6 +6217,33 @@
    "musical": true
   },
   {
+   "name": "ウィルバー・レノックス",
+   "runs": [
+    {
+     "title": "メアリ・シェリー",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-04-24",
+     "to": "2027-05-03",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『メアリ・シェリー』",
+     "t": "博多座",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/170",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "オフステージピアニスト",
    "runs": [
     {
@@ -6510,6 +6352,33 @@
    "musical": true
   },
   {
+   "name": "クレア・クレモント",
+   "runs": [
+    {
+     "title": "メアリ・シェリー",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-04-24",
+     "to": "2027-05-03",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『メアリ・シェリー』",
+     "t": "博多座",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/170",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "コメント",
    "runs": [
     {
@@ -6530,6 +6399,87 @@
      "p": "day",
      "co": "other",
      "url": "https://horipro-stage.jp/stage/jacktheripper2026/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "ジュリアン",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
+     "t": "博多座",
+     "from": "2027-04-21",
+     "to": "2027-04-29",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/141",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "ジョン・ポリドリ",
+   "runs": [
+    {
+     "title": "メアリ・シェリー",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-04-24",
+     "to": "2027-05-03",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『メアリ・シェリー』",
+     "t": "博多座",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/170",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "ジョージ・G・バイロン",
+   "runs": [
+    {
+     "title": "メアリ・シェリー",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-04-24",
+     "to": "2027-05-03",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『メアリ・シェリー』",
+     "t": "博多座",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/170",
      "genre": "ミュージカル"
     }
    ],
@@ -6618,6 +6568,60 @@
    "musical": true
   },
   {
+   "name": "トラウデン直美",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
+     "t": "博多座",
+     "from": "2027-04-21",
+     "to": "2027-04-29",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/141",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "パーシー・シェリー",
+   "runs": [
+    {
+     "title": "メアリ・シェリー",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-04-24",
+     "to": "2027-05-03",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『メアリ・シェリー』",
+     "t": "博多座",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/170",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "ポルトス",
    "runs": [
     {
@@ -6692,6 +6696,33 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3983770003-P0030008P021001?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "メアリ・シェリー",
+   "runs": [
+    {
+     "title": "メアリ・シェリー",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-04-24",
+     "to": "2027-05-03",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『メアリ・シェリー』",
+     "t": "博多座",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/170",
      "genre": "ミュージカル"
     }
    ],
@@ -7023,6 +7054,33 @@
    "musical": true
   },
   {
+   "name": "中尾ミエ",
+   "runs": [
+    {
+     "title": "ミュージカル『アーモンド』",
+     "t": "EX THEATER ARIAKE",
+     "from": "2027-02-13",
+     "to": "2027-02-28",
+     "p": "day",
+     "co": "other",
+     "url": "https://tdp.tv-asahi.co.jp/almond/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "アーモンド",
+     "t": "オリックス劇場",
+     "from": "2027-03-05",
+     "to": "2027-03-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4645580001-P0030003P021005?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "中尾明慶",
    "runs": [
     {
@@ -7151,33 +7209,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "丸山果里菜",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     }
    ],
@@ -7590,6 +7621,33 @@
    "musical": true
   },
   {
+   "name": "古田伊吹",
+   "runs": [
+    {
+     "title": "メアリ・シェリー",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-04-24",
+     "to": "2027-05-03",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『メアリ・シェリー』",
+     "t": "博多座",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/170",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "吉井乃歌*",
    "runs": [
     {
@@ -7691,6 +7749,87 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "吉田栄作",
+   "runs": [
+    {
+     "title": "ミュージカル『アーモンド』",
+     "t": "EX THEATER ARIAKE",
+     "from": "2027-02-13",
+     "to": "2027-02-28",
+     "p": "day",
+     "co": "other",
+     "url": "https://tdp.tv-asahi.co.jp/almond/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "アーモンド",
+     "t": "オリックス劇場",
+     "from": "2027-03-05",
+     "to": "2027-03-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4645580001-P0030003P021005?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "和田琢磨",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
+     "t": "博多座",
+     "from": "2027-04-21",
+     "to": "2027-04-29",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/141",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "坂元健児",
+   "runs": [
+    {
+     "title": "ミュージカル『アーモンド』",
+     "t": "EX THEATER ARIAKE",
+     "from": "2027-02-13",
+     "to": "2027-02-28",
+     "p": "day",
+     "co": "other",
+     "url": "https://tdp.tv-asahi.co.jp/almond/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "アーモンド",
+     "t": "オリックス劇場",
+     "from": "2027-03-05",
+     "to": "2027-03-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4645580001-P0030003P021005?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -8184,6 +8323,33 @@
    "musical": true
   },
   {
+   "name": "宮野怜雄奈",
+   "runs": [
+    {
+     "title": "メアリ・シェリー",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-04-24",
+     "to": "2027-05-03",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『メアリ・シェリー』",
+     "t": "博多座",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/170",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "家塚敦子",
    "runs": [
     {
@@ -8204,6 +8370,33 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3777090001-P0030015P021004?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "富田鈴花",
+   "runs": [
+    {
+     "title": "ミュージカル『アーモンド』",
+     "t": "EX THEATER ARIAKE",
+     "from": "2027-02-13",
+     "to": "2027-02-28",
+     "p": "day",
+     "co": "other",
+     "url": "https://tdp.tv-asahi.co.jp/almond/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "アーモンド",
+     "t": "オリックス劇場",
+     "from": "2027-03-05",
+     "to": "2027-03-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4645580001-P0030003P021005?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -8265,33 +8458,6 @@
    "musical": true
   },
   {
-   "name": "小林風花",
-   "runs": [
-    {
-     "title": "ミュージカル『メアリ・シェリー』",
-     "t": "博多座",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/170",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『十二国記 -月の影 影の海-』ARENA LIVE",
-     "t": "東京ガーデンシアター",
-     "from": "2027-07-17",
-     "to": "2027-07-18",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/12kokuki_Live/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "小此木麻里",
    "runs": [
     {
@@ -8312,6 +8478,33 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "尾上松也",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
+     "t": "博多座",
+     "from": "2027-04-21",
+     "to": "2027-04-29",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/141",
      "genre": "ミュージカル"
     }
    ],
@@ -8373,33 +8566,6 @@
    "musical": true
   },
   {
-   "name": "山崎玲奈",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "山田美貴",
    "runs": [
     {
@@ -8447,33 +8613,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "岡崎大樹",
-   "runs": [
-    {
-     "title": "ミュージカル『ラ・カージュ・オ・フォール』",
-     "t": "日生劇場",
-     "from": "2026-12-09",
-     "to": "2026-12-29",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/lacage/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『メアリ・シェリー』",
-     "t": "博多座",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/170",
      "genre": "ミュージカル"
     }
    ],
@@ -8616,6 +8755,33 @@
    "musical": true
   },
   {
+   "name": "平岡映美",
+   "runs": [
+    {
+     "title": "メアリ・シェリー",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-04-24",
+     "to": "2027-05-03",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『メアリ・シェリー』",
+     "t": "博多座",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/170",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "廣瀬真平",
    "runs": [
     {
@@ -8724,6 +8890,33 @@
    "musical": true
   },
   {
+   "name": "斉藤泉",
+   "runs": [
+    {
+     "title": "メアリ・シェリー",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-04-24",
+     "to": "2027-05-03",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『メアリ・シェリー』",
+     "t": "博多座",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/170",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "斎藤瑠希",
    "runs": [
     {
@@ -8825,33 +9018,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "星駿成",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     }
    ],
@@ -9102,6 +9268,33 @@
    "musical": true
   },
   {
+   "name": "松崎悠希",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
+     "t": "博多座",
+     "from": "2027-04-21",
+     "to": "2027-04-29",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/141",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "松本ユキ子",
    "runs": [
     {
@@ -9129,43 +9322,16 @@
    "musical": true
   },
   {
-   "name": "松村曜生",
-   "runs": [
-    {
-     "title": "ミュージカル『メアリ・シェリー』",
-     "t": "博多座",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/170",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『十二国記 -月の影 影の海-』ARENA LIVE",
-     "t": "東京ガーデンシアター",
-     "from": "2027-07-17",
-     "to": "2027-07-18",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/12kokuki_Live/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "松村雄基",
    "runs": [
     {
-     "title": "ALICE ~不思議の国のアリスより~",
+     "title": "ミュージカル「ALICE ~不思議の国のアリスより~」東京公演",
      "t": "シアターH",
      "from": "2027-02-11",
      "to": "2027-02-14",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/1859830001-P0030022P021001?P1=0817",
+     "url": "https://www.nib.jp/nib_nagasaki/alice/tokyo/",
      "genre": "ミュージカル"
     },
     {
@@ -9284,6 +9450,33 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/fourminutesjp/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "柴野瞭",
+   "runs": [
+    {
+     "title": "メアリ・シェリー",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-04-24",
+     "to": "2027-05-03",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『メアリ・シェリー』",
+     "t": "博多座",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/170",
      "genre": "ミュージカル"
     }
    ],
@@ -9453,33 +9646,6 @@
    "musical": true
   },
   {
-   "name": "武井ダマセノ瑠珂",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "永松樹",
    "runs": [
     {
@@ -9500,6 +9666,33 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3777090001-P0030015P021004?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "江見ひかる",
+   "runs": [
+    {
+     "title": "メアリ・シェリー",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-04-24",
+     "to": "2027-05-03",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『メアリ・シェリー』",
+     "t": "博多座",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/170",
      "genre": "ミュージカル"
     }
    ],
@@ -9939,6 +10132,33 @@
    "musical": true
   },
   {
+   "name": "町田むつき",
+   "runs": [
+    {
+     "title": "メアリ・シェリー",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-04-24",
+     "to": "2027-05-03",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『メアリ・シェリー』",
+     "t": "博多座",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/170",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "畠中洋",
    "runs": [
     {
@@ -10290,60 +10510,6 @@
    "musical": true
   },
   {
-   "name": "福澤果歩",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "福田龍世",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "立石俊樹",
    "runs": [
     {
@@ -10428,13 +10594,13 @@
    "name": "紫吹淳",
    "runs": [
     {
-     "title": "ナビレラ",
+     "title": "リーディングドラマ「ナビレラ」",
      "t": "シアターH",
      "from": "2027-03-03",
      "to": "2027-03-07",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/4618780001-P0030002P021005?P1=0817",
+     "url": "https://ml-geki.com/navillera/",
      "genre": "ミュージカル"
     },
     {
@@ -10749,6 +10915,33 @@
    "musical": true
   },
   {
+   "name": "荒田至法",
+   "runs": [
+    {
+     "title": "メアリ・シェリー",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-04-24",
+     "to": "2027-05-03",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『メアリ・シェリー』",
+     "t": "博多座",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/170",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "藤元萬瑠",
    "runs": [
     {
@@ -11046,6 +11239,33 @@
    "musical": true
   },
   {
+   "name": "鈴木結加里",
+   "runs": [
+    {
+     "title": "メアリ・シェリー",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-04-24",
+     "to": "2027-05-03",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『メアリ・シェリー』",
+     "t": "博多座",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/170",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "鍵本輝",
    "runs": [
     {
@@ -11127,6 +11347,33 @@
    "musical": true
   },
   {
+   "name": "霧矢大夢",
+   "runs": [
+    {
+     "title": "ミュージカル『アーモンド』",
+     "t": "EX THEATER ARIAKE",
+     "from": "2027-02-13",
+     "to": "2027-02-28",
+     "p": "day",
+     "co": "other",
+     "url": "https://tdp.tv-asahi.co.jp/almond/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "アーモンド",
+     "t": "オリックス劇場",
+     "from": "2027-03-05",
+     "to": "2027-03-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4645580001-P0030003P021005?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "音くり寿",
    "runs": [
     {
@@ -11181,7 +11428,7 @@
    "musical": true
   },
   {
-   "name": "饗庭梨衣花",
+   "name": "高岡早紀",
    "runs": [
     {
      "title": "ミュージカル『RRR』",
@@ -11194,13 +11441,13 @@
      "genre": "ミュージカル"
     },
     {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
+     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
+     "t": "博多座",
+     "from": "2027-04-21",
+     "to": "2027-04-29",
      "p": "day",
      "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
+     "url": "https://www.hakataza.co.jp/lineup/141",
      "genre": "ミュージカル"
     }
    ],
@@ -11235,33 +11482,6 @@
    "musical": true
   },
   {
-   "name": "高澤礁太",
-   "runs": [
-    {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "高田龍成",
    "runs": [
     {
@@ -11282,6 +11502,33 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3777090001-P0030015P021004?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "高野菜々",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
+     "t": "博多座",
+     "from": "2027-04-21",
+     "to": "2027-04-29",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/141",
      "genre": "ミュージカル"
     }
    ],
@@ -11693,13 +11940,13 @@
    "name": "ROLLY",
    "runs": [
     {
-     "title": "ALICE ~不思議の国のアリスより~",
+     "title": "ミュージカル「ALICE ~不思議の国のアリスより~」東京公演",
      "t": "シアターH",
      "from": "2027-02-11",
      "to": "2027-02-14",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/1859830001-P0030022P021001?P1=0817",
+     "url": "https://www.nib.jp/nib_nagasaki/alice/tokyo/",
      "genre": "ミュージカル"
     }
    ],
@@ -11836,6 +12083,23 @@
      "p": "day",
      "co": "other",
      "url": "https://musical-doriangray.jp/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "UENO",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     }
    ],
@@ -12353,23 +12617,6 @@
    "musical": true
   },
   {
-   "name": "ウィルバー・レノックス",
-   "runs": [
-    {
-     "title": "ミュージカル『メアリ・シェリー』",
-     "t": "博多座",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/170",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "ウェブアクセシビリティ",
    "runs": [
     {
@@ -12448,6 +12695,23 @@
      "p": "day",
      "co": "toho",
      "url": "https://www.tohostage.com/lacage/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "オリジナル・プロデューサー",
+   "runs": [
+    {
+     "title": "メアリ・シェリー",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-04-24",
+     "to": "2027-05-03",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -12574,6 +12838,23 @@
    "musical": true
   },
   {
+   "name": "クォン・ジンサン",
+   "runs": [
+    {
+     "title": "メアリ・シェリー",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-04-24",
+     "to": "2027-05-03",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "クリエイティブ",
    "runs": [
     {
@@ -12618,23 +12899,6 @@
      "p": "day",
      "co": "other",
      "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "クレア・クレモント",
-   "runs": [
-    {
-     "title": "ミュージカル『メアリ・シェリー』",
-     "t": "博多座",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/170",
      "genre": "ミュージカル"
     }
    ],
@@ -13118,23 +13382,6 @@
    "musical": true
   },
   {
-   "name": "ジョン・ポリドリ",
-   "runs": [
-    {
-     "title": "ミュージカル『メアリ・シェリー』",
-     "t": "博多座",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/170",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "ジョン・ロビンス",
    "runs": [
     {
@@ -13162,23 +13409,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.hakataza.co.jp/lineup/147",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "ジョージ・G・バイロン",
-   "runs": [
-    {
-     "title": "ミュージカル『メアリ・シェリー』",
-     "t": "博多座",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/170",
      "genre": "ミュージカル"
     }
    ],
@@ -13485,23 +13715,6 @@
      "p": "month",
      "co": "other",
      "url": "https://www.shochiku.co.jp/play/schedules/detail/202705_enbujo/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "パーシー・シェリー",
-   "runs": [
-    {
-     "title": "ミュージカル『メアリ・シェリー』",
-     "t": "博多座",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/170",
      "genre": "ミュージカル"
     }
    ],
@@ -13842,23 +14055,6 @@
      "p": "day",
      "co": "toho",
      "url": "https://www.tohostage.com/lacage/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "メアリ・シェリー",
-   "runs": [
-    {
-     "title": "ミュージカル『メアリ・シェリー』",
-     "t": "博多座",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/170",
      "genre": "ミュージカル"
     }
    ],
@@ -14291,23 +14487,6 @@
    "musical": true
   },
   {
-   "name": "中尾ミエ",
-   "runs": [
-    {
-     "title": "ミュージカル『アーモンド』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2027-02-13",
-     "to": "2027-02-28",
-     "p": "day",
-     "co": "other",
-     "url": "https://tdp.tv-asahi.co.jp/almond/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "中島祐太",
    "runs": [
     {
@@ -14369,6 +14548,23 @@
      "p": "month",
      "co": "other",
      "url": "https://www.shochiku.co.jp/play/schedules/detail/202705_enbujo/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "丸山果里菜",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     }
    ],
@@ -15328,23 +15524,6 @@
    "musical": true
   },
   {
-   "name": "古田伊吹",
-   "runs": [
-    {
-     "title": "ミュージカル『メアリ・シェリー』",
-     "t": "博多座",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/170",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "吉井乃歌",
    "runs": [
     {
@@ -15365,30 +15544,13 @@
    "name": "吉田仁人",
    "runs": [
     {
-     "title": "ナビレラ",
+     "title": "リーディングドラマ「ナビレラ」",
      "t": "シアターH",
      "from": "2027-03-03",
      "to": "2027-03-07",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/4618780001-P0030002P021005?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "吉田栄作",
-   "runs": [
-    {
-     "title": "ミュージカル『アーモンド』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2027-02-13",
-     "to": "2027-02-28",
-     "p": "day",
-     "co": "other",
-     "url": "https://tdp.tv-asahi.co.jp/almond/",
+     "url": "https://ml-geki.com/navillera/",
      "genre": "ミュージカル"
     }
    ],
@@ -15433,13 +15595,13 @@
    "name": "吉田要士",
    "runs": [
     {
-     "title": "ALICE ~不思議の国のアリスより~",
+     "title": "ミュージカル「ALICE ~不思議の国のアリスより~」東京公演",
      "t": "シアターH",
      "from": "2027-02-11",
      "to": "2027-02-14",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/1859830001-P0030022P021001?P1=0817",
+     "url": "https://www.nib.jp/nib_nagasaki/alice/tokyo/",
      "genre": "ミュージカル"
     }
    ],
@@ -15569,30 +15731,13 @@
    "name": "土屋アンナ",
    "runs": [
     {
-     "title": "ALICE ~不思議の国のアリスより~",
+     "title": "ミュージカル「ALICE ~不思議の国のアリスより~」東京公演",
      "t": "シアターH",
      "from": "2027-02-11",
      "to": "2027-02-14",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/1859830001-P0030022P021001?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "坂元健児",
-   "runs": [
-    {
-     "title": "ミュージカル『アーモンド』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2027-02-13",
-     "to": "2027-02-28",
-     "p": "day",
-     "co": "other",
-     "url": "https://tdp.tv-asahi.co.jp/almond/",
+     "url": "https://www.nib.jp/nib_nagasaki/alice/tokyo/",
      "genre": "ミュージカル"
     }
    ],
@@ -16042,23 +16187,6 @@
    "musical": true
   },
   {
-   "name": "宮野怜雄奈",
-   "runs": [
-    {
-     "title": "ミュージカル『メアリ・シェリー』",
-     "t": "博多座",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/170",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "宮野真守",
    "runs": [
     {
@@ -16069,23 +16197,6 @@
      "p": "month",
      "co": "toho",
      "url": "https://www.tohostage.com/jojo/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "富田鈴花",
-   "runs": [
-    {
-     "title": "ミュージカル『アーモンド』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2027-02-13",
-     "to": "2027-02-28",
-     "p": "day",
-     "co": "other",
-     "url": "https://tdp.tv-asahi.co.jp/almond/",
      "genre": "ミュージカル"
     }
    ],
@@ -16273,6 +16384,23 @@
      "p": "day",
      "co": "other",
      "url": "https://musical-jump.com/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "山崎玲奈",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     }
    ],
@@ -16654,23 +16782,6 @@
    "musical": true
   },
   {
-   "name": "平岡映美",
-   "runs": [
-    {
-     "title": "ミュージカル『メアリ・シェリー』",
-     "t": "博多座",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/170",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "座席表",
    "runs": [
     {
@@ -16715,6 +16826,23 @@
      "p": "day",
      "co": "other",
      "url": "https://theatre-orb.com/lineup/27_magicians-elephant/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "徳岡明",
+   "runs": [
+    {
+     "title": "メアリ・シェリー",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-04-24",
+     "to": "2027-05-03",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -16851,23 +16979,6 @@
      "p": "day",
      "co": "other",
      "url": "https://theatre-orb.com/lineup/27_magicians-elephant/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "斉藤泉",
-   "runs": [
-    {
-     "title": "ミュージカル『メアリ・シェリー』",
-     "t": "博多座",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/170",
      "genre": "ミュージカル"
     }
    ],
@@ -17038,6 +17149,23 @@
      "p": "day",
      "co": "other",
      "url": "https://www.shochiku.co.jp/play/schedules/detail/2702_enbujo/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "星駿成",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     }
    ],
@@ -17827,23 +17955,6 @@
    "musical": true
   },
   {
-   "name": "柴野瞭",
-   "runs": [
-    {
-     "title": "ミュージカル『メアリ・シェリー』",
-     "t": "博多座",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/170",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "株主メモ",
    "runs": [
     {
@@ -18116,6 +18227,40 @@
    "musical": true
   },
   {
+   "name": "歌詞パク・ヘリム",
+   "runs": [
+    {
+     "title": "メアリ・シェリー",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-04-24",
+     "to": "2027-05-03",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "武井ダマセノ瑠珂",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "武田真治",
    "runs": [
     {
@@ -18262,23 +18407,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.misonoza.co.jp/lineup/month261225.html",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "江見ひかる",
-   "runs": [
-    {
-     "title": "ミュージカル『メアリ・シェリー』",
-     "t": "博多座",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/170",
      "genre": "ミュージカル"
     }
    ],
@@ -18816,13 +18944,13 @@
    "name": "田中夢羽",
    "runs": [
     {
-     "title": "ALICE ~不思議の国のアリスより~",
+     "title": "ミュージカル「ALICE ~不思議の国のアリスより~」東京公演",
      "t": "シアターH",
      "from": "2027-02-11",
      "to": "2027-02-14",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/1859830001-P0030022P021001?P1=0817",
+     "url": "https://www.nib.jp/nib_nagasaki/alice/tokyo/",
      "genre": "ミュージカル"
     }
    ],
@@ -18908,23 +19036,6 @@
      "p": "day",
      "co": "other",
      "url": "https://theatre-orb.com/lineup/27_magicians-elephant/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "町田むつき",
-   "runs": [
-    {
-     "title": "ミュージカル『メアリ・シェリー』",
-     "t": "博多座",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/170",
      "genre": "ミュージカル"
     }
    ],
@@ -19272,6 +19383,40 @@
    "musical": true
   },
   {
+   "name": "福澤果歩",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "福田龍世",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "福間むつみ",
    "runs": [
     {
@@ -19435,6 +19580,23 @@
      "p": "day",
      "co": "other",
      "url": "https://www.misonoza.co.jp/lineup/month261225.html",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "脚本",
+   "runs": [
+    {
+     "title": "メアリ・シェリー",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-04-24",
+     "to": "2027-05-03",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -19663,23 +19825,6 @@
    "musical": true
   },
   {
-   "name": "荒田至法",
-   "runs": [
-    {
-     "title": "ミュージカル『メアリ・シェリー』",
-     "t": "博多座",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/170",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "菅井理久",
    "runs": [
     {
@@ -19819,13 +19964,13 @@
    "name": "藤田朋子",
    "runs": [
     {
-     "title": "ALICE ~不思議の国のアリスより~",
+     "title": "ミュージカル「ALICE ~不思議の国のアリスより~」東京公演",
      "t": "シアターH",
      "from": "2027-02-11",
      "to": "2027-02-14",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/1859830001-P0030022P021001?P1=0817",
+     "url": "https://www.nib.jp/nib_nagasaki/alice/tokyo/",
      "genre": "ミュージカル"
     }
    ],
@@ -20241,23 +20386,6 @@
    "musical": true
   },
   {
-   "name": "鈴木結加里",
-   "runs": [
-    {
-     "title": "ミュージカル『メアリ・シェリー』",
-     "t": "博多座",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/170",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "鈴木里菜",
    "runs": [
     {
@@ -20377,23 +20505,6 @@
    "musical": true
   },
   {
-   "name": "霧矢大夢",
-   "runs": [
-    {
-     "title": "ミュージカル『アーモンド』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2027-02-13",
-     "to": "2027-02-28",
-     "p": "day",
-     "co": "other",
-     "url": "https://tdp.tv-asahi.co.jp/almond/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "青山瑠里",
    "runs": [
     {
@@ -20431,13 +20542,30 @@
    "name": "風間杜夫",
    "runs": [
     {
-     "title": "ナビレラ",
+     "title": "リーディングドラマ「ナビレラ」",
      "t": "シアターH",
      "from": "2027-03-03",
      "to": "2027-03-07",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/4618780001-P0030002P021005?P1=0817",
+     "url": "https://ml-geki.com/navillera/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "饗庭梨衣花",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     }
    ],
@@ -20574,6 +20702,23 @@
      "p": "day",
      "co": "other",
      "url": "https://theatre-orb.com/lineup/27_magicians-elephant/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "高澤礁太",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     }
    ],
