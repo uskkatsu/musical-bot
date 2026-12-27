@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T11:56+09:00",
- "today": "2026-12-26",
+ "generated": "2026-12-27T11:29+09:00",
+ "today": "2026-12-27",
  "start": "2026-12-01",
  "end": "2028-03-01",
  "actors": [
@@ -128,7 +128,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-28",
+     "to": "2027-03-20",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -174,11 +174,11 @@
     {
      "title": "ジョン&ジェン",
      "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2026-12-25",
+     "from": "2026-12-26",
      "to": "2026-12-27",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/3913560001-P0030006P021027?P1=0817",
+     "url": "https://eplus.jp/sf/detail/3913560001-P0030006P021025?P1=0817",
      "genre": "ミュージカル"
     },
     {
@@ -564,6 +564,63 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/4637290002-P0030001P021001?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 5,
+   "musical": true
+  },
+  {
+   "name": "明日海りお",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "9 to 5",
+     "t": "日本青年館ホール",
+     "from": "2027-02-23",
+     "to": "2027-03-10",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4113650001-P0030014P021015?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "9 to 5",
+     "t": "SkyシアターMBS",
+     "from": "2027-03-19",
+     "to": "2027-03-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4113650001-P0030016P021004?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『9 to 5』",
+     "t": "御園座",
+     "from": "2027-03-26",
+     "to": "2027-03-28",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.misonoza.co.jp/lineup/month270326.html",
      "genre": "ミュージカル"
     }
    ],
@@ -1070,7 +1127,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-28",
+     "to": "2027-03-20",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -1190,11 +1247,11 @@
     {
      "title": "ジョン&ジェン",
      "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2026-12-25",
+     "from": "2026-12-26",
      "to": "2026-12-27",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/3913560001-P0030006P021027?P1=0817",
+     "url": "https://eplus.jp/sf/detail/3913560001-P0030006P021025?P1=0817",
      "genre": "ミュージカル"
     },
     {
@@ -1258,7 +1315,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-28",
+     "to": "2027-03-20",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -1272,53 +1329,6 @@
      "p": "month",
      "co": "toho",
      "url": "https://www.tohostage.com/jojo/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 4,
-   "musical": true
-  },
-  {
-   "name": "明日海りお",
-   "runs": [
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "9 to 5",
-     "t": "日本青年館ホール",
-     "from": "2027-02-23",
-     "to": "2027-03-10",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4113650001-P0030014P021015?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "9 to 5",
-     "t": "SkyシアターMBS",
-     "from": "2027-03-19",
-     "to": "2027-03-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4113650001-P0030016P021004?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『9 to 5』",
-     "t": "御園座",
-     "from": "2027-03-26",
-     "to": "2027-03-28",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month270326.html",
      "genre": "ミュージカル"
     }
    ],
@@ -1507,6 +1517,53 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/schedule/1367",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 4,
+   "musical": true
+  },
+  {
+   "name": "渡邉蒼",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『スウィーニー・トッド フリート街の悪魔の理髪師』",
+     "t": "東京国際フォーラム ホールC",
+     "from": "2027-03-16",
+     "to": "2027-03-28",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.t-i-forum.co.jp/visitors/event/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "スウィーニー・トッド フリート街の悪魔の理髪師",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-04-17",
+     "to": "2027-04-18",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/3983770003-P0030008P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -2199,7 +2256,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-28",
+     "to": "2027-03-20",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -2754,7 +2811,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-28",
+     "to": "2027-03-20",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -3991,11 +4048,11 @@
     {
      "title": "ジョン&ジェン",
      "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2026-12-25",
+     "from": "2026-12-26",
      "to": "2026-12-27",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/3913560001-P0030006P021027?P1=0817",
+     "url": "https://eplus.jp/sf/detail/3913560001-P0030006P021025?P1=0817",
      "genre": "ミュージカル"
     },
     {
@@ -4271,7 +4328,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-28",
+     "to": "2027-03-20",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -4456,7 +4513,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-28",
+     "to": "2027-03-20",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -4493,7 +4550,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-28",
+     "to": "2027-03-20",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -4530,7 +4587,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-28",
+     "to": "2027-03-20",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -4900,7 +4957,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-28",
+     "to": "2027-03-20",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -5052,43 +5109,6 @@
      "p": "day",
      "co": "other",
      "url": "https://theatre-orb.com/lineup/27_magicians-elephant/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
-   "name": "渡邉蒼",
-   "runs": [
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『スウィーニー・トッド フリート街の悪魔の理髪師』",
-     "t": "東京国際フォーラム ホールC",
-     "from": "2027-03-16",
-     "to": "2027-03-28",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.t-i-forum.co.jp/visitors/event/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "スウィーニー・トッド フリート街の悪魔の理髪師",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-04-17",
-     "to": "2027-04-18",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/3983770003-P0030008P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -5307,7 +5327,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-28",
+     "to": "2027-03-20",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -6668,6 +6688,33 @@
    "musical": true
   },
   {
+   "name": "キムラ緑子",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "クレア・クレモント",
    "runs": [
     {
@@ -6965,6 +7012,33 @@
    "musical": true
   },
   {
+   "name": "ユーリック武蔵",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "リン・アレンズ",
    "runs": [
     {
@@ -7127,6 +7201,33 @@
    "musical": true
   },
   {
+   "name": "上條駿",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "上田一豪",
    "runs": [
     {
@@ -7228,6 +7329,33 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/4645580001-P0030003P021005?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "中尾明慶",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -7478,6 +7606,33 @@
    "musical": true
   },
   {
+   "name": "俵和也",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "元木聖也",
    "runs": [
     {
@@ -7498,6 +7653,33 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/4638540001-P0030002P021028?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "元榮菜摘",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -8207,6 +8389,33 @@
    "musical": true
   },
   {
+   "name": "安福毅",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "安西慎太郎",
    "runs": [
     {
@@ -8585,6 +8794,33 @@
    "musical": true
   },
   {
+   "name": "山西惇",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "岡幸二郎",
    "runs": [
     {
@@ -8821,6 +9057,33 @@
      "p": "day",
      "co": "other",
      "url": "https://theatre-orb.com/lineup/27_magicians-elephant/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "徳重聡",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -9263,13 +9526,13 @@
    "name": "松村雄基",
    "runs": [
     {
-     "title": "ミュージカル「ALICE ~不思議の国のアリスより~」東京公演",
+     "title": "ALICE ~不思議の国のアリスより~",
      "t": "シアターH",
      "from": "2027-02-11",
      "to": "2027-02-14",
      "p": "day",
      "co": "other",
-     "url": "https://www.nib.jp/nib_nagasaki/alice/tokyo/",
+     "url": "https://eplus.jp/sf/detail/1859830001-P0030022P021001?P1=0817",
      "genre": "ミュージカル"
     },
     {
@@ -9415,6 +9678,33 @@
      "p": "day",
      "co": "other",
      "url": "https://www.hakataza.co.jp/lineup/170",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "栗山絵美",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -9773,6 +10063,33 @@
    "musical": true
   },
   {
+   "name": "湊陽奈",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "湖月わたる",
    "runs": [
     {
@@ -10009,6 +10326,33 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "町屋美咲",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -10532,13 +10876,13 @@
    "name": "紫吹淳",
    "runs": [
     {
-     "title": "リーディングドラマ「ナビレラ」",
+     "title": "ナビレラ",
      "t": "シアターH",
      "from": "2027-03-03",
      "to": "2027-03-07",
      "p": "day",
      "co": "other",
-     "url": "https://ml-geki.com/navillera/",
+     "url": "https://eplus.jp/sf/detail/4618780001-P0030002P021005?P1=0817",
      "genre": "ミュージカル"
     },
     {
@@ -11008,6 +11352,33 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/4113650001-P0030016P021004?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "豊原江理佳",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "詩と音楽の光景-エレクトラ-",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -11824,13 +12195,13 @@
    "name": "ROLLY",
    "runs": [
     {
-     "title": "ミュージカル「ALICE ~不思議の国のアリスより~」東京公演",
+     "title": "ALICE ~不思議の国のアリスより~",
      "t": "シアターH",
      "from": "2027-02-11",
      "to": "2027-02-14",
      "p": "day",
      "co": "other",
-     "url": "https://www.nib.jp/nib_nagasaki/alice/tokyo/",
+     "url": "https://eplus.jp/sf/detail/1859830001-P0030022P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -12365,6 +12736,23 @@
    "musical": true
   },
   {
+   "name": "アイギストス",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "アクセス",
    "runs": [
     {
@@ -12535,6 +12923,23 @@
    "musical": true
   },
   {
+   "name": "エレクトラ",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "エンタテインメントの世界",
    "runs": [
     {
@@ -12586,6 +12991,23 @@
    "musical": true
   },
   {
+   "name": "オレステス",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "オレノグラフィティ",
    "runs": [
     {
@@ -12620,16 +13042,16 @@
    "musical": true
   },
   {
-   "name": "キムラ緑子",
+   "name": "カッサンドラ",
    "runs": [
     {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
      "genre": "ミュージカル"
     }
    ],
@@ -12766,6 +13188,23 @@
      "p": "month",
      "co": "other",
      "url": "https://www.shochiku.co.jp/play/schedules/detail/202705_enbujo/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "クリュタイムネストラ",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
      "genre": "ミュージカル"
     }
    ],
@@ -13708,6 +14147,23 @@
    "musical": true
   },
   {
+   "name": "ピュラデス",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "フイ",
    "runs": [
     {
@@ -14048,23 +14504,6 @@
    "musical": true
   },
   {
-   "name": "ユーリック武蔵",
-   "runs": [
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "ラーマ",
    "runs": [
     {
@@ -14337,23 +14776,6 @@
    "musical": true
   },
   {
-   "name": "上條駿",
-   "runs": [
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "上田尚弘",
    "runs": [
     {
@@ -14432,23 +14854,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.misonoza.co.jp/lineup/month261225.html",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "中尾明慶",
-   "runs": [
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -15034,23 +15439,6 @@
    "musical": true
   },
   {
-   "name": "俵和也",
-   "runs": [
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "個人情報保護方針",
    "runs": [
     {
@@ -15061,23 +15449,6 @@
      "p": "month",
      "co": "other",
      "url": "https://www.shochiku.co.jp/play/schedules/detail/202705_enbujo/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "元榮菜摘",
-   "runs": [
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -15530,13 +15901,13 @@
    "name": "吉田仁人",
    "runs": [
     {
-     "title": "リーディングドラマ「ナビレラ」",
+     "title": "ナビレラ",
      "t": "シアターH",
      "from": "2027-03-03",
      "to": "2027-03-07",
      "p": "day",
      "co": "other",
-     "url": "https://ml-geki.com/navillera/",
+     "url": "https://eplus.jp/sf/detail/4618780001-P0030002P021005?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -15581,13 +15952,13 @@
    "name": "吉田要士",
    "runs": [
     {
-     "title": "ミュージカル「ALICE ~不思議の国のアリスより~」東京公演",
+     "title": "ALICE ~不思議の国のアリスより~",
      "t": "シアターH",
      "from": "2027-02-11",
      "to": "2027-02-14",
      "p": "day",
      "co": "other",
-     "url": "https://www.nib.jp/nib_nagasaki/alice/tokyo/",
+     "url": "https://eplus.jp/sf/detail/1859830001-P0030022P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -15717,13 +16088,13 @@
    "name": "土屋アンナ",
    "runs": [
     {
-     "title": "ミュージカル「ALICE ~不思議の国のアリスより~」東京公演",
+     "title": "ALICE ~不思議の国のアリスより~",
      "t": "シアターH",
      "from": "2027-02-11",
      "to": "2027-02-14",
      "p": "day",
      "co": "other",
-     "url": "https://www.nib.jp/nib_nagasaki/alice/tokyo/",
+     "url": "https://eplus.jp/sf/detail/1859830001-P0030022P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -16047,23 +16418,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/4608140001-P0030001P021003?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "安福毅",
-   "runs": [
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -16421,23 +16775,6 @@
      "p": "day",
      "co": "toho",
      "url": "https://www.tohostage.com/lacage/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "山西惇",
-   "runs": [
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -16880,23 +17217,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3432640002-P0030002P021007?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "徳重聡",
-   "runs": [
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -17975,23 +18295,6 @@
    "musical": true
   },
   {
-   "name": "栗山絵美",
-   "runs": [
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "株主メモ",
    "runs": [
     {
@@ -18723,23 +19026,6 @@
    "musical": true
   },
   {
-   "name": "湊陽奈",
-   "runs": [
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "溝渕俊介",
    "runs": [
     {
@@ -18998,13 +19284,13 @@
    "name": "田中夢羽",
    "runs": [
     {
-     "title": "ミュージカル「ALICE ~不思議の国のアリスより~」東京公演",
+     "title": "ALICE ~不思議の国のアリスより~",
      "t": "シアターH",
      "from": "2027-02-11",
      "to": "2027-02-14",
      "p": "day",
      "co": "other",
-     "url": "https://www.nib.jp/nib_nagasaki/alice/tokyo/",
+     "url": "https://eplus.jp/sf/detail/1859830001-P0030022P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -19090,23 +19376,6 @@
      "p": "day",
      "co": "other",
      "url": "https://theatre-orb.com/lineup/27_magicians-elephant/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "町屋美咲",
-   "runs": [
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -20018,13 +20287,13 @@
    "name": "藤田朋子",
    "runs": [
     {
-     "title": "ミュージカル「ALICE ~不思議の国のアリスより~」東京公演",
+     "title": "ALICE ~不思議の国のアリスより~",
      "t": "シアターH",
      "from": "2027-02-11",
      "to": "2027-02-14",
      "p": "day",
      "co": "other",
-     "url": "https://www.nib.jp/nib_nagasaki/alice/tokyo/",
+     "url": "https://eplus.jp/sf/detail/1859830001-P0030022P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -20151,23 +20420,6 @@
    "musical": true
   },
   {
-   "name": "豊原江理佳",
-   "runs": [
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "走る』",
    "runs": [
     {
@@ -20280,6 +20532,23 @@
      "p": "day",
      "co": "toho",
      "url": "https://www.tohostage.com/lacage/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "酔っ払い",
+   "runs": [
+    {
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
      "genre": "ミュージカル"
     }
    ],
@@ -20596,13 +20865,13 @@
    "name": "風間杜夫",
    "runs": [
     {
-     "title": "リーディングドラマ「ナビレラ」",
+     "title": "ナビレラ",
      "t": "シアターH",
      "from": "2027-03-03",
      "to": "2027-03-07",
      "p": "day",
      "co": "other",
-     "url": "https://ml-geki.com/navillera/",
+     "url": "https://eplus.jp/sf/detail/4618780001-P0030002P021005?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -20768,11 +21037,11 @@
     {
      "title": "ジョン&ジェン",
      "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2026-12-25",
+     "from": "2026-12-26",
      "to": "2026-12-27",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/3913560001-P0030006P021027?P1=0817",
+     "url": "https://eplus.jp/sf/detail/3913560001-P0030006P021025?P1=0817",
      "genre": "ミュージカル"
     }
    ],
