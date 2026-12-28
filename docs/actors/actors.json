@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T11:29+09:00",
- "today": "2026-12-27",
+ "generated": "2026-12-28T11:47+09:00",
+ "today": "2026-12-28",
  "start": "2026-12-01",
  "end": "2028-03-01",
  "actors": [
@@ -128,7 +128,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-20",
+     "to": "2027-03-28",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -162,83 +162,6 @@
      "p": "month",
      "co": "other",
      "url": "https://www.umegei.com/phantom2027/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 7,
-   "musical": true
-  },
-  {
-   "name": "太田基裕",
-   "runs": [
-    {
-     "title": "ジョン&ジェン",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2026-12-26",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/3913560001-P0030006P021025?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『GHOST CLUB』",
-     "t": "シアタークリエ",
-     "from": "2027-02-20",
-     "to": "2027-03-01",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/ghostclub/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "メアリ・シェリー",
-     "t": "TBS赤坂ACTシアター",
-     "from": "2027-04-24",
-     "to": "2027-05-03",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル 『メアリ・シェリー』",
-     "t": "御園座",
-     "from": "2027-05-08",
-     "to": "2027-05-10",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month270508.html",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『メアリ・シェリー』",
-     "t": "博多座",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/170",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "メアリ・シェリー",
-     "t": "SkyシアターMBS",
-     "from": "2027-05-21",
-     "to": "2027-05-23",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4637290002-P0030001P021001?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『十二国記 -月の影 影の海-』ARENA LIVE",
-     "t": "東京ガーデンシアター",
-     "from": "2027-07-17",
-     "to": "2027-07-18",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/12kokuki_Live/",
      "genre": "ミュージカル"
     }
    ],
@@ -323,66 +246,66 @@
    "musical": true
   },
   {
-   "name": "三浦宏規",
+   "name": "太田基裕",
    "runs": [
     {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
+     "title": "ミュージカル『GHOST CLUB』",
+     "t": "シアタークリエ",
+     "from": "2027-02-20",
+     "to": "2027-03-01",
      "p": "day",
      "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
+     "url": "https://www.tohostage.com/ghostclub/",
      "genre": "ミュージカル"
     },
     {
-     "title": "ミュージカル『ミー&マイガール』",
+     "title": "メアリ・シェリー",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-04-24",
+     "to": "2027-05-03",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル 『メアリ・シェリー』",
+     "t": "御園座",
+     "from": "2027-05-08",
+     "to": "2027-05-10",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.misonoza.co.jp/lineup/month270508.html",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『メアリ・シェリー』",
      "t": "博多座",
-     "from": "2027-01-03",
-     "to": "2027-01-24",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/147",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ドリアン・グレイ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2027-04-18",
-     "to": "2027-05-09",
-     "p": "day",
-     "co": "other",
-     "url": "https://musical-doriangray.jp/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ドリアン・グレイ",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
      "from": "2027-05-14",
      "to": "2027-05-16",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
+     "url": "https://www.hakataza.co.jp/lineup/170",
      "genre": "ミュージカル"
     },
     {
-     "title": "ミュージカル『ナビレラ』",
-     "t": "シアタークリエ",
-     "from": "2027-12-01",
-     "to": "2027-12-31",
-     "p": "month",
+     "title": "メアリ・シェリー",
+     "t": "SkyシアターMBS",
+     "from": "2027-05-21",
+     "to": "2027-05-23",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4637290002-P0030001P021001?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『十二国記 -月の影 影の海-』ARENA LIVE",
+     "t": "東京ガーデンシアター",
+     "from": "2027-07-17",
+     "to": "2027-07-18",
+     "p": "day",
      "co": "toho",
-     "url": "https://www.tohostage.com/navillera/",
+     "url": "https://www.tohostage.com/12kokuki_Live/",
      "genre": "ミュージカル"
     }
    ],
@@ -454,6 +377,63 @@
     }
    ],
    "n1y": 6,
+   "musical": true
+  },
+  {
+   "name": "三浦宏規",
+   "runs": [
+    {
+     "title": "ミュージカル『ミー&マイガール』",
+     "t": "博多座",
+     "from": "2027-01-03",
+     "to": "2027-01-24",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/147",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『ドリアン・グレイ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2027-04-18",
+     "to": "2027-05-09",
+     "p": "day",
+     "co": "other",
+     "url": "https://musical-doriangray.jp/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ドリアン・グレイ",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『ナビレラ』",
+     "t": "シアタークリエ",
+     "from": "2027-12-01",
+     "to": "2027-12-31",
+     "p": "month",
+     "co": "toho",
+     "url": "https://www.tohostage.com/navillera/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 5,
    "musical": true
   },
   {
@@ -628,63 +608,6 @@
    "musical": true
   },
   {
-   "name": "星風まどか",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "博多座",
-     "from": "2027-01-03",
-     "to": "2027-01-24",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/147",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ドリアン・グレイ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2027-04-18",
-     "to": "2027-05-09",
-     "p": "day",
-     "co": "other",
-     "url": "https://musical-doriangray.jp/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ドリアン・グレイ",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 5,
-   "musical": true
-  },
-  {
    "name": "木内健人",
    "runs": [
     {
@@ -735,63 +658,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/4637290002-P0030001P021001?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 5,
-   "musical": true
-  },
-  {
-   "name": "渡辺謙典",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "博多座",
-     "from": "2027-01-03",
-     "to": "2027-01-24",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/147",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "メアリ・シェリー",
-     "t": "TBS赤坂ACTシアター",
-     "from": "2027-04-24",
-     "to": "2027-05-03",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『メアリ・シェリー』",
-     "t": "博多座",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/170",
      "genre": "ミュージカル"
     }
    ],
@@ -1007,93 +873,46 @@
    "musical": true
   },
   {
-   "name": "大塚悠斗",
+   "name": "咲良",
    "runs": [
     {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
+     "title": "ミュージカル『モンティ・パイソンのSPAMALOT』",
+     "t": "EX THEATER ARIAKE",
+     "from": "2027-01-06",
+     "to": "2027-01-31",
      "p": "day",
      "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
+     "url": "https://www.spamalot.jp/",
      "genre": "ミュージカル"
     },
     {
-     "title": "ミュージカル『RRR』",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-03-29",
-     "to": "2027-04-13",
+     "title": "モンティ・パイソンのSPAMALOT",
+     "t": "オリックス劇場",
+     "from": "2027-02-05",
+     "to": "2027-02-08",
      "p": "day",
      "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
+     "url": "https://eplus.jp/sf/detail/0642060001-P0030024P021006?P1=0817",
      "genre": "ミュージカル"
     },
     {
-     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
-     "t": "博多座",
-     "from": "2027-04-21",
-     "to": "2027-04-29",
+     "title": "ミュージカル『ドリアン・グレイ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2027-04-18",
+     "to": "2027-05-09",
      "p": "day",
      "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/141",
+     "url": "https://musical-doriangray.jp/",
      "genre": "ミュージカル"
     },
     {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 4,
-   "musical": true
-  },
-  {
-   "name": "安蘭けい",
-   "runs": [
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "東京芸術劇場 シアターウエスト",
-     "from": "2026-12-07",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
+     "title": "ドリアン・グレイ",
      "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-10",
-     "to": "2027-01-11",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
      "p": "day",
      "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ラグタイム』",
-     "t": "東京芸術劇場 プレイハウス",
-     "from": "2027-03-10",
-     "to": "2027-04-04",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/ragtime/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ラグタイム",
-     "t": "愛知県芸術劇場 大ホール",
-     "from": "2027-04-10",
-     "to": "2027-04-11",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/3878600001-P0030010P021002?P1=0817",
+     "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -1127,7 +946,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-20",
+     "to": "2027-03-28",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -1242,53 +1061,6 @@
    "musical": true
   },
   {
-   "name": "平野綾",
-   "runs": [
-    {
-     "title": "ジョン&ジェン",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2026-12-26",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/3913560001-P0030006P021025?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "9 to 5",
-     "t": "日本青年館ホール",
-     "from": "2027-02-23",
-     "to": "2027-03-10",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4113650001-P0030014P021015?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "9 to 5",
-     "t": "SkyシアターMBS",
-     "from": "2027-03-19",
-     "to": "2027-03-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4113650001-P0030016P021004?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『9 to 5』",
-     "t": "御園座",
-     "from": "2027-03-26",
-     "to": "2027-03-28",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month270326.html",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 4,
-   "musical": true
-  },
-  {
    "name": "廣瀬友祐",
    "runs": [
     {
@@ -1315,7 +1087,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-20",
+     "to": "2027-03-28",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -1329,6 +1101,53 @@
      "p": "month",
      "co": "toho",
      "url": "https://www.tohostage.com/jojo/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 4,
+   "musical": true
+  },
+  {
+   "name": "星風まどか",
+   "runs": [
+    {
+     "title": "ミュージカル『ミー&マイガール』",
+     "t": "博多座",
+     "from": "2027-01-03",
+     "to": "2027-01-24",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/147",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『ドリアン・グレイ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2027-04-18",
+     "to": "2027-05-09",
+     "p": "day",
+     "co": "other",
+     "url": "https://musical-doriangray.jp/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ドリアン・グレイ",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -1383,100 +1202,6 @@
    "musical": true
   },
   {
-   "name": "松岡広大",
-   "runs": [
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "東京芸術劇場 シアターウエスト",
-     "from": "2026-12-07",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-10",
-     "to": "2027-01-11",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『スウィーニー・トッド フリート街の悪魔の理髪師』",
-     "t": "東京国際フォーラム ホールC",
-     "from": "2027-03-16",
-     "to": "2027-03-28",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.t-i-forum.co.jp/visitors/event/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "スウィーニー・トッド フリート街の悪魔の理髪師",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-04-17",
-     "to": "2027-04-18",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/3983770003-P0030008P021001?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 4,
-   "musical": true
-  },
-  {
-   "name": "森下結音",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "博多座",
-     "from": "2027-01-03",
-     "to": "2027-01-24",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/147",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル マジシャンズ・エレファント~ピーターと象と魔術師~",
-     "t": "東急シアターオーブ",
-     "from": "2027-04-12",
-     "to": "2027-05-03",
-     "p": "day",
-     "co": "other",
-     "url": "https://theatre-orb.com/lineup/27_magicians-elephant/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 4,
-   "musical": true
-  },
-  {
    "name": "森公美子",
    "runs": [
     {
@@ -1524,65 +1249,8 @@
    "musical": true
   },
   {
-   "name": "渡邉蒼",
+   "name": "渡辺謙典",
    "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『スウィーニー・トッド フリート街の悪魔の理髪師』",
-     "t": "東京国際フォーラム ホールC",
-     "from": "2027-03-16",
-     "to": "2027-03-28",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.t-i-forum.co.jp/visitors/event/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "スウィーニー・トッド フリート街の悪魔の理髪師",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-04-17",
-     "to": "2027-04-18",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/3983770003-P0030008P021001?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 4,
-   "musical": true
-  },
-  {
-   "name": "瀬奈じゅん",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
     {
      "title": "ミュージカル『ミー&マイガール』",
      "t": "博多座",
@@ -1604,13 +1272,23 @@
      "genre": "ミュージカル"
     },
     {
-     "title": "ミュージカル マジシャンズ・エレファント~ピーターと象と魔術師~",
-     "t": "東急シアターオーブ",
-     "from": "2027-04-12",
+     "title": "メアリ・シェリー",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-04-24",
      "to": "2027-05-03",
      "p": "day",
      "co": "other",
-     "url": "https://theatre-orb.com/lineup/27_magicians-elephant/",
+     "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『メアリ・シェリー』",
+     "t": "博多座",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/170",
      "genre": "ミュージカル"
     }
    ],
@@ -1618,26 +1296,26 @@
    "musical": true
   },
   {
-   "name": "田村芽実",
+   "name": "渡邉蒼",
    "runs": [
     {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "東京芸術劇場 シアターウエスト",
-     "from": "2026-12-07",
-     "to": "2026-12-27",
+     "title": "詩と音楽の光景『エレクトラ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2026-12-13",
+     "to": "2026-12-30",
      "p": "day",
      "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
+     "url": "https://horipro-stage.jp/stage/electra2026/",
      "genre": "ミュージカル"
     },
     {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
+     "title": "詩と音楽の光景-エレクトラ-",
      "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-10",
-     "to": "2027-01-11",
+     "from": "2027-01-21",
+     "to": "2027-01-22",
      "p": "day",
      "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
+     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     },
     {
@@ -1742,43 +1420,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3878600001-P0030010P021002?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
-   "name": "MAOTO",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "博多座",
-     "from": "2027-01-03",
-     "to": "2027-01-24",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/147",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -2193,43 +1834,6 @@
    "musical": true
   },
   {
-   "name": "上白石萌音",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "博多座",
-     "from": "2027-01-03",
-     "to": "2027-01-24",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/147",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
    "name": "中本大賀",
    "runs": [
     {
@@ -2256,7 +1860,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-20",
+     "to": "2027-03-28",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -2600,43 +2204,6 @@
    "musical": true
   },
   {
-   "name": "原広実",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "博多座",
-     "from": "2027-01-03",
-     "to": "2027-01-24",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/147",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
    "name": "吉柳咲良",
    "runs": [
     {
@@ -2667,43 +2234,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
-   "name": "吉田萌美",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "博多座",
-     "from": "2027-01-03",
-     "to": "2027-01-24",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/147",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -2748,43 +2278,6 @@
    "musical": true
   },
   {
-   "name": "咲良",
-   "runs": [
-    {
-     "title": "ミュージカル『モンティ・パイソンのSPAMALOT』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2027-01-06",
-     "to": "2027-01-31",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.spamalot.jp/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "モンティ・パイソンのSPAMALOT",
-     "t": "オリックス劇場",
-     "from": "2027-02-05",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/0642060001-P0030024P021006?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ドリアン・グレイ",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
    "name": "唯月ふうか",
    "runs": [
     {
@@ -2811,7 +2304,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-20",
+     "to": "2027-03-28",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -2852,43 +2345,6 @@
      "p": "day",
      "co": "other",
      "url": "https://theatre-orb.com/lineup/27_magicians-elephant/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
-   "name": "坂口杏奈",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "博多座",
-     "from": "2027-01-03",
-     "to": "2027-01-24",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/147",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -3037,6 +2493,43 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3777090001-P0030015P021004?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
+   "name": "大塚悠斗",
+   "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
+     "t": "博多座",
+     "from": "2027-04-21",
+     "to": "2027-04-29",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/141",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "『RRR』",
+     "t": "日生劇場",
+     "from": "2027-05-08",
+     "to": "2027-05-30",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     }
    ],
@@ -3340,6 +2833,43 @@
    "musical": true
   },
   {
+   "name": "安蘭けい",
+   "runs": [
+    {
+     "title": "『FOUR MINUTES -4分間のピアニスト-』",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-10",
+     "to": "2027-01-11",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/fourminutesjp/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『ラグタイム』",
+     "t": "東京芸術劇場 プレイハウス",
+     "from": "2027-03-10",
+     "to": "2027-04-04",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/ragtime/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ラグタイム",
+     "t": "愛知県芸術劇場 大ホール",
+     "from": "2027-04-10",
+     "to": "2027-04-11",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/3878600001-P0030010P021002?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
    "name": "安部誠司",
    "runs": [
     {
@@ -3451,43 +2981,6 @@
    "musical": true
   },
   {
-   "name": "富田亜希",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "博多座",
-     "from": "2027-01-03",
-     "to": "2027-01-24",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/147",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
    "name": "小松育海",
    "runs": [
     {
@@ -3555,43 +3048,6 @@
      "p": "day",
      "co": "toho",
      "url": "https://www.tohostage.com/12kokuki_Live/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
-   "name": "小野田龍之介",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "博多座",
-     "from": "2027-01-03",
-     "to": "2027-01-24",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/147",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -3895,36 +3351,36 @@
    "musical": true
   },
   {
-   "name": "廣瀬喜一",
+   "name": "平野綾",
    "runs": [
     {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
+     "title": "9 to 5",
+     "t": "日本青年館ホール",
+     "from": "2027-02-23",
+     "to": "2027-03-10",
      "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4113650001-P0030014P021015?P1=0817",
      "genre": "ミュージカル"
     },
     {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "博多座",
-     "from": "2027-01-03",
-     "to": "2027-01-24",
+     "title": "9 to 5",
+     "t": "SkyシアターMBS",
+     "from": "2027-03-19",
+     "to": "2027-03-22",
      "p": "day",
      "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/147",
+     "url": "https://eplus.jp/sf/detail/4113650001-P0030016P021004?P1=0817",
      "genre": "ミュージカル"
     },
     {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
+     "title": "ミュージカル『9 to 5』",
+     "t": "御園座",
+     "from": "2027-03-26",
+     "to": "2027-03-28",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "url": "https://www.misonoza.co.jp/lineup/month270326.html",
      "genre": "ミュージカル"
     }
    ],
@@ -3969,43 +3425,6 @@
    "musical": true
   },
   {
-   "name": "彩橋みゆ",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "博多座",
-     "from": "2027-01-03",
-     "to": "2027-01-24",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/147",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
    "name": "彩花まり",
    "runs": [
     {
@@ -4036,43 +3455,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
-   "name": "彩風咲奈",
-   "runs": [
-    {
-     "title": "ジョン&ジェン",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2026-12-26",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/3913560001-P0030006P021025?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『LA VIOLETERA(ラ・ヴィオレテラ)』",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-02-12",
-     "to": "2027-02-17",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/schedule/1398",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『LA VIOLETERA(ラ・ヴィオレテラ)』",
-     "t": "東京建物ブリリアホール",
-     "from": "2027-02-23",
-     "to": "2027-02-28",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/schedule/1398",
      "genre": "ミュージカル"
     }
    ],
@@ -4117,43 +3499,6 @@
    "musical": true
   },
   {
-   "name": "愛加あゆ",
-   "runs": [
-    {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "イヴ・サンローラン",
-     "t": "サンシャイン劇場",
-     "from": "2027-02-27",
-     "to": "2027-03-09",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/2787340001-P0030003P021010?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "イヴ・サンローラン",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-03-13",
-     "to": "2027-03-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/2787340001-P0030004P021014?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
    "name": "星えり菜*",
    "runs": [
     {
@@ -4184,43 +3529,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
-   "name": "晴音アキ",
-   "runs": [
-    {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『LA VIOLETERA(ラ・ヴィオレテラ)』",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-02-12",
-     "to": "2027-02-17",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/schedule/1398",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『LA VIOLETERA(ラ・ヴィオレテラ)』",
-     "t": "東京建物ブリリアホール",
-     "from": "2027-02-23",
-     "to": "2027-02-28",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/schedule/1398",
      "genre": "ミュージカル"
     }
    ],
@@ -4328,7 +3636,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-20",
+     "to": "2027-03-28",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -4345,7 +3653,7 @@
      "title": "イヴ・サンローラン",
      "t": "サンシャイン劇場",
      "from": "2027-02-27",
-     "to": "2027-03-09",
+     "to": "2027-03-04",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/2787340001-P0030003P021010?P1=0817",
@@ -4369,6 +3677,43 @@
      "p": "month",
      "co": "toho",
      "url": "https://www.tohostage.com/jojo/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
+   "name": "松岡広大",
+   "runs": [
+    {
+     "title": "『FOUR MINUTES -4分間のピアニスト-』",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-10",
+     "to": "2027-01-11",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/fourminutesjp/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『スウィーニー・トッド フリート街の悪魔の理髪師』",
+     "t": "東京国際フォーラム ホールC",
+     "from": "2027-03-16",
+     "to": "2027-03-28",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.t-i-forum.co.jp/visitors/event/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "スウィーニー・トッド フリート街の悪魔の理髪師",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-04-17",
+     "to": "2027-04-18",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/3983770003-P0030008P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -4513,7 +3858,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-20",
+     "to": "2027-03-28",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -4550,7 +3895,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-20",
+     "to": "2027-03-28",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -4587,10 +3932,47 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-20",
+     "to": "2027-03-28",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
+   "name": "森下結音",
+   "runs": [
+    {
+     "title": "ミュージカル『ミー&マイガール』",
+     "t": "博多座",
+     "from": "2027-01-03",
+     "to": "2027-01-24",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/147",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル マジシャンズ・エレファント~ピーターと象と魔術師~",
+     "t": "東急シアターオーブ",
+     "from": "2027-04-12",
+     "to": "2027-05-03",
+     "p": "day",
+     "co": "other",
+     "url": "https://theatre-orb.com/lineup/27_magicians-elephant/",
      "genre": "ミュージカル"
     }
    ],
@@ -4665,43 +4047,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
-   "name": "楢原じゅんや",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "博多座",
-     "from": "2027-01-03",
-     "to": "2027-01-24",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/147",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -4820,43 +4165,6 @@
    "musical": true
   },
   {
-   "name": "池田成志",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "博多座",
-     "from": "2027-01-03",
-     "to": "2027-01-24",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/147",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
    "name": "池谷祐子",
    "runs": [
     {
@@ -4957,7 +4265,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-20",
+     "to": "2027-03-28",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -5190,6 +4498,43 @@
    "musical": true
   },
   {
+   "name": "瀬奈じゅん",
+   "runs": [
+    {
+     "title": "ミュージカル『ミー&マイガール』",
+     "t": "博多座",
+     "from": "2027-01-03",
+     "to": "2027-01-24",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/147",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル マジシャンズ・エレファント~ピーターと象と魔術師~",
+     "t": "東急シアターオーブ",
+     "from": "2027-04-12",
+     "to": "2027-05-03",
+     "p": "day",
+     "co": "other",
+     "url": "https://theatre-orb.com/lineup/27_magicians-elephant/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
    "name": "田中秀哉",
    "runs": [
     {
@@ -5220,6 +4565,43 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
+   "name": "田村芽実",
+   "runs": [
+    {
+     "title": "『FOUR MINUTES -4分間のピアニスト-』",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-10",
+     "to": "2027-01-11",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/fourminutesjp/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『スウィーニー・トッド フリート街の悪魔の理髪師』",
+     "t": "東京国際フォーラム ホールC",
+     "from": "2027-03-16",
+     "to": "2027-03-28",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.t-i-forum.co.jp/visitors/event/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "スウィーニー・トッド フリート街の悪魔の理髪師",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-04-17",
+     "to": "2027-04-18",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/3983770003-P0030008P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -5327,7 +4709,7 @@
      "title": "キングアーサー",
      "t": "新国立劇場 中劇場",
      "from": "2027-03-06",
-     "to": "2027-03-20",
+     "to": "2027-03-28",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3671710001-P0030017P021004?P1=0817",
@@ -5368,117 +4750,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
-   "name": "章平",
-   "runs": [
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "東京芸術劇場 シアターウエスト",
-     "from": "2026-12-07",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-10",
-     "to": "2027-01-11",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ジョジョの奇妙な冒険 ファントムブラッド』",
-     "t": "TBS赤坂ACTシアター",
-     "from": "2027-06-01",
-     "to": "2027-07-31",
-     "p": "month",
-     "co": "toho",
-     "url": "https://www.tohostage.com/jojo/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
-   "name": "篠本りの",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "博多座",
-     "from": "2027-01-03",
-     "to": "2027-01-24",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/147",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
-   "name": "米澤賢人",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "博多座",
-     "from": "2027-01-03",
-     "to": "2027-01-24",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/147",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -5708,43 +4979,6 @@
    "musical": true
   },
   {
-   "name": "荒川務",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "博多座",
-     "from": "2027-01-03",
-     "to": "2027-01-24",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/147",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
    "name": "萩原エノーク",
    "runs": [
     {
@@ -5960,117 +5194,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
-   "name": "金子桃子",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "博多座",
-     "from": "2027-01-03",
-     "to": "2027-01-24",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/147",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
-   "name": "鈴木遼太",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "博多座",
-     "from": "2027-01-03",
-     "to": "2027-01-24",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/147",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
-   "name": "鑓水海人",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "博多座",
-     "from": "2027-01-03",
-     "to": "2027-01-24",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/147",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -6370,7 +5493,7 @@
      "title": "イヴ・サンローラン",
      "t": "サンシャイン劇場",
      "from": "2027-02-27",
-     "to": "2027-03-09",
+     "to": "2027-03-04",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/2787340001-P0030003P021010?P1=0817",
@@ -6384,6 +5507,33 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/2787340001-P0030004P021014?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "MAOTO",
+   "runs": [
+    {
+     "title": "ミュージカル『ミー&マイガール』",
+     "t": "博多座",
+     "from": "2027-01-03",
+     "to": "2027-01-24",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/147",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -6526,6 +5676,33 @@
    "musical": true
   },
   {
+   "name": "りんたろう",
+   "runs": [
+    {
+     "title": "ミュージカル『ジャック・ザ・リッパー』",
+     "t": "新宿文化センター 大ホール",
+     "from": "2027-01-29",
+     "to": "2027-02-07",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/jacktheripper2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『ドリアン・グレイ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2027-04-18",
+     "to": "2027-05-09",
+     "p": "day",
+     "co": "other",
+     "url": "https://musical-doriangray.jp/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "アトス",
    "runs": [
     {
@@ -6607,33 +5784,6 @@
    "musical": true
   },
   {
-   "name": "オフステージピアニスト",
-   "runs": [
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "東京芸術劇場 シアターウエスト",
-     "from": "2026-12-07",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-10",
-     "to": "2027-01-11",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "オリジナル振付",
    "runs": [
     {
@@ -6654,33 +5804,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/schedule/1367",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "オンステージピアニスト",
-   "runs": [
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "東京芸術劇場 シアターウエスト",
-     "from": "2026-12-07",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-10",
-     "to": "2027-01-11",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
      "genre": "ミュージカル"
     }
    ],
@@ -7126,7 +6249,7 @@
      "title": "イヴ・サンローラン",
      "t": "サンシャイン劇場",
      "from": "2027-02-27",
-     "to": "2027-03-09",
+     "to": "2027-03-04",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/2787340001-P0030003P021010?P1=0817",
@@ -7140,33 +6263,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/2787340001-P0030004P021014?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "三井夕萌",
-   "runs": [
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "東京芸術劇場 シアターウエスト",
-     "from": "2026-12-07",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-10",
-     "to": "2027-01-11",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
      "genre": "ミュージカル"
     }
    ],
@@ -7255,6 +6351,60 @@
    "musical": true
   },
   {
+   "name": "上田尚弘",
+   "runs": [
+    {
+     "title": "ミュージカル『ドリアン・グレイ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2027-04-18",
+     "to": "2027-05-09",
+     "p": "day",
+     "co": "other",
+     "url": "https://musical-doriangray.jp/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ドリアン・グレイ",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "上白石萌音",
+   "runs": [
+    {
+     "title": "ミュージカル『ミー&マイガール』",
+     "t": "博多座",
+     "from": "2027-01-03",
+     "to": "2027-01-24",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/147",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "下永龍正",
    "runs": [
     {
@@ -7288,7 +6438,7 @@
      "title": "イヴ・サンローラン",
      "t": "サンシャイン劇場",
      "from": "2027-02-27",
-     "to": "2027-03-09",
+     "to": "2027-03-04",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/2787340001-P0030003P021010?P1=0817",
@@ -7363,33 +6513,6 @@
    "musical": true
   },
   {
-   "name": "中村まこと",
-   "runs": [
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "東京芸術劇場 シアターウエスト",
-     "from": "2026-12-07",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-10",
-     "to": "2027-01-11",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "中桐聖弥",
    "runs": [
     {
@@ -7437,33 +6560,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "中西司",
-   "runs": [
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "東京芸術劇場 シアターウエスト",
-     "from": "2026-12-07",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-10",
-     "to": "2027-01-11",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
      "genre": "ミュージカル"
     }
    ],
@@ -7531,7 +6627,7 @@
      "title": "イヴ・サンローラン",
      "t": "サンシャイン劇場",
      "from": "2027-02-27",
-     "to": "2027-03-09",
+     "to": "2027-03-04",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/2787340001-P0030003P021010?P1=0817",
@@ -7795,6 +6891,33 @@
    "musical": true
   },
   {
+   "name": "原広実",
+   "runs": [
+    {
+     "title": "ミュージカル『ミー&マイガール』",
+     "t": "博多座",
+     "from": "2027-01-03",
+     "to": "2027-01-24",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/147",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "古川夏輝",
    "runs": [
     {
@@ -7896,33 +7019,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.hakataza.co.jp/lineup/170",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "吉井乃歌*",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -8038,6 +7134,33 @@
    "musical": true
   },
   {
+   "name": "吉田萌美",
+   "runs": [
+    {
+     "title": "ミュージカル『ミー&マイガール』",
+     "t": "博多座",
+     "from": "2027-01-03",
+     "to": "2027-01-24",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/147",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "坂元健児",
    "runs": [
     {
@@ -8058,6 +7181,33 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/4645580001-P0030003P021005?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "坂口杏奈",
+   "runs": [
+    {
+     "title": "ミュージカル『ミー&マイガール』",
+     "t": "博多座",
+     "from": "2027-01-03",
+     "to": "2027-01-24",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/147",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -8092,26 +7242,26 @@
    "musical": true
   },
   {
-   "name": "堀江慎也",
+   "name": "堀田聖奈",
    "runs": [
     {
-     "title": "ミュージカル『モンティ・パイソンのSPAMALOT』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2027-01-06",
-     "to": "2027-01-31",
+     "title": "ミュージカル『ドリアン・グレイ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2027-04-18",
+     "to": "2027-05-09",
      "p": "day",
      "co": "other",
-     "url": "https://www.spamalot.jp/",
+     "url": "https://musical-doriangray.jp/",
      "genre": "ミュージカル"
     },
     {
-     "title": "モンティ・パイソンのSPAMALOT",
-     "t": "オリックス劇場",
-     "from": "2027-02-05",
-     "to": "2027-02-08",
+     "title": "ドリアン・グレイ",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/0642060001-P0030024P021006?P1=0817",
+     "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -8254,33 +7404,6 @@
    "musical": true
   },
   {
-   "name": "大月さゆ",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "大空ゆうひ",
    "runs": [
     {
@@ -8308,40 +7431,13 @@
    "musical": true
   },
   {
-   "name": "天上うらら",
-   "runs": [
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "東京芸術劇場 シアターウエスト",
-     "from": "2026-12-07",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-10",
-     "to": "2027-01-11",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "姿月あさと",
    "runs": [
     {
      "title": "イヴ・サンローラン",
      "t": "サンシャイン劇場",
      "from": "2027-02-27",
-     "to": "2027-03-09",
+     "to": "2027-03-04",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/2787340001-P0030003P021010?P1=0817",
@@ -8470,33 +7566,6 @@
    "musical": true
   },
   {
-   "name": "宮島朋宏",
-   "runs": [
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "東京芸術劇場 シアターウエスト",
-     "from": "2026-12-07",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-10",
-     "to": "2027-01-11",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "宮村大輔",
    "runs": [
     {
@@ -8571,6 +7640,33 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3777090001-P0030015P021004?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "富田亜希",
+   "runs": [
+    {
+     "title": "ミュージカル『ミー&マイガール』",
+     "t": "博多座",
+     "from": "2027-01-03",
+     "to": "2027-01-24",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/147",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -8659,16 +7755,16 @@
    "musical": true
   },
   {
-   "name": "小此木麻里",
+   "name": "小野田龍之介",
    "runs": [
     {
      "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
+     "t": "博多座",
+     "from": "2027-01-03",
+     "to": "2027-01-24",
      "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/147",
      "genre": "ミュージカル"
     },
     {
@@ -8827,7 +7923,7 @@
      "title": "イヴ・サンローラン",
      "t": "サンシャイン劇場",
      "from": "2027-02-27",
-     "to": "2027-03-09",
+     "to": "2027-03-04",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/2787340001-P0030003P021010?P1=0817",
@@ -8983,13 +8079,40 @@
    "musical": true
   },
   {
+   "name": "廣瀬喜一",
+   "runs": [
+    {
+     "title": "ミュージカル『ミー&マイガール』",
+     "t": "博多座",
+     "from": "2027-01-03",
+     "to": "2027-01-24",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/147",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "廣瀬真平",
    "runs": [
     {
      "title": "イヴ・サンローラン",
      "t": "サンシャイン劇場",
      "from": "2027-02-27",
-     "to": "2027-03-09",
+     "to": "2027-03-04",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/2787340001-P0030003P021010?P1=0817",
@@ -9064,6 +8187,60 @@
    "musical": true
   },
   {
+   "name": "彩橋みゆ",
+   "runs": [
+    {
+     "title": "ミュージカル『ミー&マイガール』",
+     "t": "博多座",
+     "from": "2027-01-03",
+     "to": "2027-01-24",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/147",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "彩風咲奈",
+   "runs": [
+    {
+     "title": "『LA VIOLETERA(ラ・ヴィオレテラ)』",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-02-12",
+     "to": "2027-02-17",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/schedule/1398",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "『LA VIOLETERA(ラ・ヴィオレテラ)』",
+     "t": "東京建物ブリリアホール",
+     "from": "2027-02-23",
+     "to": "2027-02-28",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/schedule/1398",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "徳重聡",
    "runs": [
     {
@@ -9091,13 +8268,13 @@
    "musical": true
   },
   {
-   "name": "感音",
+   "name": "愛加あゆ",
    "runs": [
     {
      "title": "イヴ・サンローラン",
      "t": "サンシャイン劇場",
      "from": "2027-02-27",
-     "to": "2027-03-09",
+     "to": "2027-03-04",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/2787340001-P0030003P021010?P1=0817",
@@ -9111,6 +8288,60 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/2787340001-P0030004P021014?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "感音",
+   "runs": [
+    {
+     "title": "イヴ・サンローラン",
+     "t": "サンシャイン劇場",
+     "from": "2027-02-27",
+     "to": "2027-03-04",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/2787340001-P0030003P021010?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "イヴ・サンローラン",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-03-13",
+     "to": "2027-03-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/2787340001-P0030004P021014?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "政田洋平",
+   "runs": [
+    {
+     "title": "ミュージカル『ラ・カージュ・オ・フォール』",
+     "t": "日生劇場",
+     "from": "2026-12-09",
+     "to": "2026-12-29",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/lacage/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『ドリアン・グレイ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2027-04-18",
+     "to": "2027-05-09",
+     "p": "day",
+     "co": "other",
+     "url": "https://musical-doriangray.jp/",
      "genre": "ミュージカル"
     }
    ],
@@ -9199,33 +8430,6 @@
    "musical": true
   },
   {
-   "name": "昆夏美",
-   "runs": [
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "東京芸術劇場 シアターウエスト",
-     "from": "2026-12-07",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-10",
-     "to": "2027-01-11",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "星駿成",
    "runs": [
     {
@@ -9246,6 +8450,33 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "晴音アキ",
+   "runs": [
+    {
+     "title": "『LA VIOLETERA(ラ・ヴィオレテラ)』",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-02-12",
+     "to": "2027-02-17",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/schedule/1398",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "『LA VIOLETERA(ラ・ヴィオレテラ)』",
+     "t": "東京建物ブリリアホール",
+     "from": "2027-02-23",
+     "to": "2027-02-28",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/schedule/1398",
      "genre": "ミュージカル"
     }
    ],
@@ -9327,60 +8558,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "杉田未央",
-   "runs": [
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "東京芸術劇場 シアターウエスト",
-     "from": "2026-12-07",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-10",
-     "to": "2027-01-11",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "杉﨑沙耶",
-   "runs": [
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "東京芸術劇場 シアターウエスト",
-     "from": "2026-12-07",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-10",
-     "to": "2027-01-11",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
      "genre": "ミュージカル"
     }
    ],
@@ -9502,7 +8679,7 @@
      "title": "イヴ・サンローラン",
      "t": "サンシャイン劇場",
      "from": "2027-02-27",
-     "to": "2027-03-09",
+     "to": "2027-03-04",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/2787340001-P0030003P021010?P1=0817",
@@ -9526,13 +8703,13 @@
    "name": "松村雄基",
    "runs": [
     {
-     "title": "ALICE ~不思議の国のアリスより~",
+     "title": "ミュージカル「ALICE ~不思議の国のアリスより~」東京公演",
      "t": "シアターH",
      "from": "2027-02-11",
      "to": "2027-02-14",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/1859830001-P0030022P021001?P1=0817",
+     "url": "https://www.nib.jp/nib_nagasaki/alice/tokyo/",
      "genre": "ミュージカル"
     },
     {
@@ -9577,33 +8754,6 @@
    "musical": true
   },
   {
-   "name": "松永トモカ*",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "林アキラ",
    "runs": [
     {
@@ -9624,33 +8774,6 @@
      "p": "day",
      "co": "other",
      "url": "https://theatre-orb.com/lineup/27_magicians-elephant/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "林瑠奈",
-   "runs": [
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "東京芸術劇場 シアターウエスト",
-     "from": "2026-12-07",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-10",
-     "to": "2027-01-11",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
      "genre": "ミュージカル"
     }
    ],
@@ -9705,6 +8828,33 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "根本玲奈",
+   "runs": [
+    {
+     "title": "ミュージカル『ドリアン・グレイ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2027-04-18",
+     "to": "2027-05-09",
+     "p": "day",
+     "co": "other",
+     "url": "https://musical-doriangray.jp/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ドリアン・グレイ",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -9793,6 +8943,33 @@
    "musical": true
   },
   {
+   "name": "楢原じゅんや",
+   "runs": [
+    {
+     "title": "ミュージカル『ミー&マイガール』",
+     "t": "博多座",
+     "from": "2027-01-03",
+     "to": "2027-01-24",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/147",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "横山達夫",
    "runs": [
     {
@@ -9813,33 +8990,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/0642060001-P0030024P021006?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "橘未佐子",
-   "runs": [
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "東京芸術劇場 シアターウエスト",
-     "from": "2026-12-07",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-10",
-     "to": "2027-01-11",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
      "genre": "ミュージカル"
     }
    ],
@@ -9928,6 +9078,33 @@
    "musical": true
   },
   {
+   "name": "池田成志",
+   "runs": [
+    {
+     "title": "ミュージカル『ミー&マイガール』",
+     "t": "博多座",
+     "from": "2027-01-03",
+     "to": "2027-01-24",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/147",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "深澤統",
    "runs": [
     {
@@ -9955,33 +9132,6 @@
    "musical": true
   },
   {
-   "name": "渡邉寿宏*",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "渡邉隼人",
    "runs": [
     {
@@ -10002,33 +9152,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3777090001-P0030015P021004?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "港幸樹",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -10198,6 +9321,33 @@
    "musical": true
   },
   {
+   "name": "熊澤沙穂",
+   "runs": [
+    {
+     "title": "ミュージカル『ジャック・ザ・リッパー』",
+     "t": "新宿文化センター 大ホール",
+     "from": "2027-01-29",
+     "to": "2027-02-07",
+     "p": "day",
+     "co": "other",
+     "url": "https://horipro-stage.jp/stage/jacktheripper2026/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『ドリアン・グレイ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2027-04-18",
+     "to": "2027-05-09",
+     "p": "day",
+     "co": "other",
+     "url": "https://musical-doriangray.jp/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "熊谷彩春",
    "runs": [
     {
@@ -10285,7 +9435,7 @@
      "title": "イヴ・サンローラン",
      "t": "サンシャイン劇場",
      "from": "2027-02-27",
-     "to": "2027-03-09",
+     "to": "2027-03-04",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/2787340001-P0030003P021010?P1=0817",
@@ -10299,33 +9449,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/2787340001-P0030004P021014?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "田村雄一",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -10630,33 +9753,6 @@
    "musical": true
   },
   {
-   "name": "神田恭兵",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "神谷玲花",
    "runs": [
     {
@@ -10819,6 +9915,33 @@
    "musical": true
   },
   {
+   "name": "章平",
+   "runs": [
+    {
+     "title": "『FOUR MINUTES -4分間のピアニスト-』",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-10",
+     "to": "2027-01-11",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/fourminutesjp/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『ジョジョの奇妙な冒険 ファントムブラッド』",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-06-01",
+     "to": "2027-07-31",
+     "p": "month",
+     "co": "toho",
+     "url": "https://www.tohostage.com/jojo/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "竹内夢",
    "runs": [
     {
@@ -10873,16 +9996,97 @@
    "musical": true
   },
   {
+   "name": "篠本りの",
+   "runs": [
+    {
+     "title": "ミュージカル『ミー&マイガール』",
+     "t": "博多座",
+     "from": "2027-01-03",
+     "to": "2027-01-24",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/147",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "米澤賢人",
+   "runs": [
+    {
+     "title": "ミュージカル『ミー&マイガール』",
+     "t": "博多座",
+     "from": "2027-01-03",
+     "to": "2027-01-24",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/147",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "紙谷昇世",
+   "runs": [
+    {
+     "title": "ミュージカル『モンティ・パイソンのSPAMALOT』",
+     "t": "EX THEATER ARIAKE",
+     "from": "2027-01-06",
+     "to": "2027-01-31",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.spamalot.jp/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モンティ・パイソンのSPAMALOT",
+     "t": "オリックス劇場",
+     "from": "2027-02-05",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0642060001-P0030024P021006?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "紫吹淳",
    "runs": [
     {
-     "title": "ナビレラ",
+     "title": "リーディングドラマ「ナビレラ」",
      "t": "シアターH",
      "from": "2027-03-03",
      "to": "2027-03-07",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/4618780001-P0030002P021005?P1=0817",
+     "url": "https://ml-geki.com/navillera/",
      "genre": "ミュージカル"
     },
     {
@@ -10906,7 +10110,7 @@
      "title": "イヴ・サンローラン",
      "t": "サンシャイン劇場",
      "from": "2027-02-27",
-     "to": "2027-03-09",
+     "to": "2027-03-04",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/2787340001-P0030003P021010?P1=0817",
@@ -11122,7 +10326,7 @@
      "title": "イヴ・サンローラン",
      "t": "サンシャイン劇場",
      "from": "2027-02-27",
-     "to": "2027-03-09",
+     "to": "2027-03-04",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/2787340001-P0030003P021010?P1=0817",
@@ -11136,6 +10340,33 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/2787340001-P0030004P021014?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "荒川務",
+   "runs": [
+    {
+     "title": "ミュージカル『ミー&マイガール』",
+     "t": "博多座",
+     "from": "2027-01-03",
+     "to": "2027-01-24",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/147",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -11251,26 +10482,26 @@
    "musical": true
   },
   {
-   "name": "藤田晴*",
+   "name": "藤田実里",
    "runs": [
     {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
+     "title": "ミュージカル『ドリアン・グレイ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2027-04-18",
+     "to": "2027-05-09",
      "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
+     "co": "other",
+     "url": "https://musical-doriangray.jp/",
      "genre": "ミュージカル"
     },
     {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
+     "title": "ドリアン・グレイ",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -11298,33 +10529,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/schedule/1398",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "角川美紗",
-   "runs": [
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "東京芸術劇場 シアターウエスト",
-     "from": "2026-12-07",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-10",
-     "to": "2027-01-11",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
      "genre": "ミュージカル"
     }
    ],
@@ -11467,13 +10671,40 @@
    "musical": true
   },
   {
+   "name": "金子桃子",
+   "runs": [
+    {
+     "title": "ミュージカル『ミー&マイガール』",
+     "t": "博多座",
+     "from": "2027-01-03",
+     "to": "2027-01-24",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/147",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "鈴木凌平",
    "runs": [
     {
      "title": "イヴ・サンローラン",
      "t": "サンシャイン劇場",
      "from": "2027-02-27",
-     "to": "2027-03-09",
+     "to": "2027-03-04",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/2787340001-P0030003P021010?P1=0817",
@@ -11521,13 +10752,40 @@
    "musical": true
   },
   {
+   "name": "鈴木遼太",
+   "runs": [
+    {
+     "title": "ミュージカル『ミー&マイガール』",
+     "t": "博多座",
+     "from": "2027-01-03",
+     "to": "2027-01-24",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/147",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "鍵本輝",
    "runs": [
     {
      "title": "イヴ・サンローラン",
      "t": "サンシャイン劇場",
      "from": "2027-02-27",
-     "to": "2027-03-09",
+     "to": "2027-03-04",
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/2787340001-P0030003P021010?P1=0817",
@@ -11541,6 +10799,33 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/2787340001-P0030004P021014?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "鑓水海人",
+   "runs": [
+    {
+     "title": "ミュージカル『ミー&マイガール』",
+     "t": "博多座",
+     "from": "2027-01-03",
+     "to": "2027-01-24",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/147",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -11954,6 +11239,23 @@
    "musical": true
   },
   {
+   "name": "Ensemble",
+   "runs": [
+    {
+     "title": "『ムーラン・ルージュ!ザ・ミュージカル』",
+     "t": "EX THEATER ARIAKE",
+     "from": "2027-06-01",
+     "to": "2027-08-31",
+     "p": "season",
+     "co": "other",
+     "url": "https://www.tohostage.com/moulinmusical_japan/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "Forest",
    "runs": [
     {
@@ -12195,13 +11497,13 @@
    "name": "ROLLY",
    "runs": [
     {
-     "title": "ALICE ~不思議の国のアリスより~",
+     "title": "ミュージカル「ALICE ~不思議の国のアリスより~」東京公演",
      "t": "シアターH",
      "from": "2027-02-11",
      "to": "2027-02-14",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/1859830001-P0030022P021001?P1=0817",
+     "url": "https://www.nib.jp/nib_nagasaki/alice/tokyo/",
      "genre": "ミュージカル"
     }
    ],
@@ -12566,23 +11868,6 @@
    "musical": true
   },
   {
-   "name": "することになりました。",
-   "runs": [
-    {
-     "title": "ミュージカル『モンティ・パイソンのSPAMALOT』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2027-01-06",
-     "to": "2027-01-31",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.spamalot.jp/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "そして長塚圭史",
    "runs": [
     {
@@ -12695,23 +11980,6 @@
      "p": "day",
      "co": "other",
      "url": "https://theatre-orb.com/lineup/27_kinkyboots/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "りんたろう",
-   "runs": [
-    {
-     "title": "ミュージカル『ジャック・ザ・リッパー』",
-     "t": "新宿文化センター 大ホール",
-     "from": "2027-01-29",
-     "to": "2027-02-07",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/jacktheripper2026/",
      "genre": "ミュージカル"
     }
    ],
@@ -12974,6 +12242,23 @@
    "musical": true
   },
   {
+   "name": "オフステージピアニスト",
+   "runs": [
+    {
+     "title": "『FOUR MINUTES -4分間のピアニスト-』",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-10",
+     "to": "2027-01-11",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/fourminutesjp/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "オリジナル・プロデューサー",
    "runs": [
     {
@@ -13018,6 +12303,23 @@
      "p": "month",
      "co": "toho",
      "url": "https://www.tohostage.com/navillera/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "オンステージピアニスト",
+   "runs": [
+    {
+     "title": "『FOUR MINUTES -4分間のピアニスト-』",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-10",
+     "to": "2027-01-11",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/fourminutesjp/",
      "genre": "ミュージカル"
     }
    ],
@@ -13154,23 +12456,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/4637290001-P0030005P021003?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "クリエイティブ",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2026-12-06",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/me_and_mygirl/",
      "genre": "ミュージカル"
     }
    ],
@@ -13842,23 +13127,6 @@
   },
   {
    "name": "チケットご購入の詳細",
-   "runs": [
-    {
-     "title": "ミュージカル『IRON MASK -三銃士 最終章- 』",
-     "t": "新橋演舞場",
-     "from": "2027-05-01",
-     "to": "2027-05-31",
-     "p": "month",
-     "co": "other",
-     "url": "https://www.shochiku.co.jp/play/schedules/detail/202705_enbujo/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "チケット好評発売中",
    "runs": [
     {
      "title": "ミュージカル『IRON MASK -三銃士 最終章- 』",
@@ -14742,6 +14010,23 @@
    "musical": true
   },
   {
+   "name": "三井夕萌",
+   "runs": [
+    {
+     "title": "『FOUR MINUTES -4分間のピアニスト-』",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-10",
+     "to": "2027-01-11",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/fourminutesjp/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "三島早稀",
    "runs": [
     {
@@ -14769,23 +14054,6 @@
      "p": "day",
      "co": "toho",
      "url": "https://www.tohostage.com/ghostclub/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "上田尚弘",
-   "runs": [
-    {
-     "title": "ドリアン・グレイ",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -14844,23 +14112,6 @@
    "musical": true
   },
   {
-   "name": "両國宏",
-   "runs": [
-    {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "中島祐太",
    "runs": [
     {
@@ -14905,6 +14156,40 @@
      "p": "day",
      "co": "toho",
      "url": "https://www.tohostage.com/lacage/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "中村まこと",
+   "runs": [
+    {
+     "title": "『FOUR MINUTES -4分間のピアニスト-』",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-10",
+     "to": "2027-01-11",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/fourminutesjp/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "中西司",
+   "runs": [
+    {
+     "title": "『FOUR MINUTES -4分間のピアニスト-』",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-10",
+     "to": "2027-01-11",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/fourminutesjp/",
      "genre": "ミュージカル"
     }
    ],
@@ -15082,23 +14367,6 @@
    "musical": true
   },
   {
-   "name": "井上雄太",
-   "runs": [
-    {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "井上音生",
    "runs": [
     {
@@ -15126,23 +14394,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3432640002-P0030002P021007?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "京の年中行事",
-   "runs": [
-    {
-     "title": "ミュージカル『IRON MASK -三銃士 最終章- 』",
-     "t": "新橋演舞場",
-     "from": "2027-05-01",
-     "to": "2027-05-31",
-     "p": "month",
-     "co": "other",
-     "url": "https://www.shochiku.co.jp/play/schedules/detail/202705_enbujo/",
      "genre": "ミュージカル"
     }
    ],
@@ -15269,7 +14520,7 @@
    "musical": true
   },
   {
-   "name": "会場南座",
+   "name": "会場その他",
    "runs": [
     {
      "title": "ミュージカル『IRON MASK -三銃士 最終章- 』",
@@ -15304,6 +14555,23 @@
   },
   {
    "name": "会場歌舞伎座",
+   "runs": [
+    {
+     "title": "ミュージカル『IRON MASK -三銃士 最終章- 』",
+     "t": "新橋演舞場",
+     "from": "2027-05-01",
+     "to": "2027-05-31",
+     "p": "month",
+     "co": "other",
+     "url": "https://www.shochiku.co.jp/play/schedules/detail/202705_enbujo/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "会場浅草公会堂",
    "runs": [
     {
      "title": "ミュージカル『IRON MASK -三銃士 最終章- 』",
@@ -15609,6 +14877,23 @@
    "musical": true
   },
   {
+   "name": "初春大歌舞伎",
+   "runs": [
+    {
+     "title": "ミュージカル『IRON MASK -三銃士 最終章- 』",
+     "t": "新橋演舞場",
+     "from": "2027-05-01",
+     "to": "2027-05-31",
+     "p": "month",
+     "co": "other",
+     "url": "https://www.shochiku.co.jp/play/schedules/detail/202705_enbujo/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "前田美波里",
    "runs": [
     {
@@ -15728,23 +15013,6 @@
    "musical": true
   },
   {
-   "name": "北川アーヴィン学",
-   "runs": [
-    {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "北村沙羅",
    "runs": [
     {
@@ -15755,23 +15023,6 @@
      "p": "day",
      "co": "other",
      "url": "https://musical-jump.com/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "十二月大歌舞伎",
-   "runs": [
-    {
-     "title": "ミュージカル『IRON MASK -三銃士 最終章- 』",
-     "t": "新橋演舞場",
-     "from": "2027-05-01",
-     "to": "2027-05-31",
-     "p": "month",
-     "co": "other",
-     "url": "https://www.shochiku.co.jp/play/schedules/detail/202705_enbujo/",
      "genre": "ミュージカル"
     }
    ],
@@ -15898,16 +15149,33 @@
    "musical": true
   },
   {
+   "name": "吉井乃歌*",
+   "runs": [
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "吉田仁人",
    "runs": [
     {
-     "title": "ナビレラ",
+     "title": "リーディングドラマ「ナビレラ」",
      "t": "シアターH",
      "from": "2027-03-03",
      "to": "2027-03-07",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/4618780001-P0030002P021005?P1=0817",
+     "url": "https://ml-geki.com/navillera/",
      "genre": "ミュージカル"
     }
    ],
@@ -15952,13 +15220,13 @@
    "name": "吉田要士",
    "runs": [
     {
-     "title": "ALICE ~不思議の国のアリスより~",
+     "title": "ミュージカル「ALICE ~不思議の国のアリスより~」東京公演",
      "t": "シアターH",
      "from": "2027-02-11",
      "to": "2027-02-14",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/1859830001-P0030022P021001?P1=0817",
+     "url": "https://www.nib.jp/nib_nagasaki/alice/tokyo/",
      "genre": "ミュージカル"
     }
    ],
@@ -16088,13 +15356,13 @@
    "name": "土屋アンナ",
    "runs": [
     {
-     "title": "ALICE ~不思議の国のアリスより~",
+     "title": "ミュージカル「ALICE ~不思議の国のアリスより~」東京公演",
      "t": "シアターH",
      "from": "2027-02-11",
      "to": "2027-02-14",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/1859830001-P0030022P021001?P1=0817",
+     "url": "https://www.nib.jp/nib_nagasaki/alice/tokyo/",
      "genre": "ミュージカル"
     }
    ],
@@ -16153,23 +15421,6 @@
    "musical": true
   },
   {
-   "name": "堀田聖奈",
-   "runs": [
-    {
-     "title": "ドリアン・グレイ",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "堂珍嘉邦",
    "runs": [
     {
@@ -16180,6 +15431,23 @@
      "p": "day",
      "co": "other",
      "url": "https://horipro-stage.jp/stage/jacktheripper2026/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "堂雪絵",
+   "runs": [
+    {
+     "title": "ミュージカル『ドリアン・グレイ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2027-04-18",
+     "to": "2027-05-09",
+     "p": "day",
+     "co": "other",
+     "url": "https://musical-doriangray.jp/",
      "genre": "ミュージカル"
     }
    ],
@@ -16272,6 +15540,23 @@
    "musical": true
   },
   {
+   "name": "大月さゆ",
+   "runs": [
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "大河ドラマ『青天を衝け』",
    "runs": [
     {
@@ -16350,6 +15635,23 @@
      "p": "day",
      "co": "other",
      "url": "https://theatre-orb.com/lineup/27_magicians-elephant/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "天上うらら",
+   "runs": [
+    {
+     "title": "『FOUR MINUTES -4分間のピアニスト-』",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-10",
+     "to": "2027-01-11",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/fourminutesjp/",
      "genre": "ミュージカル"
     }
    ],
@@ -16476,6 +15778,23 @@
    "musical": true
   },
   {
+   "name": "宮島朋宏",
+   "runs": [
+    {
+     "title": "『FOUR MINUTES -4分間のピアニスト-』",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-10",
+     "to": "2027-01-11",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/fourminutesjp/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "宮崎達也",
    "runs": [
     {
@@ -16578,33 +15897,16 @@
    "musical": true
   },
   {
-   "name": "小川拓哉",
+   "name": "小此木麻里",
    "runs": [
     {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
      "p": "day",
      "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "小川蓮",
-   "runs": [
-    {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -16782,6 +16084,23 @@
    "musical": true
   },
   {
+   "name": "山科諒馬",
+   "runs": [
+    {
+     "title": "ミュージカル『ドリアン・グレイ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2027-04-18",
+     "to": "2027-05-09",
+     "p": "day",
+     "co": "other",
+     "url": "https://musical-doriangray.jp/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "山野靖博",
    "runs": [
     {
@@ -16816,23 +16135,6 @@
    "musical": true
   },
   {
-   "name": "岐洲匠",
-   "runs": [
-    {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "岡まゆみ",
    "runs": [
     {
@@ -16843,23 +16145,6 @@
      "p": "month",
      "co": "toho",
      "url": "https://www.tohostage.com/navillera/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "岡宮来夢",
-   "runs": [
-    {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
      "genre": "ミュージカル"
     }
    ],
@@ -16911,23 +16196,6 @@
      "p": "day",
      "co": "toho",
      "url": "https://www.tohostage.com/lacage/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "岡野一平",
-   "runs": [
-    {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
      "genre": "ミュージカル"
     }
    ],
@@ -17047,23 +16315,6 @@
      "p": "day",
      "co": "other",
      "url": "https://musical-jump.com/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "川上将大",
-   "runs": [
-    {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
      "genre": "ミュージカル"
     }
    ],
@@ -17292,23 +16543,6 @@
    "musical": true
   },
   {
-   "name": "政田洋平",
-   "runs": [
-    {
-     "title": "ミュージカル『ラ・カージュ・オ・フォール』",
-     "t": "日生劇場",
-     "from": "2026-12-09",
-     "to": "2026-12-29",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/lacage/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "敷村珠夕",
    "runs": [
     {
@@ -17462,6 +16696,23 @@
    "musical": true
   },
   {
+   "name": "新春浅草歌舞伎",
+   "runs": [
+    {
+     "title": "ミュージカル『IRON MASK -三銃士 最終章- 』",
+     "t": "新橋演舞場",
+     "from": "2027-05-01",
+     "to": "2027-05-31",
+     "p": "month",
+     "co": "other",
+     "url": "https://www.shochiku.co.jp/play/schedules/detail/202705_enbujo/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "新村未都",
    "runs": [
     {
@@ -17523,6 +16774,23 @@
      "p": "day",
      "co": "other",
      "url": "https://www.shochiku.co.jp/play/schedules/detail/2702_enbujo/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "昆夏美",
+   "runs": [
+    {
+     "title": "『FOUR MINUTES -4分間のピアニスト-』",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-10",
+     "to": "2027-01-11",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/fourminutesjp/",
      "genre": "ミュージカル"
     }
    ],
@@ -17768,23 +17036,6 @@
    "musical": true
   },
   {
-   "name": "木村風太",
-   "runs": [
-    {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "杉山真梨佳",
    "runs": [
     {
@@ -17812,6 +17063,40 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3432640002-P0030002P021007?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "杉田未央",
+   "runs": [
+    {
+     "title": "『FOUR MINUTES -4分間のピアニスト-』",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-10",
+     "to": "2027-01-11",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/fourminutesjp/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "杉﨑沙耶",
+   "runs": [
+    {
+     "title": "『FOUR MINUTES -4分間のピアニスト-』",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-10",
+     "to": "2027-01-11",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/fourminutesjp/",
      "genre": "ミュージカル"
     }
    ],
@@ -18074,6 +17359,23 @@
    "musical": true
   },
   {
+   "name": "松永トモカ*",
+   "runs": [
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "松浪ゆの",
    "runs": [
     {
@@ -18227,6 +17529,23 @@
    "musical": true
   },
   {
+   "name": "林瑠奈",
+   "runs": [
+    {
+     "title": "『FOUR MINUTES -4分間のピアニスト-』",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-10",
+     "to": "2027-01-11",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/fourminutesjp/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "林翔太",
    "runs": [
     {
@@ -18356,23 +17675,6 @@
      "p": "month",
      "co": "other",
      "url": "https://www.shochiku.co.jp/play/schedules/detail/202705_enbujo/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "根本玲奈",
-   "runs": [
-    {
-     "title": "ドリアン・グレイ",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -18526,6 +17828,23 @@
      "p": "day",
      "co": "other",
      "url": "https://horipro-stage.jp/stage/jacktheripper2026/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "橘未佐子",
+   "runs": [
+    {
+     "title": "『FOUR MINUTES -4分間のピアニスト-』",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-10",
+     "to": "2027-01-11",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/fourminutesjp/",
      "genre": "ミュージカル"
     }
    ],
@@ -18737,23 +18056,6 @@
    "musical": true
   },
   {
-   "name": "江口航",
-   "runs": [
-    {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "河野駿介",
    "runs": [
     {
@@ -18839,23 +18141,6 @@
    "musical": true
   },
   {
-   "name": "清水一雅子",
-   "runs": [
-    {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "清水理子",
    "runs": [
     {
@@ -18883,23 +18168,6 @@
      "p": "month",
      "co": "toho",
      "url": "https://www.tohostage.com/jojo/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "清田智彦",
-   "runs": [
-    {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
      "genre": "ミュージカル"
     }
    ],
@@ -19009,6 +18277,23 @@
    "musical": true
   },
   {
+   "name": "渡邉寿宏*",
+   "runs": [
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "温水洋一",
    "runs": [
     {
@@ -19026,6 +18311,23 @@
    "musical": true
   },
   {
+   "name": "港幸樹",
+   "runs": [
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "溝渕俊介",
    "runs": [
     {
@@ -19036,23 +18338,6 @@
      "p": "day",
      "co": "other",
      "url": "https://theatre-orb.com/lineup/27_nymc/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "演劇",
-   "runs": [
-    {
-     "title": "ミュージカル『IRON MASK -三銃士 最終章- 』",
-     "t": "新橋演舞場",
-     "from": "2027-05-01",
-     "to": "2027-05-31",
-     "p": "month",
-     "co": "other",
-     "url": "https://www.shochiku.co.jp/play/schedules/detail/202705_enbujo/",
      "genre": "ミュージカル"
     }
    ],
@@ -19145,23 +18430,6 @@
    "musical": true
   },
   {
-   "name": "熊澤沙穂",
-   "runs": [
-    {
-     "title": "ミュージカル『ジャック・ザ・リッパー』",
-     "t": "新宿文化センター 大ホール",
-     "from": "2027-01-29",
-     "to": "2027-02-07",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/jacktheripper2026/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "熊澤沙穂堂",
    "runs": [
     {
@@ -19247,23 +18515,6 @@
    "musical": true
   },
   {
-   "name": "琴音和葉",
-   "runs": [
-    {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "田中れいな",
    "runs": [
     {
@@ -19284,30 +18535,13 @@
    "name": "田中夢羽",
    "runs": [
     {
-     "title": "ALICE ~不思議の国のアリスより~",
+     "title": "ミュージカル「ALICE ~不思議の国のアリスより~」東京公演",
      "t": "シアターH",
      "from": "2027-02-11",
      "to": "2027-02-14",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/1859830001-P0030022P021001?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "田原廉",
-   "runs": [
-    {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
+     "url": "https://www.nib.jp/nib_nagasaki/alice/tokyo/",
      "genre": "ミュージカル"
     }
    ],
@@ -19349,16 +18583,16 @@
    "musical": true
   },
   {
-   "name": "田村心",
+   "name": "田村雄一",
    "runs": [
     {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
      "p": "day",
      "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -19672,6 +18906,23 @@
    "musical": true
   },
   {
+   "name": "神田恭兵",
+   "runs": [
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "神谷直樹",
    "runs": [
     {
@@ -19791,33 +19042,16 @@
    "musical": true
   },
   {
-   "name": "竹内穂織",
+   "name": "笹川幹太",
    "runs": [
     {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
+     "title": "ミュージカル『ドリアン・グレイ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2027-04-18",
+     "to": "2027-05-09",
      "p": "day",
      "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "笹森裕貴",
-   "runs": [
-    {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
+     "url": "https://musical-doriangray.jp/",
      "genre": "ミュージカル"
     }
    ],
@@ -19886,23 +19120,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3432640002-P0030002P021007?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "羽田将大",
-   "runs": [
-    {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
      "genre": "ミュージカル"
     }
    ],
@@ -20029,23 +19246,6 @@
    "musical": true
   },
   {
-   "name": "花束ゆめ",
-   "runs": [
-    {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "花總まり",
    "runs": [
     {
@@ -20114,23 +19314,6 @@
    "musical": true
   },
   {
-   "name": "荒川大三朗",
-   "runs": [
-    {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "荒川湧太岡田誠鎌田誠樹",
    "runs": [
     {
@@ -20158,23 +19341,6 @@
      "p": "day",
      "co": "toho",
      "url": "https://www.tohostage.com/lacage/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "華優希",
-   "runs": [
-    {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
      "genre": "ミュージカル"
     }
    ],
@@ -20250,23 +19416,6 @@
    "musical": true
   },
   {
-   "name": "藤田実里",
-   "runs": [
-    {
-     "title": "ドリアン・グレイ",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-05-14",
-     "to": "2027-05-16",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "藤田晴",
    "runs": [
     {
@@ -20284,16 +19433,33 @@
    "musical": true
   },
   {
+   "name": "藤田晴*",
+   "runs": [
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "藤田朋子",
    "runs": [
     {
-     "title": "ALICE ~不思議の国のアリスより~",
+     "title": "ミュージカル「ALICE ~不思議の国のアリスより~」東京公演",
      "t": "シアターH",
      "from": "2027-02-11",
      "to": "2027-02-14",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/1859830001-P0030022P021001?P1=0817",
+     "url": "https://www.nib.jp/nib_nagasaki/alice/tokyo/",
      "genre": "ミュージカル"
     }
    ],
@@ -20396,6 +19562,23 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/4608140001-P0030001P021003?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "角川美紗",
+   "runs": [
+    {
+     "title": "『FOUR MINUTES -4分間のピアニスト-』",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-10",
+     "to": "2027-01-11",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/fourminutesjp/",
      "genre": "ミュージカル"
     }
    ],
@@ -20566,23 +19749,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/4608140001-P0030001P021003?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "野々花ひまり",
-   "runs": [
-    {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
      "genre": "ミュージカル"
     }
    ],
@@ -20845,50 +20011,16 @@
    "musical": true
   },
   {
-   "name": "音波みのり",
-   "runs": [
-    {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "風間杜夫",
    "runs": [
     {
-     "title": "ナビレラ",
+     "title": "リーディングドラマ「ナビレラ」",
      "t": "シアターH",
      "from": "2027-03-03",
      "to": "2027-03-07",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/4618780001-P0030002P021005?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "馬目羽琉",
-   "runs": [
-    {
-     "title": "ミュージカル『星影の人−沖田総司・まぼろしの青春−』",
-     "t": "御園座",
-     "from": "2026-12-25",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month261225.html",
+     "url": "https://ml-geki.com/navillera/",
      "genre": "ミュージカル"
     }
    ],
@@ -21025,23 +20157,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.t-i-forum.co.jp/visitors/event/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "高野洸",
-   "runs": [
-    {
-     "title": "ジョン&ジェン",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2026-12-26",
-     "to": "2026-12-27",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/3913560001-P0030006P021025?P1=0817",
      "genre": "ミュージカル"
     }
    ],

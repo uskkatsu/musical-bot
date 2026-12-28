@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T11:29+09:00",
- "today": "2026-12-27",
+ "generated": "2026-12-28T11:47+09:00",
+ "today": "2026-12-28",
  "start": "2026-12-01",
  "end": "2028-03-01",
  "theaters": [
@@ -460,11 +460,10 @@
    "from": "2026-12-06",
    "to": "2026-12-27",
    "p": "day",
-   "co": "toho",
+   "co": "other",
    "src": [
     "e+",
-    "劇場公式",
-    "東宝"
+    "劇場公式"
    ],
    "url": "https://www.tohostage.com/me_and_mygirl/",
    "note": "",
@@ -520,7 +519,7 @@
    "note": "",
    "genre": "ミュージカル",
    "cast": [
-    "することになりました。",
+    "心よりお詫び申し上げます。",
     "岩田剛典",
     "山下幸輝",
     "藤原大祐",
@@ -529,6 +528,7 @@
     "Mehri",
     "坂口涼太郎",
     "小手伸也",
+    "荒木啓佑",
     "磯部杏莉",
     "植村理乃",
     "岡本拓也",
@@ -538,10 +538,9 @@
     "高山裕生",
     "田中真由",
     "常住富大",
-    "堀江慎也",
     "山田美貴",
     "横山達夫",
-    "荒木啓佑",
+    "紙谷昇世",
     "森田有希",
     "1月22日13:00",
     "23日17:00",
@@ -660,7 +659,9 @@
     "Nini",
     "RicoTakahashi",
     "RengeFujimori",
-    "-->"
+    "xxx",
+    "Arabia/Ensemble",
+    "Ensemble"
    ],
    "beyond": false
   },
@@ -752,6 +753,22 @@
     "劇団四季"
    ],
    "url": "https://www.shiki.jp/applause/anayuki/",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "JR東日本四季劇場［春］",
+   "title": "ウィキッド",
+   "from": "2027-05-08",
+   "to": "2027-11-30",
+   "p": "day",
+   "co": "shiki",
+   "src": [
+    "劇団四季"
+   ],
+   "url": "https://www.shiki.jp/applause/wicked/",
    "note": "",
    "genre": "ミュージカル",
    "cast": [],
@@ -1027,14 +1044,14 @@
   {
    "t": "PARCO劇場",
    "title": "ずらかるやつら",
-   "from": "2026-12-26",
+   "from": "2026-12-27",
    "to": "2026-12-28",
    "p": "day",
    "co": "other",
    "src": [
     "e+"
    ],
-   "url": "https://eplus.jp/sf/detail/4602280001-P0030001P021020?P1=0817",
+   "url": "https://eplus.jp/sf/detail/4602280001-P0030001P021021?P1=0817",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -1085,22 +1102,6 @@
    "url": "https://eplus.jp/sf/detail/3560270001-P0030025P021020?P1=0817",
    "note": "",
    "genre": "演劇・その他",
-   "cast": [],
-   "beyond": false
-  },
-  {
-   "t": "SkyシアターMBS",
-   "title": "access",
-   "from": "2026-12-26",
-   "to": "2026-12-26",
-   "p": "day",
-   "co": "other",
-   "src": [
-    "e+"
-   ],
-   "url": "https://eplus.jp/sf/detail/0042760001-P0030315P021001?P1=0817",
-   "note": "",
-   "genre": "コンサート",
    "cast": [],
    "beyond": false
   },
@@ -1295,16 +1296,15 @@
   },
   {
    "t": "TBS赤坂ACTシアター",
-   "title": "舞台『ハリー・ポッターと呪いの子』",
-   "from": "2026-12-01",
+   "title": "ハリー・ポッターと呪いの子",
+   "from": "2026-12-27",
    "to": "2026-12-27",
    "p": "day",
-   "co": "toho",
+   "co": "other",
    "src": [
-    "e+",
-    "東宝"
+    "e+"
    ],
-   "url": "https://www.tohostage.com/harrypotteronstage/",
+   "url": "https://eplus.jp/sf/detail/3596240001-P0030074P021043?P1=0817",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -1429,7 +1429,28 @@
     "野口準",
     "JUNNOGUCHI",
     "富田翔",
-    "SHOTOMITA"
+    "SHOTOMITA",
+    "キーボードコンダクター",
+    "和田俊輔",
+    "ギター・三味線",
+    "庫太郎",
+    "ドラムス",
+    "矢尾拓也",
+    "鉄蔵",
+    "春朗",
+    "宗理",
+    "北斎",
+    "戴斗",
+    "為一",
+    "画狂老人卍",
+    "勝川春章",
+    "萬屋の旦那",
+    "蔦屋重三郎",
+    "歌川豊国",
+    "喜多川歌麿",
+    "東洲斎写楽",
+    "町人",
+    "死神"
    ],
    "beyond": false
   },
@@ -1902,6 +1923,7 @@
     "Mehri",
     "坂口涼太郎",
     "小手伸也",
+    "荒木啓佑",
     "磯部杏莉",
     "植村理乃",
     "岡本拓也",
@@ -1911,10 +1933,9 @@
     "高山裕生",
     "田中真由",
     "常住富大",
-    "堀江慎也",
     "山田美貴",
     "横山達夫",
-    "荒木啓佑",
+    "紙谷昇世",
     "森田有希",
     "1月22日13:00",
     "23日17:00",
@@ -2082,14 +2103,14 @@
   {
    "t": "サンシャイン劇場",
    "title": "彼女の空に雪が降るまで",
-   "from": "2026-12-26",
+   "from": "2026-12-27",
    "to": "2026-12-27",
    "p": "day",
    "co": "other",
    "src": [
     "e+"
    ],
-   "url": "https://eplus.jp/sf/detail/0146900019-P0030395P021001?P1=0817",
+   "url": "https://eplus.jp/sf/detail/0146900019-P0030395P021002?P1=0817",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -2158,7 +2179,7 @@
    "t": "サンシャイン劇場",
    "title": "イヴ・サンローラン",
    "from": "2027-02-27",
-   "to": "2027-03-09",
+   "to": "2027-03-04",
    "p": "day",
    "co": "other",
    "src": [
@@ -2188,32 +2209,17 @@
    "beyond": false
   },
   {
-   "t": "サンシャイン劇場",
-   "title": "放送禁止2027",
-   "from": "2027-03-11",
-   "to": "2027-03-14",
-   "p": "day",
-   "co": "other",
-   "src": [
-    "e+"
-   ],
-   "url": "https://eplus.jp/sf/detail/2279320001-P0030011P021003?P1=0817",
-   "note": "",
-   "genre": "演劇・その他",
-   "cast": [],
-   "beyond": false
-  },
-  {
    "t": "シアターH",
-   "title": "文豪とアルケミスト 逆光者ノ残響(カルテット)",
+   "title": "舞台「文豪とアルケミスト 逆光者ノ残響(カルテット)」",
    "from": "2027-01-29",
    "to": "2027-02-07",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/4598160001-P0030001P021013?P1=0817",
+   "url": "https://bunal-butai.com/",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -2221,15 +2227,16 @@
   },
   {
    "t": "シアターH",
-   "title": "ALICE ~不思議の国のアリスより~",
+   "title": "ミュージカル「ALICE ~不思議の国のアリスより~」東京公演",
    "from": "2027-02-11",
    "to": "2027-02-14",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/1859830001-P0030022P021001?P1=0817",
+   "url": "https://www.nib.jp/nib_nagasaki/alice/tokyo/",
    "note": "",
    "genre": "ミュージカル",
    "cast": [
@@ -2244,15 +2251,16 @@
   },
   {
    "t": "シアターH",
-   "title": "ナビレラ",
+   "title": "リーディングドラマ「ナビレラ」",
    "from": "2027-03-03",
    "to": "2027-03-07",
    "p": "day",
    "co": "other",
    "src": [
-    "e+"
+    "e+",
+    "劇場公式"
    ],
-   "url": "https://eplus.jp/sf/detail/4618780001-P0030002P021005?P1=0817",
+   "url": "https://ml-geki.com/navillera/",
    "note": "",
    "genre": "ミュージカル",
    "cast": [
@@ -2260,6 +2268,86 @@
     "紫吹淳",
     "風間杜夫"
    ],
+   "beyond": false
+  },
+  {
+   "t": "シアターH",
+   "title": "2.5次元ダンスライブ「ツキウタ。」ステージ 10th anniversary Beyond the Harvest Moon",
+   "from": "2027-03-26",
+   "to": "2027-03-28",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://tsukino-pro.com/event/event-tsukista10th/",
+   "note": "",
+   "genre": "コンサート",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "シアターH",
+   "title": "ミュージカル『薄桜鬼 真改』風間千景 篇",
+   "from": "2027-04-10",
+   "to": "2027-04-18",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://www.marv.jp/special/m-hakuoki/",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "シアターH",
+   "title": "Identity V STAGE Episode7 『Come to the Rescue』",
+   "from": "2027-05-21",
+   "to": "2027-05-30",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://www.identityv-stage.com/",
+   "note": "",
+   "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "シアターH",
+   "title": "舞台『魔道祖師』残響編",
+   "from": "2027-06-04",
+   "to": "2027-06-13",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://stage.mdzs.jp",
+   "note": "",
+   "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "シアターH",
+   "title": "舞台「幻想水滸伝-デュナン統一戦争篇-」",
+   "from": "2027-07-03",
+   "to": "2027-07-19",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://suikoden-stage.com/",
+   "note": "",
+   "genre": "演劇・その他",
+   "cast": [],
    "beyond": false
   },
   {
@@ -2382,6 +2470,22 @@
   },
   {
    "t": "シアタークリエ",
+   "title": "舞台『ガス人間第1号』",
+   "from": "2027-05-13",
+   "to": "2027-05-31",
+   "p": "day",
+   "co": "toho",
+   "src": [
+    "東宝"
+   ],
+   "url": "https://www.tohostage.com/gas/",
+   "note": "一般前売開始 2027年3月13日",
+   "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "シアタークリエ",
    "title": "ミュージカル『長い長い夜』",
    "from": "2027-06-08",
    "to": "2027-07-02",
@@ -2442,22 +2546,6 @@
    "url": "",
    "note": "",
    "genre": "演劇・その他",
-   "cast": [],
-   "beyond": false
-  },
-  {
-   "t": "ヒューリックホール東京",
-   "title": "fox capture plan",
-   "from": "2026-12-26",
-   "to": "2026-12-26",
-   "p": "day",
-   "co": "other",
-   "src": [
-    "e+"
-   ],
-   "url": "https://eplus.jp/sf/detail/1491350001-P0030095P021001?P1=0817",
-   "note": "",
-   "genre": "コンサート",
    "cast": [],
    "beyond": false
   },
@@ -2784,14 +2872,14 @@
   {
    "t": "三越劇場",
    "title": "シンデレラ",
-   "from": "2026-12-26",
+   "from": "2026-12-27",
    "to": "2026-12-28",
    "p": "day",
    "co": "other",
    "src": [
     "e+"
    ],
-   "url": "https://eplus.jp/sf/detail/0378580001-P0030017P021002?P1=0817",
+   "url": "https://eplus.jp/sf/detail/0378580001-P0030017P021003?P1=0817",
    "note": "",
    "genre": "コンサート",
    "cast": [],
@@ -3087,6 +3175,22 @@
   },
   {
    "t": "博品館劇場",
+   "title": "「ゼロの焦点」",
+   "from": "2027-02-09",
+   "to": "2027-02-09",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://www.hakuhinkan.co.jp/theater/archives/event/pr_2027_02_09",
+   "note": "",
+   "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "博品館劇場",
    "title": "ミュージカル 「姫君の賦」",
    "from": "2027-02-18",
    "to": "2027-02-18",
@@ -3203,16 +3307,15 @@
   },
   {
    "t": "博品館劇場",
-   "title": "柳亭小痴楽 全国ツアー カチコミ’27",
+   "title": "柳亭小痴楽 全国ツアー カチコミ ’27",
    "from": "2027-04-09",
    "to": "2027-04-09",
    "p": "day",
    "co": "other",
    "src": [
-    "e+",
-    "劇場公式"
+    "e+"
    ],
-   "url": "https://www.hakuhinkan.co.jp/theater/archives/event/pr_2027_04_09_2",
+   "url": "https://eplus.jp/sf/detail/2856740001-P0030061P021001?P1=0817",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -3586,16 +3689,15 @@
   },
   {
    "t": "天王洲 銀河劇場",
-   "title": "DisGOONie Presents Vol.17 舞台『祈りこそ怪物となる』 ―ORATIO FIT MONSTRUM―",
-   "from": "2026-12-19",
+   "title": "祈りこそ怪物となる",
+   "from": "2026-12-27",
    "to": "2026-12-27",
    "p": "day",
    "co": "other",
    "src": [
-    "e+",
-    "劇場公式"
+    "e+"
    ],
-   "url": "https://www.gingeki.jp/archives/15295",
+   "url": "https://eplus.jp/sf/detail/1697930001-P0030030P021001?P1=0817",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -4743,7 +4845,7 @@
    "t": "新国立劇場 中劇場",
    "title": "キングアーサー",
    "from": "2027-03-06",
-   "to": "2027-03-20",
+   "to": "2027-03-28",
    "p": "day",
    "co": "other",
    "src": [
@@ -4772,14 +4874,14 @@
   {
    "t": "新国立劇場 小劇場",
    "title": "ミノタウロスの皿",
-   "from": "2026-12-26",
+   "from": "2026-12-27",
    "to": "2026-12-28",
    "p": "day",
    "co": "other",
    "src": [
     "e+"
    ],
-   "url": "https://eplus.jp/sf/detail/4583990002-P0030002P021004?P1=0817",
+   "url": "https://eplus.jp/sf/detail/4583990002-P0030002P021005?P1=0817",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -5278,18 +5380,17 @@
     "鈴木壮麻",
     "公式SNSアカウント",
     "その他のおすすめ公演",
-    "演劇",
-    "公演中",
-    "会場新橋演舞場",
     "歌舞伎",
-    "京の年中行事",
-    "会場南座",
-    "チケット好評発売中",
-    "十二月大歌舞伎",
-    "会場歌舞伎座",
-    "チケット好評販売中",
     "壽初春大歌舞伎",
+    "会場歌舞伎座",
     "松竹歌舞伎会先行販売あり",
+    "新春浅草歌舞伎",
+    "会場浅草公会堂",
+    "初春大歌舞伎",
+    "会場新橋演舞場",
+    "チケット好評販売中",
+    "壽初春歌舞伎特別公演",
+    "会場その他",
     "演劇の公演一覧はこちら",
     "映画一覧はこちら",
     "公演情報",
@@ -5395,22 +5496,6 @@
    "url": "https://www.shochiku.co.jp/play/schedules/detail/2027summer_enbujo/",
    "note": "",
    "genre": "演劇・その他",
-   "cast": [],
-   "beyond": false
-  },
-  {
-   "t": "新歌舞伎座",
-   "title": "身も心も",
-   "from": "2026-12-26",
-   "to": "2026-12-26",
-   "p": "day",
-   "co": "other",
-   "src": [
-    "e+"
-   ],
-   "url": "https://eplus.jp/sf/detail/0050660001-P0030102P021001?P1=0817",
-   "note": "",
-   "genre": "コンサート",
    "cast": [],
    "beyond": false
   },
@@ -5893,6 +5978,7 @@
     "深澤統",
     "マイケル:船橋碧士",
     "古川夏輝",
+    "あらかじめご了承ください。",
     "山崎育三郎",
     "濱田めぐみ",
     "橋本さとし",
@@ -6110,14 +6196,14 @@
   {
    "t": "明治座",
    "title": "ギンギラ学園物語 ~創立3周年!卒業証書は誰の手に!?~",
-   "from": "2026-12-26",
+   "from": "2026-12-27",
    "to": "2026-12-30",
    "p": "day",
    "co": "other",
    "src": [
     "e+"
    ],
-   "url": "https://eplus.jp/sf/detail/4187920003-P0030004P021005?P1=0817",
+   "url": "https://eplus.jp/sf/detail/4187920003-P0030004P021001?P1=0817",
    "note": "",
    "genre": "演劇・その他",
    "cast": [],
@@ -6282,7 +6368,6 @@
    "p": "day",
    "co": "other",
    "src": [
-    "e+",
     "劇場公式"
    ],
    "url": "https://www.t-i-forum.co.jp/visitors/event/",
@@ -7139,7 +7224,18 @@
     "大空ゆうひ",
     "YuhiOzora",
     "岡田浩暉",
-    "KokiOkada"
+    "KokiOkada",
+    "りんたろう",
+    "政田洋平",
+    "山科諒馬",
+    "笹川幹太",
+    "上田尚弘",
+    "咲良",
+    "熊澤沙穂",
+    "堂雪絵",
+    "藤田実里",
+    "堀田聖奈",
+    "根本玲奈"
    ],
    "beyond": false
   },
@@ -7168,18 +7264,17 @@
   },
   {
    "t": "東京建物ブリリアホール",
-   "title": "熊川哲也 K-BALLET TOKYO Winter Tour 2026 『くるみ割り人形』",
-   "from": "2026-12-19",
+   "title": "くるみ割り人形",
+   "from": "2026-12-27",
    "to": "2026-12-27",
    "p": "day",
    "co": "other",
    "src": [
-    "e+",
-    "劇場公式"
+    "e+"
    ],
-   "url": "https://toshima-theatre.jp/event/001374/",
+   "url": "https://eplus.jp/sf/detail/0091860095-P0030454P021007?P1=0817",
    "note": "",
-   "genre": "バレエ・ダンス",
+   "genre": "コンサート",
    "cast": [],
    "beyond": false
   },
@@ -7322,16 +7417,15 @@
   },
   {
    "t": "東京芸術劇場 シアターウエスト",
-   "title": "『FOUR MINUTES -4分間のピアニスト-』",
-   "from": "2026-12-07",
+   "title": "FOUR MINUTES -4分間のピアニスト-",
+   "from": "2026-12-27",
    "to": "2026-12-27",
    "p": "day",
    "co": "other",
    "src": [
-    "e+",
-    "劇場公式"
+    "e+"
    ],
-   "url": "https://www.umegei.com/fourminutesjp/",
+   "url": "https://eplus.jp/sf/detail/4583500001-P0030001P021009?P1=0817",
    "note": "",
    "genre": "ミュージカル",
    "cast": [
@@ -7345,14 +7439,13 @@
     "角川美紗",
     "三井夕萌",
     "中村まこと",
+    "スウィング",
     "宮島朋宏",
     "天上うらら",
-    "杉田未央",
-    "杉﨑沙耶",
-    "中西司",
-    "スウィング",
     "オンステージピアニスト",
+    "杉田未央",
     "オフステージピアニスト",
+    "中西司",
     "www.umegei.com",
     "fourminutesjp"
    ],
@@ -7418,22 +7511,6 @@
   },
   {
    "t": "東京芸術劇場 プレイハウス",
-   "title": "Noism0+Noism1『Morimur』",
-   "from": "2026-12-26",
-   "to": "2026-12-27",
-   "p": "day",
-   "co": "other",
-   "src": [
-    "劇場公式"
-   ],
-   "url": "https://www.geigeki.jp/performance/theater416/",
-   "note": "",
-   "genre": "演劇・その他",
-   "cast": [],
-   "beyond": false
-  },
-  {
-   "t": "東京芸術劇場 プレイハウス",
    "title": "リアルワールド",
    "from": "2027-01-12",
    "to": "2027-01-31",
@@ -7476,7 +7553,7 @@
     "東宝"
    ],
    "url": "https://www.tohostage.com/ragtime/",
-   "note": "一般前売開始 2026年12月26日",
+   "note": "",
    "genre": "ミュージカル",
    "cast": [
     "石丸幹二",
@@ -7766,14 +7843,14 @@
   {
    "t": "梅田芸術劇場 シアター・ドラマシティ",
    "title": "ジョン&ジェン",
-   "from": "2026-12-26",
+   "from": "2026-12-27",
    "to": "2026-12-27",
    "p": "day",
    "co": "other",
    "src": [
     "e+"
    ],
-   "url": "https://eplus.jp/sf/detail/3913560001-P0030006P021025?P1=0817",
+   "url": "https://eplus.jp/sf/detail/3913560001-P0030006P021026?P1=0817",
    "note": "",
    "genre": "ミュージカル",
    "cast": [
@@ -8170,14 +8247,14 @@
   {
    "t": "梅田芸術劇場 メインホール",
    "title": "Monte-Cristo(モンテ・クリスト)―le spectacle musical―",
-   "from": "2026-12-26",
+   "from": "2026-12-27",
    "to": "2026-12-30",
    "p": "day",
    "co": "takara",
    "src": [
     "e+"
    ],
-   "url": "https://eplus.jp/sf/detail/0019900198-P0030519P021002?P1=0817",
+   "url": "https://eplus.jp/sf/detail/0019900198-P0030519P021003?P1=0817",
    "note": "",
    "genre": "ミュージカル",
    "cast": [
@@ -8599,22 +8676,6 @@
     "小南満佑子",
     "飯田栞月"
    ],
-   "beyond": false
-  },
-  {
-   "t": "紀伊國屋サザンシアター",
-   "title": "劇団仲間公演「森は生きている(十二月物語)」",
-   "from": "2026-12-24",
-   "to": "2026-12-27",
-   "p": "day",
-   "co": "other",
-   "src": [
-    "劇場公式"
-   ],
-   "url": "https://www.kinokuniya.co.jp/event/1790753880/",
-   "note": "",
-   "genre": "演劇・その他",
-   "cast": [],
    "beyond": false
   },
   {
