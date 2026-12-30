@@ -1,23 +1,8 @@
 {
- "generated": "2026-12-29T13:52:19.157287+09:00",
- "start": "2026-12-29",
+ "generated": "2026-12-30T12:44:39.826485+09:00",
+ "start": "2026-12-30",
  "days": 7,
  "shows": [
-  {
-   "title": "ラ・カージュ・オ・フォール 籠の中の道化たち",
-   "venue": "日生劇場",
-   "url": "https://eplus.jp/sf/detail/0231790009-P0030041P021004?P1=0817",
-   "perfs": [
-    {
-     "date": "2026-12-29",
-     "time": "12:00",
-     "status": "closed",
-     "sources": [
-      "e+"
-     ]
-    }
-   ]
-  },
   {
    "title": "エリザベート-愛と死の輪舞(ロンド)-",
    "venue": "東京宝塚劇場",
@@ -27,28 +12,12 @@
   {
    "title": "ギンギラ学園物語 ~創立3周年!卒業証書は誰の手に!?~",
    "venue": "明治座",
-   "url": "https://eplus.jp/sf/detail/4187920003-P0030004P021003?P1=0817",
+   "url": "https://eplus.jp/sf/detail/4187920003-P0030004P021004?P1=0817",
    "perfs": [
-    {
-     "date": "2026-12-29",
-     "time": "12:00",
-     "status": "closed",
-     "sources": [
-      "e+"
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "17:00",
-     "status": "closed",
-     "sources": [
-      "e+"
-     ]
-    },
     {
      "date": "2026-12-30",
      "time": "12:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -79,13 +48,29 @@
     {
      "date": "2027-01-04",
      "time": "11:00",
-     "status": "avail",
+     "status": "closed",
      "sources": [
       "e+"
      ]
     },
     {
      "date": "2027-01-04",
+     "time": "16:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "time": "11:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2027-01-05",
      "time": "16:00",
      "status": "soldout",
      "sources": [
@@ -101,22 +86,52 @@
    "perfs": []
   },
   {
+   "title": "いきなり本読み!",
+   "venue": "IMM THEATER",
+   "url": "https://eplus.jp/sf/detail/3343620006-P0030014P021001?P1=0817",
+   "perfs": [
+    {
+     "date": "2027-01-05",
+     "time": "14:30",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "time": "18:30",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "志の輔らくご in PARCO 2027 PARCO PRODUCE",
+   "venue": "PARCO劇場",
+   "url": "https://eplus.jp/sf/detail/0158250018-P0030149P021009?P1=0817",
+   "perfs": [
+    {
+     "date": "2027-01-05",
+     "time": "14:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
+  },
+  {
    "title": "アナと雪の女王",
    "venue": "JR東日本四季劇場［春］",
    "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0084&ggc=4023",
    "perfs": [
     {
-     "date": "2026-12-29",
-     "time": "18:00",
-     "status": "soldout",
-     "sources": [
-      "劇団四季"
-     ]
-    },
-    {
      "date": "2026-12-31",
      "time": "13:00",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -124,7 +139,7 @@
     {
      "date": "2027-01-01",
      "time": "12:30",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -132,7 +147,7 @@
     {
      "date": "2027-01-02",
      "time": "12:30",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -163,7 +178,7 @@
     {
      "date": "2026-12-30",
      "time": "13:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -171,7 +186,7 @@
     {
      "date": "2026-12-31",
      "time": "13:30",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -188,7 +203,7 @@
     {
      "date": "2027-01-02",
      "time": "13:00",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "ぴあ",
       "劇団四季"
@@ -206,7 +221,7 @@
     {
      "date": "2027-01-03",
      "time": "13:00",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "ぴあ",
       "劇団四季"
@@ -220,17 +235,9 @@
    "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0077&ggc=0905",
    "perfs": [
     {
-     "date": "2026-12-29",
-     "time": "18:30",
-     "status": "soldout",
-     "sources": [
-      "劇団四季"
-     ]
-    },
-    {
      "date": "2026-12-30",
      "time": "13:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -275,17 +282,9 @@
    "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0057&ggc=4026",
    "perfs": [
     {
-     "date": "2026-12-29",
-     "time": "13:30",
-     "status": "soldout",
-     "sources": [
-      "劇団四季"
-     ]
-    },
-    {
      "date": "2026-12-30",
      "time": "13:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -338,17 +337,9 @@
    "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0085&ggc=4008",
    "perfs": [
     {
-     "date": "2026-12-29",
-     "time": "13:30",
-     "status": "soldout",
-     "sources": [
-      "劇団四季"
-     ]
-    },
-    {
      "date": "2026-12-30",
      "time": "13:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -398,12 +389,12 @@
   {
    "title": "リトルマーメイド",
    "venue": "舞浜アンフィシアター",
-   "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0073&ggc=1573",
+   "url": "https://t.pia.jp/pia/ticketInformation.do?eventCd=2611215&rlsCd=001",
    "perfs": [
     {
      "date": "2026-12-30",
      "time": "12:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -411,7 +402,7 @@
     {
      "date": "2026-12-31",
      "time": "12:30",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -421,14 +412,16 @@
      "time": "12:30",
      "status": "few",
      "sources": [
+      "ぴあ",
       "劇団四季"
      ]
     },
     {
      "date": "2027-01-02",
      "time": "12:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
+      "ぴあ",
       "劇団四季"
      ]
     },
@@ -437,6 +430,7 @@
      "time": "17:00",
      "status": "few",
      "sources": [
+      "ぴあ",
       "劇団四季"
      ]
     },
@@ -445,6 +439,7 @@
      "time": "12:30",
      "status": "soldout",
      "sources": [
+      "ぴあ",
       "劇団四季"
      ]
     }
@@ -458,7 +453,7 @@
     {
      "date": "2026-12-30",
      "time": "13:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -466,7 +461,7 @@
     {
      "date": "2026-12-31",
      "time": "13:30",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -517,17 +512,9 @@
    "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0079&ggc=0921",
    "perfs": [
     {
-     "date": "2026-12-29",
-     "time": "18:30",
-     "status": "soldout",
-     "sources": [
-      "劇団四季"
-     ]
-    },
-    {
      "date": "2026-12-30",
      "time": "13:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -535,7 +522,7 @@
     {
      "date": "2026-12-31",
      "time": "13:30",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -543,7 +530,7 @@
     {
      "date": "2027-01-01",
      "time": "14:00",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -551,7 +538,7 @@
     {
      "date": "2027-01-02",
      "time": "12:30",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -559,7 +546,7 @@
     {
      "date": "2027-01-02",
      "time": "17:00",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -586,30 +573,22 @@
      "sources": [
       "e+"
      ]
+    },
+    {
+     "date": "2027-01-05",
+     "time": "15:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
     }
    ]
   },
   {
    "title": "Monte-Cristo(モンテ・クリスト)―le spectacle musical―",
    "venue": "梅田芸術劇場 メインホール",
-   "url": "https://eplus.jp/sf/detail/0019900198-P0030519P021004?P1=0817",
+   "url": "https://eplus.jp/sf/detail/0019900198-P0030519P021007?P1=0817",
    "perfs": [
-    {
-     "date": "2026-12-29",
-     "time": "11:00",
-     "status": "closed",
-     "sources": [
-      "e+"
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "15:30",
-     "status": "closed",
-     "sources": [
-      "e+"
-     ]
-    },
     {
      "date": "2026-12-30",
      "time": "13:00",
