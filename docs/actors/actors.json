@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T12:28+09:00",
- "today": "2026-12-30",
+ "generated": "2026-12-31T12:40+09:00",
+ "today": "2026-12-31",
  "start": "2026-12-01",
  "end": "2028-03-01",
  "actors": [
@@ -373,6 +373,16 @@
      "genre": "ミュージカル"
     },
     {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    },
+    {
      "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
      "t": "博多座",
      "from": "2027-04-21",
@@ -380,16 +390,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.hakataza.co.jp/lineup/141",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     },
     {
@@ -467,63 +467,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/4637290002-P0030001P021001?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 5,
-   "musical": true
-  },
-  {
-   "name": "明日海りお",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "9 to 5",
-     "t": "日本青年館ホール",
-     "from": "2027-02-23",
-     "to": "2027-03-10",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4113650001-P0030014P021015?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "9 to 5",
-     "t": "SkyシアターMBS",
-     "from": "2027-03-19",
-     "to": "2027-03-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4113650001-P0030016P021004?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『9 to 5』",
-     "t": "御園座",
-     "from": "2027-03-26",
-     "to": "2027-03-28",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.misonoza.co.jp/lineup/month270326.html",
      "genre": "ミュージカル"
     }
    ],
@@ -685,6 +628,16 @@
    "name": "城田優",
    "runs": [
     {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    },
+    {
      "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
      "t": "博多座",
      "from": "2027-04-21",
@@ -692,16 +645,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.hakataza.co.jp/lineup/141",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     },
     {
@@ -910,6 +853,53 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 4,
+   "musical": true
+  },
+  {
+   "name": "有澤樟太郎",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『ジョジョの奇妙な冒険 ファントムブラッド』",
+     "t": "TBS赤坂ACTシアター",
+     "from": "2027-06-01",
+     "to": "2027-07-31",
+     "p": "month",
+     "co": "toho",
+     "url": "https://www.tohostage.com/jojo/",
      "genre": "ミュージカル"
     }
    ],
@@ -1512,6 +1502,43 @@
    "musical": true
   },
   {
+   "name": "丸山真矢",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
    "name": "五十嵐ゆうや",
    "runs": [
     {
@@ -1542,6 +1569,117 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
+   "name": "井村仁哉",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
+   "name": "伊宮理恵",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
+   "name": "伊藤あさひ",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -1616,6 +1754,80 @@
      "p": "day",
      "co": "other",
      "url": "https://horipro-stage.jp/stage/firstsky2027/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
+   "name": "加賀谷奏音",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
+   "name": "吉柳咲良",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -1956,6 +2168,154 @@
    "musical": true
   },
   {
+   "name": "大竹萌絵",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
+   "name": "天丸翼",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
+   "name": "天野朋子",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
+   "name": "奥山寛",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
    "name": "宇野結也",
    "runs": [
     {
@@ -1993,6 +2353,43 @@
    "musical": true
   },
   {
+   "name": "安岡千夏",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
    "name": "安蘭けい",
    "runs": [
     {
@@ -2023,6 +2420,43 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3878600001-P0030010P021002?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
+   "name": "安部誠司",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -2104,6 +2538,43 @@
    "musical": true
   },
   {
+   "name": "小松育海",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
    "name": "小林風花",
    "runs": [
     {
@@ -2171,6 +2642,43 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3777090001-P0030015P021004?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
+   "name": "山根千緒里",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -2289,6 +2797,43 @@
    "musical": true
   },
   {
+   "name": "川口大地",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
    "name": "市村正親",
    "runs": [
     {
@@ -2400,6 +2945,117 @@
    "musical": true
   },
   {
+   "name": "彩花まり",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
+   "name": "後藤晋彦",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
+   "name": "明日海りお",
+   "runs": [
+    {
+     "title": "9 to 5",
+     "t": "日本青年館ホール",
+     "from": "2027-02-23",
+     "to": "2027-03-10",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4113650001-P0030014P021015?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "9 to 5",
+     "t": "SkyシアターMBS",
+     "from": "2027-03-19",
+     "to": "2027-03-22",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4113650001-P0030016P021004?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『9 to 5』",
+     "t": "御園座",
+     "from": "2027-03-26",
+     "to": "2027-03-28",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.misonoza.co.jp/lineup/month270326.html",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
    "name": "星えり菜*",
    "runs": [
     {
@@ -2437,7 +3093,7 @@
    "musical": true
   },
   {
-   "name": "有澤樟太郎",
+   "name": "朝月希和",
    "runs": [
     {
      "title": "ミュージカル『モーツァルト!』",
@@ -2460,13 +3116,13 @@
      "genre": "ミュージカル"
     },
     {
-     "title": "ミュージカル『ジョジョの奇妙な冒険 ファントムブラッド』",
-     "t": "TBS赤坂ACTシアター",
-     "from": "2027-06-01",
-     "to": "2027-07-31",
-     "p": "month",
-     "co": "toho",
-     "url": "https://www.tohostage.com/jojo/",
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -2578,6 +3234,43 @@
      "p": "month",
      "co": "toho",
      "url": "https://www.tohostage.com/jojo/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
+   "name": "松岡広大",
+   "runs": [
+    {
+     "title": "『FOUR MINUTES -4分間のピアニスト-』",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-10",
+     "to": "2027-01-11",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/fourminutesjp/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『スウィーニー・トッド フリート街の悪魔の理髪師』",
+     "t": "東京国際フォーラム ホールC",
+     "from": "2027-03-16",
+     "to": "2027-03-28",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.t-i-forum.co.jp/visitors/event/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル 『スウィーニー・トッド フリート街の悪魔の理髪師』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-04-17",
+     "to": "2027-04-18",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/schedule/1425/",
      "genre": "ミュージカル"
     }
    ],
@@ -3029,6 +3722,80 @@
    "musical": true
   },
   {
+   "name": "池谷祐子",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
+   "name": "津田英佑",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
    "name": "浦井健治",
    "runs": [
     {
@@ -3140,6 +3907,43 @@
    "musical": true
   },
   {
+   "name": "渡辺七海",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
    "name": "渡辺崇人",
    "runs": [
     {
@@ -3170,43 +3974,6 @@
      "p": "day",
      "co": "other",
      "url": "https://theatre-orb.com/lineup/27_magicians-elephant/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
-   "name": "渡邉蒼",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『スウィーニー・トッド フリート街の悪魔の理髪師』",
-     "t": "東京国際フォーラム ホールC",
-     "from": "2027-03-16",
-     "to": "2027-03-28",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.t-i-forum.co.jp/visitors/event/",
      "genre": "ミュージカル"
     }
    ],
@@ -3325,6 +4092,80 @@
    "musical": true
   },
   {
+   "name": "田中秀哉",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
+   "name": "田村芽実",
+   "runs": [
+    {
+     "title": "『FOUR MINUTES -4分間のピアニスト-』",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-01-10",
+     "to": "2027-01-11",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/fourminutesjp/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『スウィーニー・トッド フリート街の悪魔の理髪師』",
+     "t": "東京国際フォーラム ホールC",
+     "from": "2027-03-16",
+     "to": "2027-03-28",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.t-i-forum.co.jp/visitors/event/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル 『スウィーニー・トッド フリート街の悪魔の理髪師』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-04-17",
+     "to": "2027-04-18",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/schedule/1425/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
    "name": "田邊謙",
    "runs": [
     {
@@ -3355,6 +4196,43 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
+   "name": "白山博基",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -3429,6 +4307,43 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
+   "name": "美麗",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -3547,6 +4462,43 @@
    "musical": true
   },
   {
+   "name": "花宮沙羅",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
    "name": "荒岡カリム",
    "runs": [
     {
@@ -3651,6 +4603,43 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 3,
+   "musical": true
+  },
+  {
+   "name": "西尾郁海",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -3799,43 +4788,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.misonoza.co.jp/lineup/month270326.html",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
-   "name": "高山裕生",
-   "runs": [
-    {
-     "title": "ミュージカル『モンティ・パイソンのSPAMALOT』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2027-01-06",
-     "to": "2027-01-31",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.spamalot.jp/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "モンティ・パイソンのSPAMALOT",
-     "t": "オリックス劇場",
-     "from": "2027-02-05",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/0642060001-P0030024P021006?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "RIKA RISE",
-     "t": "よみうり大手町ホール",
-     "from": "2027-03-13",
-     "to": "2027-03-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/3571290001-P0030003P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -4015,6 +4967,33 @@
    "musical": true
   },
   {
+   "name": "index.html",
+   "runs": [
+    {
+     "title": "ミュージカル 『スウィーニー・トッド フリート街の悪魔の理髪師』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-04-17",
+     "to": "2027-04-18",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/schedule/1425/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "こがけん",
    "runs": [
     {
@@ -4177,33 +5156,6 @@
    "musical": true
   },
   {
-   "name": "キムラ緑子",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "クレア・クレモント",
    "runs": [
     {
@@ -4234,6 +5186,16 @@
    "name": "ジュリアン",
    "runs": [
     {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    },
+    {
      "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
      "t": "博多座",
      "from": "2027-04-21",
@@ -4241,16 +5203,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.hakataza.co.jp/lineup/141",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     }
    ],
@@ -4369,6 +5321,16 @@
    "name": "トラウデン直美",
    "runs": [
     {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    },
+    {
      "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
      "t": "博多座",
      "from": "2027-04-21",
@@ -4376,16 +5338,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.hakataza.co.jp/lineup/141",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     }
    ],
@@ -4447,6 +5399,60 @@
    "musical": true
   },
   {
+   "name": "マテ・カマラス",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "マルシア",
+   "runs": [
+    {
+     "title": "ミュージカル『スウィーニー・トッド フリート街の悪魔の理髪師』",
+     "t": "東京国際フォーラム ホールC",
+     "from": "2027-03-16",
+     "to": "2027-03-28",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.t-i-forum.co.jp/visitors/event/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル 『スウィーニー・トッド フリート街の悪魔の理髪師』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-04-17",
+     "to": "2027-04-18",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/schedule/1425/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "メアリ・シェリー",
    "runs": [
     {
@@ -4467,33 +5473,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.hakataza.co.jp/lineup/170",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "ユーリック武蔵",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -4629,33 +5608,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3969080001-P0030005P021003?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "上條駿",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -4825,26 +5777,26 @@
    "musical": true
   },
   {
-   "name": "中尾明慶",
+   "name": "中桐聖弥",
    "runs": [
     {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
+     "title": "ミュージカル『スウィーニー・トッド フリート街の悪魔の理髪師』",
+     "t": "東京国際フォーラム ホールC",
+     "from": "2027-03-16",
+     "to": "2027-03-28",
      "p": "day",
      "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
+     "url": "https://www.t-i-forum.co.jp/visitors/event/",
      "genre": "ミュージカル"
     },
     {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
+     "title": "ミュージカル 『スウィーニー・トッド フリート街の悪魔の理髪師』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-04-17",
+     "to": "2027-04-18",
      "p": "day",
      "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
+     "url": "https://www.umegei.com/schedule/1425/",
      "genre": "ミュージカル"
     }
    ],
@@ -4852,7 +5804,7 @@
    "musical": true
   },
   {
-   "name": "丸山真矢",
+   "name": "中西勝之",
    "runs": [
     {
      "title": "ミュージカル『モーツァルト!』",
@@ -4865,13 +5817,13 @@
      "genre": "ミュージカル"
     },
     {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
      "p": "day",
      "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -4879,18 +5831,8 @@
    "musical": true
   },
   {
-   "name": "井村仁哉",
+   "name": "井澤美遥",
    "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
-     "genre": "ミュージカル"
-    },
     {
      "title": "ミュージカル『モーツァルト!』",
      "t": "博多座",
@@ -4899,6 +5841,16 @@
      "p": "day",
      "co": "other",
      "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -4933,33 +5885,6 @@
    "musical": true
   },
   {
-   "name": "伊宮理恵",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "伊東弘美",
    "runs": [
     {
@@ -4980,33 +5905,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/2787340001-P0030004P021014?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "伊藤あさひ",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
      "genre": "ミュージカル"
     }
    ],
@@ -5095,33 +5993,6 @@
    "musical": true
   },
   {
-   "name": "俵和也",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "元木聖也",
    "runs": [
     {
@@ -5142,33 +6013,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/4638540001-P0030002P021028?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "元榮菜摘",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -5230,26 +6074,26 @@
    "musical": true
   },
   {
-   "name": "加賀谷奏音",
+   "name": "加藤諒",
    "runs": [
     {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
+     "title": "ミュージカル『スウィーニー・トッド フリート街の悪魔の理髪師』",
+     "t": "東京国際フォーラム ホールC",
+     "from": "2027-03-16",
+     "to": "2027-03-28",
      "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
+     "co": "other",
+     "url": "https://www.t-i-forum.co.jp/visitors/event/",
      "genre": "ミュージカル"
     },
     {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
+     "title": "ミュージカル 『スウィーニー・トッド フリート街の悪魔の理髪師』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-04-17",
+     "to": "2027-04-18",
      "p": "day",
      "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
+     "url": "https://www.umegei.com/schedule/1425/",
      "genre": "ミュージカル"
     }
    ],
@@ -5338,6 +6182,33 @@
    "musical": true
   },
   {
+   "name": "古正悠希也",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "古澤利音",
    "runs": [
     {
@@ -5392,6 +6263,33 @@
    "musical": true
   },
   {
+   "name": "吉原光夫",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "吉原光夫/マテ・カマラス",
    "runs": [
     {
@@ -5419,7 +6317,7 @@
    "musical": true
   },
   {
-   "name": "吉柳咲良",
+   "name": "吉沢梨絵",
    "runs": [
     {
      "title": "ミュージカル『モーツァルト!』",
@@ -5432,13 +6330,13 @@
      "genre": "ミュージカル"
     },
     {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
      "p": "day",
      "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -5503,6 +6401,16 @@
    "name": "和田琢磨",
    "runs": [
     {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    },
+    {
      "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
      "t": "博多座",
      "from": "2027-04-21",
@@ -5510,16 +6418,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.hakataza.co.jp/lineup/141",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     }
    ],
@@ -5797,114 +6695,6 @@
    "musical": true
   },
   {
-   "name": "大竹萌絵",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "天丸翼",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "天野朋子",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "奥山寛",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "姿月あさと",
    "runs": [
     {
@@ -5959,60 +6749,6 @@
    "musical": true
   },
   {
-   "name": "安岡千夏",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "安福毅",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "安西慎太郎",
    "runs": [
     {
@@ -6033,33 +6769,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/0642060001-P0030024P021006?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "安部誠司",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
      "genre": "ミュージカル"
     }
    ],
@@ -6256,33 +6965,6 @@
    "musical": true
   },
   {
-   "name": "小松育海",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "小林唯",
    "runs": [
     {
@@ -6340,6 +7022,16 @@
    "name": "尾上松也",
    "runs": [
     {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    },
+    {
      "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
      "t": "博多座",
      "from": "2027-04-21",
@@ -6347,16 +7039,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.hakataza.co.jp/lineup/141",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     }
    ],
@@ -6418,33 +7100,6 @@
    "musical": true
   },
   {
-   "name": "山根千緒里",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "山田美貴",
    "runs": [
     {
@@ -6465,33 +7120,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/0642060001-P0030024P021006?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "山西惇",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -6627,33 +7255,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/0642060001-P0030024P021006?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "川口大地",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
      "genre": "ミュージカル"
     }
    ],
@@ -6850,33 +7451,6 @@
    "musical": true
   },
   {
-   "name": "彩花まり",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "彩風咲奈",
    "runs": [
     {
@@ -6897,60 +7471,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/schedule/1398",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "後藤晋彦",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "徳重聡",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -7039,6 +7559,33 @@
    "musical": true
   },
   {
+   "name": "斎藤瑠希",
+   "runs": [
+    {
+     "title": "ミュージカル『スウィーニー・トッド フリート街の悪魔の理髪師』",
+     "t": "東京国際フォーラム ホールC",
+     "from": "2027-03-16",
+     "to": "2027-03-28",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.t-i-forum.co.jp/visitors/event/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル 『スウィーニー・トッド フリート街の悪魔の理髪師』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-04-17",
+     "to": "2027-04-18",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/schedule/1425/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "日替わり",
    "runs": [
     {
@@ -7120,33 +7667,6 @@
    "musical": true
   },
   {
-   "name": "朝月希和",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "木村朱李",
    "runs": [
     {
@@ -7167,6 +7687,33 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3777090001-P0030015P021004?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "未来優希",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -7255,26 +7802,26 @@
    "musical": true
   },
   {
-   "name": "松岡広大",
+   "name": "松井工",
    "runs": [
     {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-10",
-     "to": "2027-01-11",
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
      "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
      "genre": "ミュージカル"
     },
     {
-     "title": "ミュージカル『スウィーニー・トッド フリート街の悪魔の理髪師』",
-     "t": "東京国際フォーラム ホールC",
-     "from": "2027-03-16",
-     "to": "2027-03-28",
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
      "p": "day",
      "co": "other",
-     "url": "https://www.t-i-forum.co.jp/visitors/event/",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -7285,6 +7832,16 @@
    "name": "松崎悠希",
    "runs": [
     {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    },
+    {
      "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
      "t": "博多座",
      "from": "2027-04-21",
@@ -7292,16 +7849,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.hakataza.co.jp/lineup/141",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     }
    ],
@@ -7410,33 +7957,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.hakataza.co.jp/lineup/170",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "栗山絵美",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -7687,60 +8207,6 @@
    "musical": true
   },
   {
-   "name": "池谷祐子",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "津田英佑",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "深澤統",
    "runs": [
     {
@@ -7768,26 +8234,26 @@
    "musical": true
   },
   {
-   "name": "渡辺七海",
+   "name": "渡邉蒼",
    "runs": [
     {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
+     "title": "ミュージカル『スウィーニー・トッド フリート街の悪魔の理髪師』",
+     "t": "東京国際フォーラム ホールC",
+     "from": "2027-03-16",
+     "to": "2027-03-28",
      "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
+     "co": "other",
+     "url": "https://www.t-i-forum.co.jp/visitors/event/",
      "genre": "ミュージカル"
     },
     {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
+     "title": "ミュージカル 『スウィーニー・トッド フリート街の悪魔の理髪師』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-04-17",
+     "to": "2027-04-18",
      "p": "day",
      "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
+     "url": "https://www.umegei.com/schedule/1425/",
      "genre": "ミュージカル"
     }
    ],
@@ -7842,33 +8308,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/schedule/1398",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "湊陽奈",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -8092,33 +8531,6 @@
    "musical": true
   },
   {
-   "name": "田中秀哉",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "田中音葉",
    "runs": [
     {
@@ -8139,60 +8551,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/2787340001-P0030004P021014?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "田村芽実",
-   "runs": [
-    {
-     "title": "『FOUR MINUTES -4分間のピアニスト-』",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-10",
-     "to": "2027-01-11",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/fourminutesjp/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『スウィーニー・トッド フリート街の悪魔の理髪師』",
-     "t": "東京国際フォーラム ホールC",
-     "from": "2027-03-16",
-     "to": "2027-03-28",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.t-i-forum.co.jp/visitors/event/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "町屋美咲",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -8254,33 +8612,6 @@
    "musical": true
   },
   {
-   "name": "白山博基",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "相葉裕樹",
    "runs": [
     {
@@ -8328,33 +8659,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/schedule/1398",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "真琴つばさ",
-   "runs": [
-    {
-     "title": "ミュージカル『ヘブン・キャン・ウェイト』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2027-03-09",
-     "to": "2027-03-28",
-     "p": "day",
-     "co": "other",
-     "url": "https://tdp.tv-asahi.co.jp/heavencanwait/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "RIKA RISE",
-     "t": "よみうり大手町ホール",
-     "from": "2027-03-13",
-     "to": "2027-03-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/3571290001-P0030003P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -8517,6 +8821,33 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/0642060001-P0030024P021006?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "福井貴一",
+   "runs": [
+    {
+     "title": "ミュージカル『スウィーニー・トッド フリート街の悪魔の理髪師』",
+     "t": "東京国際フォーラム ホールC",
+     "from": "2027-03-16",
+     "to": "2027-03-28",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.t-i-forum.co.jp/visitors/event/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル 『スウィーニー・トッド フリート街の悪魔の理髪師』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-04-17",
+     "to": "2027-04-18",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/schedule/1425/",
      "genre": "ミュージカル"
     }
    ],
@@ -8740,33 +9071,6 @@
    "musical": true
   },
   {
-   "name": "紫吹淳",
-   "runs": [
-    {
-     "title": "リーディングドラマ「ナビレラ」",
-     "t": "シアターH",
-     "from": "2027-03-03",
-     "to": "2027-03-07",
-     "p": "day",
-     "co": "other",
-     "url": "https://ml-geki.com/navillera/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "RIKA RISE",
-     "t": "よみうり大手町ホール",
-     "from": "2027-03-13",
-     "to": "2027-03-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/3571290001-P0030003P021001?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "美弥るりか",
    "runs": [
     {
@@ -8787,33 +9091,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/2787340001-P0030004P021014?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "美麗",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
      "genre": "ミュージカル"
     }
    ],
@@ -8956,26 +9233,26 @@
    "musical": true
   },
   {
-   "name": "花宮沙羅",
+   "name": "芋洗坂係長",
    "runs": [
     {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
+     "title": "ミュージカル『スウィーニー・トッド フリート街の悪魔の理髪師』",
+     "t": "東京国際フォーラム ホールC",
+     "from": "2027-03-16",
+     "to": "2027-03-28",
      "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
+     "co": "other",
+     "url": "https://www.t-i-forum.co.jp/visitors/event/",
      "genre": "ミュージカル"
     },
     {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
+     "title": "ミュージカル 『スウィーニー・トッド フリート街の悪魔の理髪師』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-04-17",
+     "to": "2027-04-18",
      "p": "day",
      "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
+     "url": "https://www.umegei.com/schedule/1425/",
      "genre": "ミュージカル"
     }
    ],
@@ -9118,6 +9395,33 @@
    "musical": true
   },
   {
+   "name": "藤元萬瑠",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "博多座",
+     "from": "2027-04-05",
+     "to": "2027-04-14",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/160",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "藤原大祐",
    "runs": [
     {
@@ -9199,33 +9503,6 @@
    "musical": true
   },
   {
-   "name": "西尾郁海",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
    "name": "訳詞",
    "runs": [
     {
@@ -9246,33 +9523,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/4113650001-P0030016P021004?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "豊原江理佳",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -9523,6 +9773,33 @@
    "musical": true
   },
   {
+   "name": "雷太",
+   "runs": [
+    {
+     "title": "ミュージカル『モーツァルト!』",
+     "t": "日生劇場",
+     "from": "2027-02-10",
+     "to": "2027-03-27",
+     "p": "day",
+     "co": "toho",
+     "url": "https://www.tohostage.com/mozart/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "霧矢大夢",
    "runs": [
     {
@@ -9631,8 +9908,45 @@
    "musical": true
   },
   {
+   "name": "高山裕生",
+   "runs": [
+    {
+     "title": "ミュージカル『モンティ・パイソンのSPAMALOT』",
+     "t": "EX THEATER ARIAKE",
+     "from": "2027-01-06",
+     "to": "2027-01-31",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.spamalot.jp/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モンティ・パイソンのSPAMALOT",
+     "t": "オリックス劇場",
+     "from": "2027-02-05",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0642060001-P0030024P021006?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "高岡早紀",
    "runs": [
+    {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    },
     {
      "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
      "t": "博多座",
@@ -9641,16 +9955,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.hakataza.co.jp/lineup/141",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     }
    ],
@@ -9688,6 +9992,16 @@
    "name": "高野菜々",
    "runs": [
     {
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/musical-rrr/",
+     "genre": "ミュージカル"
+    },
+    {
      "title": "ミュージカル『RRR』 Based on SS Rajamouli’s ‘RRR’.",
      "t": "博多座",
      "from": "2027-04-21",
@@ -9695,16 +10009,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.hakataza.co.jp/lineup/141",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.umegei.com/musical-rrr/",
      "genre": "ミュージカル"
     }
    ],
@@ -9763,23 +10067,6 @@
     }
    ],
    "n1y": 2,
-   "musical": true
-  },
-  {
-   "name": "Band",
-   "runs": [
-    {
-     "title": "RIKA RISE",
-     "t": "よみうり大手町ホール",
-     "from": "2027-03-13",
-     "to": "2027-03-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/3571290001-P0030003P021001?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
    "musical": true
   },
   {
@@ -9902,23 +10189,6 @@
    "musical": true
   },
   {
-   "name": "Forest",
-   "runs": [
-    {
-     "title": "RIKA RISE",
-     "t": "よみうり大手町ホール",
-     "from": "2027-03-13",
-     "to": "2027-03-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/3571290001-P0030003P021001?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "GUESTゲスト",
    "runs": [
     {
@@ -9929,23 +10199,6 @@
      "p": "day",
      "co": "toho",
      "url": "https://www.tohostage.com/12kokuki_Live/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "Gentle",
-   "runs": [
-    {
-     "title": "RIKA RISE",
-     "t": "よみうり大手町ホール",
-     "from": "2027-03-13",
-     "to": "2027-03-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/3571290001-P0030003P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -10014,23 +10267,6 @@
      "p": "day",
      "co": "other",
      "url": "https://musical-doriangray.jp/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "Jazz",
-   "runs": [
-    {
-     "title": "RIKA RISE",
-     "t": "よみうり大手町ホール",
-     "from": "2027-03-13",
-     "to": "2027-03-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/3571290001-P0030003P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -10296,10 +10532,10 @@
    "name": "UENO",
    "runs": [
     {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/musical-rrr/",
@@ -10667,23 +10903,6 @@
    "musical": true
   },
   {
-   "name": "アイギストス",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "アクセス",
    "runs": [
     {
@@ -10820,23 +11039,6 @@
    "musical": true
   },
   {
-   "name": "エレクトラ",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "エンタテインメントの世界",
    "runs": [
     {
@@ -10888,23 +11090,6 @@
    "musical": true
   },
   {
-   "name": "オレステス",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "オレノグラフィティ",
    "runs": [
     {
@@ -10949,23 +11134,6 @@
      "p": "day",
      "co": "other",
      "url": "https://theatre-orb.com/lineup/27_magicians-elephant/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "カッサンドラ",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
      "genre": "ミュージカル"
     }
    ],
@@ -11085,23 +11253,6 @@
      "p": "month",
      "co": "other",
      "url": "https://www.shochiku.co.jp/play/schedules/detail/202705_enbujo/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "クリュタイムネストラ",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
      "genre": "ミュージカル"
     }
    ],
@@ -11874,23 +12025,6 @@
    "musical": true
   },
   {
-   "name": "ピュラデス",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "フイ",
    "runs": [
     {
@@ -12061,23 +12195,6 @@
    "musical": true
   },
   {
-   "name": "マテ・カマラス",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "マリア公爵夫人",
    "runs": [
     {
@@ -12088,23 +12205,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.hakataza.co.jp/lineup/147",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "マルシア",
-   "runs": [
-    {
-     "title": "ミュージカル『スウィーニー・トッド フリート街の悪魔の理髪師』",
-     "t": "東京国際フォーラム ホールC",
-     "from": "2027-03-16",
-     "to": "2027-03-28",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.t-i-forum.co.jp/visitors/event/",
      "genre": "ミュージカル"
     }
    ],
@@ -12520,40 +12620,6 @@
    "musical": true
   },
   {
-   "name": "中桐聖弥",
-   "runs": [
-    {
-     "title": "ミュージカル『スウィーニー・トッド フリート街の悪魔の理髪師』",
-     "t": "東京国際フォーラム ホールC",
-     "from": "2027-03-16",
-     "to": "2027-03-28",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.t-i-forum.co.jp/visitors/event/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "中西勝之",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "中西司",
    "runs": [
     {
@@ -12591,10 +12657,10 @@
    "name": "丸山果里菜",
    "runs": [
     {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/musical-rrr/",
@@ -12768,23 +12834,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/3432640002-P0030002P021007?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "井澤美遥",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
      "genre": "ミュージカル"
     }
    ],
@@ -13370,23 +13419,6 @@
    "musical": true
   },
   {
-   "name": "加藤諒",
-   "runs": [
-    {
-     "title": "ミュージカル『スウィーニー・トッド フリート街の悪魔の理髪師』",
-     "t": "東京国際フォーラム ホールC",
-     "from": "2027-03-16",
-     "to": "2027-03-28",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.t-i-forum.co.jp/visitors/event/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "加賀谷彩",
    "runs": [
     {
@@ -13523,23 +13555,6 @@
    "musical": true
   },
   {
-   "name": "古正悠希也",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "吉井乃歌",
    "runs": [
     {
@@ -13567,40 +13582,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "吉原光夫",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "吉沢梨絵",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
      "genre": "ミュージカル"
     }
    ],
@@ -14461,10 +14442,10 @@
    "name": "山崎玲奈",
    "runs": [
     {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/musical-rrr/",
@@ -14587,23 +14568,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/4642000001-P0030001P021001?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "岩切正一郎",
-   "runs": [
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -14757,6 +14721,23 @@
      "p": "month",
      "co": "toho",
      "url": "https://www.tohostage.com/navillera/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "市村正親&大竹しのぶ",
+   "runs": [
+    {
+     "title": "ミュージカル 『スウィーニー・トッド フリート街の悪魔の理髪師』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-04-17",
+     "to": "2027-04-18",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/schedule/1425/",
      "genre": "ミュージカル"
     }
    ],
@@ -14985,23 +14966,6 @@
    "musical": true
   },
   {
-   "name": "斎藤瑠希",
-   "runs": [
-    {
-     "title": "ミュージカル『スウィーニー・トッド フリート街の悪魔の理髪師』",
-     "t": "東京国際フォーラム ホールC",
-     "from": "2027-03-16",
-     "to": "2027-03-28",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.t-i-forum.co.jp/visitors/event/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "料金",
    "runs": [
     {
@@ -15192,10 +15156,10 @@
    "name": "星駿成",
    "runs": [
     {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/musical-rrr/",
@@ -15250,23 +15214,6 @@
      "p": "month",
      "co": "other",
      "url": "https://www.shochiku.co.jp/play/schedules/detail/202705_enbujo/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "映美くらら",
-   "runs": [
-    {
-     "title": "RIKA RISE",
-     "t": "よみうり大手町ホール",
-     "from": "2027-03-13",
-     "to": "2027-03-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/3571290001-P0030003P021001?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -15444,23 +15391,6 @@
    "musical": true
   },
   {
-   "name": "未来優希",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "杉山真梨佳",
    "runs": [
     {
@@ -15615,23 +15545,6 @@
   },
   {
    "name": "東宝ミュージック",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "松井工",
    "runs": [
     {
      "title": "ミュージカル『モーツァルト!』",
@@ -16348,10 +16261,10 @@
    "name": "武井ダマセノ瑠珂",
    "runs": [
     {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/musical-rrr/",
@@ -16559,6 +16472,23 @@
      "p": "day",
      "co": "other",
      "url": "https://www.t-i-forum.co.jp/visitors/event/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "海宝直人&朝夏まなと",
+   "runs": [
+    {
+     "title": "ミュージカル 『スウィーニー・トッド フリート街の悪魔の理髪師』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-04-17",
+     "to": "2027-04-18",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.umegei.com/schedule/1425/",
      "genre": "ミュージカル"
     }
    ],
@@ -17127,6 +17057,23 @@
    "musical": true
   },
   {
+   "name": "真琴つばさ",
+   "runs": [
+    {
+     "title": "ミュージカル『ヘブン・キャン・ウェイト』",
+     "t": "EX THEATER ARIAKE",
+     "from": "2027-03-09",
+     "to": "2027-03-28",
+     "p": "day",
+     "co": "other",
+     "url": "https://tdp.tv-asahi.co.jp/heavencanwait/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "矢花黎",
    "runs": [
     {
@@ -17348,23 +17295,6 @@
    "musical": true
   },
   {
-   "name": "福井貴一",
-   "runs": [
-    {
-     "title": "ミュージカル『スウィーニー・トッド フリート街の悪魔の理髪師』",
-     "t": "東京国際フォーラム ホールC",
-     "from": "2027-03-16",
-     "to": "2027-03-28",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.t-i-forum.co.jp/visitors/event/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "福原充則",
    "runs": [
     {
@@ -17385,10 +17315,10 @@
    "name": "福澤果歩",
    "runs": [
     {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/musical-rrr/",
@@ -17402,10 +17332,10 @@
    "name": "福田龍世",
    "runs": [
     {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/musical-rrr/",
@@ -17477,6 +17407,23 @@
      "p": "day",
      "co": "other",
      "url": "https://musical-doriangray.jp/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "紫吹淳",
+   "runs": [
+    {
+     "title": "リーディングドラマ「ナビレラ」",
+     "t": "シアターH",
+     "from": "2027-03-03",
+     "to": "2027-03-07",
+     "p": "day",
+     "co": "other",
+     "url": "https://ml-geki.com/navillera/",
      "genre": "ミュージカル"
     }
    ],
@@ -17637,23 +17584,6 @@
    "musical": true
   },
   {
-   "name": "芋洗坂係長",
-   "runs": [
-    {
-     "title": "ミュージカル『スウィーニー・トッド フリート街の悪魔の理髪師』",
-     "t": "東京国際フォーラム ホールC",
-     "from": "2027-03-16",
-     "to": "2027-03-28",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.t-i-forum.co.jp/visitors/event/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "花乃まりあ",
    "runs": [
     {
@@ -17664,6 +17594,23 @@
      "p": "day",
      "co": "other",
      "url": "https://horipro-stage.jp/stage/jacktheripper2026/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "花總まり",
+   "runs": [
+    {
+     "title": "モーツァルト!",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-05-11",
+     "to": "2027-05-20",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0197550001-P0030079P021008?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -17749,23 +17696,6 @@
      "p": "day",
      "co": "other",
      "url": "https://musical-jump.com/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "藤元萬瑠",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "博多座",
-     "from": "2027-04-05",
-     "to": "2027-04-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/160",
      "genre": "ミュージカル"
     }
    ],
@@ -18079,23 +18009,6 @@
    "musical": true
   },
   {
-   "name": "酔っ払い",
-   "runs": [
-    {
-     "title": "詩と音楽の光景『エレクトラ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2026-12-13",
-     "to": "2026-12-30",
-     "p": "day",
-     "co": "other",
-     "url": "https://horipro-stage.jp/stage/electra2026/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "里菜",
    "runs": [
     {
@@ -18317,23 +18230,6 @@
    "musical": true
   },
   {
-   "name": "雷太",
-   "runs": [
-    {
-     "title": "ミュージカル『モーツァルト!』",
-     "t": "日生劇場",
-     "from": "2027-02-10",
-     "to": "2027-03-27",
-     "p": "day",
-     "co": "toho",
-     "url": "https://www.tohostage.com/mozart/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "電子公告",
    "runs": [
     {
@@ -18388,10 +18284,10 @@
    "name": "饗庭梨衣花",
    "runs": [
     {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/musical-rrr/",
@@ -18436,40 +18332,6 @@
    "musical": true
   },
   {
-   "name": "高橋亜子",
-   "runs": [
-    {
-     "title": "詩と音楽の光景-エレクトラ-",
-     "t": "梅田芸術劇場 シアター・ドラマシティ",
-     "from": "2027-01-21",
-     "to": "2027-01-22",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4573870003-P0030006P021001?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "高橋伊久磨",
-   "runs": [
-    {
-     "title": "RIKA RISE",
-     "t": "よみうり大手町ホール",
-     "from": "2027-03-13",
-     "to": "2027-03-14",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/3571290001-P0030003P021001?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "高橋佑大朗",
    "runs": [
     {
@@ -18507,10 +18369,10 @@
    "name": "高澤礁太",
    "runs": [
     {
-     "title": "『RRR』",
-     "t": "日生劇場",
-     "from": "2027-05-08",
-     "to": "2027-05-30",
+     "title": "ミュージカル『RRR』",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-03-29",
+     "to": "2027-04-13",
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/musical-rrr/",

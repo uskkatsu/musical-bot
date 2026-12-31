@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T12:44:39.826485+09:00",
- "start": "2026-12-30",
+ "generated": "2026-12-31T12:55:20.821392+09:00",
+ "start": "2026-12-31",
  "days": 7,
  "shows": [
   {
@@ -8,21 +8,6 @@
    "venue": "東京宝塚劇場",
    "url": "https://kageki.hankyu.co.jp/revue/2026/tenkyuunoartemis/index.html",
    "perfs": []
-  },
-  {
-   "title": "ギンギラ学園物語 ~創立3周年!卒業証書は誰の手に!?~",
-   "venue": "明治座",
-   "url": "https://eplus.jp/sf/detail/4187920003-P0030004P021004?P1=0817",
-   "perfs": [
-    {
-     "date": "2026-12-30",
-     "time": "12:00",
-     "status": "closed",
-     "sources": [
-      "e+"
-     ]
-    }
-   ]
   },
   {
    "title": "初春大歌舞伎",
@@ -64,13 +49,29 @@
     {
      "date": "2027-01-05",
      "time": "11:00",
-     "status": "soldout",
+     "status": "closed",
      "sources": [
       "e+"
      ]
     },
     {
      "date": "2027-01-05",
+     "time": "16:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2027-01-06",
+     "time": "11:00",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2027-01-06",
      "time": "16:00",
      "status": "soldout",
      "sources": [
@@ -80,10 +81,19 @@
    ]
   },
   {
-   "title": "エレクトラ",
-   "venue": "東京建物 ぴあ シアター",
-   "url": "https://horipro-stage.jp/stage/electra2026/",
-   "perfs": []
+   "title": "モンティ・パイソンのSPAMALOT",
+   "venue": "EX THEATER ARIAKE",
+   "url": "https://eplus.jp/sf/detail/0642060001-P0030019P021027?P1=0817",
+   "perfs": [
+    {
+     "date": "2027-01-06",
+     "time": "18:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
   },
   {
    "title": "いきなり本読み!",
@@ -105,6 +115,22 @@
      "sources": [
       "e+"
      ]
+    },
+    {
+     "date": "2027-01-06",
+     "time": "14:30",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2027-01-06",
+     "time": "18:30",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
     }
    ]
   },
@@ -116,12 +142,26 @@
     {
      "date": "2027-01-05",
      "time": "14:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2027-01-06",
+     "time": "14:00",
      "status": "soldout",
      "sources": [
       "e+"
      ]
     }
    ]
+  },
+  {
+   "title": "メタモルフォーゼの縁側",
+   "venue": "紀伊國屋サザンシアター",
+   "url": "https://www.kinokuniya.co.jp/event/1794363995/",
+   "perfs": []
   },
   {
    "title": "アナと雪の女王",
@@ -131,7 +171,7 @@
     {
      "date": "2026-12-31",
      "time": "13:00",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -147,7 +187,7 @@
     {
      "date": "2027-01-02",
      "time": "12:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -167,6 +207,14 @@
      "sources": [
       "劇団四季"
      ]
+    },
+    {
+     "date": "2027-01-06",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
     }
    ]
   },
@@ -176,17 +224,9 @@
    "url": "https://t.pia.jp/pia/ticketInformation.do?eventCd=2541346&rlsCd=002",
    "perfs": [
     {
-     "date": "2026-12-30",
-     "time": "13:30",
-     "status": "soldout",
-     "sources": [
-      "劇団四季"
-     ]
-    },
-    {
      "date": "2026-12-31",
      "time": "13:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -194,7 +234,7 @@
     {
      "date": "2027-01-01",
      "time": "13:00",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "ぴあ",
       "劇団四季"
@@ -203,7 +243,7 @@
     {
      "date": "2027-01-02",
      "time": "13:00",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "ぴあ",
       "劇団四季"
@@ -221,7 +261,7 @@
     {
      "date": "2027-01-03",
      "time": "13:00",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "ぴあ",
       "劇団四季"
@@ -232,20 +272,12 @@
   {
    "title": "アラジン",
    "venue": "電通四季劇場［海］",
-   "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0077&ggc=0905",
+   "url": "https://t.pia.jp/pia/ticketInformation.do?eventCd=2631225&rlsCd=001",
    "perfs": [
-    {
-     "date": "2026-12-30",
-     "time": "13:30",
-     "status": "soldout",
-     "sources": [
-      "劇団四季"
-     ]
-    },
     {
      "date": "2026-12-31",
      "time": "13:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -253,8 +285,9 @@
     {
      "date": "2027-01-02",
      "time": "13:00",
-     "status": "soldout",
+     "status": "few",
      "sources": [
+      "ぴあ",
       "劇団四季"
      ]
     },
@@ -263,6 +296,7 @@
      "time": "13:00",
      "status": "few",
      "sources": [
+      "ぴあ",
       "劇団四季"
      ]
     },
@@ -271,6 +305,15 @@
      "time": "17:30",
      "status": "few",
      "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2027-01-06",
+     "time": "13:30",
+     "status": "avail",
+     "sources": [
+      "ぴあ",
       "劇団四季"
      ]
     }
@@ -282,17 +325,9 @@
    "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0057&ggc=4026",
    "perfs": [
     {
-     "date": "2026-12-30",
-     "time": "13:30",
-     "status": "soldout",
-     "sources": [
-      "劇団四季"
-     ]
-    },
-    {
      "date": "2026-12-31",
      "time": "13:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -316,7 +351,7 @@
     {
      "date": "2027-01-02",
      "time": "17:30",
-     "status": "avail",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -337,7 +372,7 @@
    "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0085&ggc=4008",
    "perfs": [
     {
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "time": "13:30",
      "status": "soldout",
      "sources": [
@@ -345,17 +380,9 @@
      ]
     },
     {
-     "date": "2026-12-31",
-     "time": "13:30",
-     "status": "few",
-     "sources": [
-      "劇団四季"
-     ]
-    },
-    {
      "date": "2027-01-01",
      "time": "13:00",
-     "status": "few",
+     "status": "avail",
      "sources": [
       "劇団四季"
      ]
@@ -383,6 +410,14 @@
      "sources": [
       "劇団四季"
      ]
+    },
+    {
+     "date": "2027-01-06",
+     "time": "13:30",
+     "status": "avail",
+     "sources": [
+      "劇団四季"
+     ]
     }
    ]
   },
@@ -392,17 +427,9 @@
    "url": "https://t.pia.jp/pia/ticketInformation.do?eventCd=2611215&rlsCd=001",
    "perfs": [
     {
-     "date": "2026-12-30",
-     "time": "12:30",
-     "status": "soldout",
-     "sources": [
-      "劇団四季"
-     ]
-    },
-    {
      "date": "2026-12-31",
      "time": "12:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -437,9 +464,17 @@
     {
      "date": "2027-01-03",
      "time": "12:30",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "ぴあ",
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2027-01-06",
+     "time": "12:30",
+     "status": "soldout",
+     "sources": [
       "劇団四季"
      ]
     }
@@ -451,17 +486,9 @@
    "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0019&ggc=0977",
    "perfs": [
     {
-     "date": "2026-12-30",
-     "time": "13:30",
-     "status": "soldout",
-     "sources": [
-      "劇団四季"
-     ]
-    },
-    {
      "date": "2026-12-31",
      "time": "13:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -469,7 +496,7 @@
     {
      "date": "2027-01-01",
      "time": "13:00",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -497,6 +524,14 @@
      "sources": [
       "劇団四季"
      ]
+    },
+    {
+     "date": "2027-01-06",
+     "time": "13:30",
+     "status": "avail",
+     "sources": [
+      "劇団四季"
+     ]
     }
    ]
   },
@@ -512,17 +547,9 @@
    "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0079&ggc=0921",
    "perfs": [
     {
-     "date": "2026-12-30",
-     "time": "13:30",
-     "status": "soldout",
-     "sources": [
-      "劇団四季"
-     ]
-    },
-    {
      "date": "2026-12-31",
      "time": "13:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -538,7 +565,7 @@
     {
      "date": "2027-01-02",
      "time": "12:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -581,17 +608,18 @@
      "sources": [
       "e+"
      ]
-    }
-   ]
-  },
-  {
-   "title": "Monte-Cristo(モンテ・クリスト)―le spectacle musical―",
-   "venue": "梅田芸術劇場 メインホール",
-   "url": "https://eplus.jp/sf/detail/0019900198-P0030519P021007?P1=0817",
-   "perfs": [
+    },
     {
-     "date": "2026-12-30",
+     "date": "2027-01-06",
      "time": "13:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2027-01-06",
+     "time": "18:00",
      "status": "closed",
      "sources": [
       "e+"
@@ -628,6 +656,14 @@
      "date": "2027-01-04",
      "time": "12:00",
      "status": "soldout",
+     "sources": [
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2027-01-06",
+     "time": "17:00",
+     "status": "few",
      "sources": [
       "ぴあ"
      ]
