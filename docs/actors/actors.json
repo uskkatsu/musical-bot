@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T12:45+09:00",
- "today": "2027-01-01",
+ "generated": "2027-01-02T12:22+09:00",
+ "today": "2027-01-02",
  "start": "2027-01-01",
  "end": "2028-03-01",
  "actors": [
@@ -370,6 +370,63 @@
    "musical": true
   },
   {
+   "name": "三浦宏規",
+   "runs": [
+    {
+     "title": "ミュージカル『ミー&マイガール』",
+     "t": "博多座",
+     "from": "2027-01-03",
+     "to": "2027-01-24",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/147",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『ドリアン・グレイ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2027-04-18",
+     "to": "2027-05-09",
+     "p": "day",
+     "co": "other",
+     "url": "https://musical-doriangray.jp/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ドリアン・グレイ",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『ナビレラ』",
+     "t": "シアタークリエ",
+     "from": "2027-12-01",
+     "to": "2027-12-31",
+     "p": "month",
+     "co": "toho",
+     "url": "https://www.tohostage.com/navillera/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 5,
+   "musical": true
+  },
+  {
    "name": "城田優",
    "runs": [
     {
@@ -541,53 +598,6 @@
    "musical": true
   },
   {
-   "name": "三浦宏規",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "博多座",
-     "from": "2027-01-03",
-     "to": "2027-01-24",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/147",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ドリアン・グレイ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2027-04-18",
-     "to": "2027-05-09",
-     "p": "day",
-     "co": "other",
-     "url": "https://musical-doriangray.jp/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ナビレラ』",
-     "t": "シアタークリエ",
-     "from": "2027-12-01",
-     "to": "2027-12-31",
-     "p": "month",
-     "co": "toho",
-     "url": "https://www.tohostage.com/navillera/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 4,
-   "musical": true
-  },
-  {
    "name": "別所哲也",
    "runs": [
     {
@@ -628,6 +638,53 @@
      "p": "month",
      "co": "toho",
      "url": "https://www.tohostage.com/jojo/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 4,
+   "musical": true
+  },
+  {
+   "name": "咲良",
+   "runs": [
+    {
+     "title": "ミュージカル『モンティ・パイソンのSPAMALOT』",
+     "t": "EX THEATER ARIAKE",
+     "from": "2027-01-06",
+     "to": "2027-01-31",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.spamalot.jp/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "モンティ・パイソンのSPAMALOT",
+     "t": "オリックス劇場",
+     "from": "2027-02-05",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/0642060001-P0030024P021006?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『ドリアン・グレイ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2027-04-18",
+     "to": "2027-05-09",
+     "p": "day",
+     "co": "other",
+     "url": "https://musical-doriangray.jp/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ドリアン・グレイ",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -769,6 +826,53 @@
      "p": "month",
      "co": "toho",
      "url": "https://www.tohostage.com/jojo/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 4,
+   "musical": true
+  },
+  {
+   "name": "星風まどか",
+   "runs": [
+    {
+     "title": "ミュージカル『ミー&マイガール』",
+     "t": "博多座",
+     "from": "2027-01-03",
+     "to": "2027-01-24",
+     "p": "day",
+     "co": "other",
+     "url": "https://www.hakataza.co.jp/lineup/147",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミー&マイガール",
+     "t": "梅田芸術劇場 メインホール",
+     "from": "2027-01-31",
+     "to": "2027-02-08",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ミュージカル『ドリアン・グレイ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2027-04-18",
+     "to": "2027-05-09",
+     "p": "day",
+     "co": "other",
+     "url": "https://musical-doriangray.jp/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ドリアン・グレイ",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -1855,43 +1959,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
-   "name": "咲良",
-   "runs": [
-    {
-     "title": "ミュージカル『モンティ・パイソンのSPAMALOT』",
-     "t": "EX THEATER ARIAKE",
-     "from": "2027-01-06",
-     "to": "2027-01-31",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.spamalot.jp/",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "モンティ・パイソンのSPAMALOT",
-     "t": "オリックス劇場",
-     "from": "2027-02-05",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/0642060001-P0030024P021006?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ドリアン・グレイ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2027-04-18",
-     "to": "2027-05-09",
-     "p": "day",
-     "co": "other",
-     "url": "https://musical-doriangray.jp/",
      "genre": "ミュージカル"
     }
    ],
@@ -3187,43 +3254,6 @@
      "p": "day",
      "co": "other",
      "url": "https://www.umegei.com/musical-rrr/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 3,
-   "musical": true
-  },
-  {
-   "name": "星風まどか",
-   "runs": [
-    {
-     "title": "ミュージカル『ミー&マイガール』",
-     "t": "博多座",
-     "from": "2027-01-03",
-     "to": "2027-01-24",
-     "p": "day",
-     "co": "other",
-     "url": "https://www.hakataza.co.jp/lineup/147",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミー&マイガール",
-     "t": "梅田芸術劇場 メインホール",
-     "from": "2027-01-31",
-     "to": "2027-02-08",
-     "p": "day",
-     "co": "other",
-     "url": "https://eplus.jp/sf/detail/4579540001-P0030004P021002?P1=0817",
-     "genre": "ミュージカル"
-    },
-    {
-     "title": "ミュージカル『ドリアン・グレイ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2027-04-18",
-     "to": "2027-05-09",
-     "p": "day",
-     "co": "other",
-     "url": "https://musical-doriangray.jp/",
      "genre": "ミュージカル"
     }
    ],
@@ -5901,6 +5931,33 @@
    "musical": true
   },
   {
+   "name": "上田尚弘",
+   "runs": [
+    {
+     "title": "ミュージカル『ドリアン・グレイ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2027-04-18",
+     "to": "2027-05-09",
+     "p": "day",
+     "co": "other",
+     "url": "https://musical-doriangray.jp/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ドリアン・グレイ",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "上白石萌音",
    "runs": [
     {
@@ -6738,6 +6795,33 @@
    "musical": true
   },
   {
+   "name": "堀田聖奈",
+   "runs": [
+    {
+     "title": "ミュージカル『ドリアン・グレイ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2027-04-18",
+     "to": "2027-05-09",
+     "p": "day",
+     "co": "other",
+     "url": "https://musical-doriangray.jp/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ドリアン・グレイ",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
    "name": "塚本高史",
    "runs": [
     {
@@ -6866,6 +6950,33 @@
      "p": "month",
      "co": "toho",
      "url": "https://www.tohostage.com/jojo/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "大空ゆうひ",
+   "runs": [
+    {
+     "title": "ミュージカル『ドリアン・グレイ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2027-04-18",
+     "to": "2027-05-09",
+     "p": "day",
+     "co": "other",
+     "url": "https://musical-doriangray.jp/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ドリアン・グレイ",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -7379,6 +7490,33 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/0642060001-P0030024P021006?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "岡田浩暉",
+   "runs": [
+    {
+     "title": "ミュージカル『ドリアン・グレイ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2027-04-18",
+     "to": "2027-05-09",
+     "p": "day",
+     "co": "other",
+     "url": "https://musical-doriangray.jp/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ドリアン・グレイ",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -8108,6 +8246,33 @@
      "p": "day",
      "co": "other",
      "url": "https://www.hakataza.co.jp/lineup/170",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "根本玲奈",
+   "runs": [
+    {
+     "title": "ミュージカル『ドリアン・グレイ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2027-04-18",
+     "to": "2027-05-09",
+     "p": "day",
+     "co": "other",
+     "url": "https://musical-doriangray.jp/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ドリアン・グレイ",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -9701,6 +9866,33 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/0642060001-P0030024P021006?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 2,
+   "musical": true
+  },
+  {
+   "name": "藤田実里",
+   "runs": [
+    {
+     "title": "ミュージカル『ドリアン・グレイ』",
+     "t": "東京建物 ぴあ シアター",
+     "from": "2027-04-18",
+     "to": "2027-05-09",
+     "p": "day",
+     "co": "other",
+     "url": "https://musical-doriangray.jp/",
+     "genre": "ミュージカル"
+    },
+    {
+     "title": "ドリアン・グレイ",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -12791,23 +12983,6 @@
    "musical": true
   },
   {
-   "name": "上田尚弘",
-   "runs": [
-    {
-     "title": "ミュージカル『ドリアン・グレイ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2027-04-18",
-     "to": "2027-05-09",
-     "p": "day",
-     "co": "other",
-     "url": "https://musical-doriangray.jp/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "上田竜也",
    "runs": [
     {
@@ -14066,23 +14241,6 @@
    "musical": true
   },
   {
-   "name": "堀田聖奈",
-   "runs": [
-    {
-     "title": "ミュージカル『ドリアン・グレイ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2027-04-18",
-     "to": "2027-05-09",
-     "p": "day",
-     "co": "other",
-     "url": "https://musical-doriangray.jp/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "堂珍嘉邦",
    "runs": [
     {
@@ -14229,23 +14387,6 @@
      "p": "day",
      "co": "other",
      "url": "https://musical-jump.com/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "大空ゆうひ",
-   "runs": [
-    {
-     "title": "ミュージカル『ドリアン・グレイ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2027-04-18",
-     "to": "2027-05-09",
-     "p": "day",
-     "co": "other",
-     "url": "https://musical-doriangray.jp/",
      "genre": "ミュージカル"
     }
    ],
@@ -14841,23 +14982,6 @@
      "p": "day",
      "co": "other",
      "url": "https://eplus.jp/sf/detail/4642000001-P0030001P021001?P1=0817",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
-   "name": "岡田浩暉",
-   "runs": [
-    {
-     "title": "ミュージカル『ドリアン・グレイ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2027-04-18",
-     "to": "2027-05-09",
-     "p": "day",
-     "co": "other",
-     "url": "https://musical-doriangray.jp/",
      "genre": "ミュージカル"
     }
    ],
@@ -16327,23 +16451,6 @@
    "musical": true
   },
   {
-   "name": "根本玲奈",
-   "runs": [
-    {
-     "title": "ミュージカル『ドリアン・グレイ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2027-04-18",
-     "to": "2027-05-09",
-     "p": "day",
-     "co": "other",
-     "url": "https://musical-doriangray.jp/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "桑原裕子",
    "runs": [
     {
@@ -17058,6 +17165,23 @@
    "musical": true
   },
   {
+   "name": "熊澤沙穂堂",
+   "runs": [
+    {
+     "title": "ドリアン・グレイ",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "特定個人情報保護方針",
    "runs": [
     {
@@ -17391,6 +17515,23 @@
      "p": "day",
      "co": "other",
      "url": "https://musical-doriangray.jp/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "石井一彰・相葉裕樹",
+   "runs": [
+    {
+     "title": "ドリアン・グレイ",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
      "genre": "ミュージカル"
     }
    ],
@@ -17925,23 +18066,6 @@
    "musical": true
   },
   {
-   "name": "藤田実里",
-   "runs": [
-    {
-     "title": "ミュージカル『ドリアン・グレイ』",
-     "t": "東京建物 ぴあ シアター",
-     "from": "2027-04-18",
-     "to": "2027-05-09",
-     "p": "day",
-     "co": "other",
-     "url": "https://musical-doriangray.jp/",
-     "genre": "ミュージカル"
-    }
-   ],
-   "n1y": 1,
-   "musical": true
-  },
-  {
    "name": "藤田晴",
    "runs": [
     {
@@ -18265,6 +18389,23 @@
    "musical": true
   },
   {
+   "name": "鈴木大河・木原瑠生",
+   "runs": [
+    {
+     "title": "ドリアン・グレイ",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
    "name": "鈴木梨央",
    "runs": [
     {
@@ -18394,6 +18535,23 @@
      "p": "month",
      "co": "other",
      "url": "https://www.shochiku.co.jp/play/schedules/detail/202705_enbujo/",
+     "genre": "ミュージカル"
+    }
+   ],
+   "n1y": 1,
+   "musical": true
+  },
+  {
+   "name": "雪絵",
+   "runs": [
+    {
+     "title": "ドリアン・グレイ",
+     "t": "梅田芸術劇場 シアター・ドラマシティ",
+     "from": "2027-05-14",
+     "to": "2027-05-16",
+     "p": "day",
+     "co": "other",
+     "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
      "genre": "ミュージカル"
     }
    ],

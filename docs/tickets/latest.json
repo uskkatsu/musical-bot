@@ -1,8 +1,24 @@
 {
- "generated": "2027-01-01T13:04:07.310420+09:00",
- "start": "2027-01-01",
+ "generated": "2027-01-02T12:39:01.571279+09:00",
+ "start": "2027-01-02",
  "days": 7,
  "shows": [
+  {
+   "title": "ファインディング・ネバーランド",
+   "venue": "日生劇場",
+   "url": "https://eplus.jp/sf/detail/3777090001-P0030013P021019?P1=0817",
+   "perfs": [
+    {
+     "date": "2027-01-08",
+     "time": "18:00",
+     "status": "avail",
+     "sources": [
+      "e+",
+      "ぴあ"
+     ]
+    }
+   ]
+  },
   {
    "title": "エリザベート-愛と死の輪舞(ロンド)-",
    "venue": "東京宝塚劇場",
@@ -92,6 +108,22 @@
      "sources": [
       "e+"
      ]
+    },
+    {
+     "date": "2027-01-08",
+     "time": "11:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "time": "16:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
     }
    ]
   },
@@ -115,6 +147,14 @@
      "sources": [
       "e+"
      ]
+    },
+    {
+     "date": "2027-01-08",
+     "time": "13:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
     }
    ]
   },
@@ -125,6 +165,36 @@
    "perfs": []
   },
   {
+   "title": "国立劇場主催 令和9年初春歌舞伎公演",
+   "venue": "新国立劇場 中劇場",
+   "url": "https://eplus.jp/sf/detail/3993920001-P0030099P021002?P1=0817",
+   "perfs": [
+    {
+     "date": "2027-01-08",
+     "time": "12:00",
+     "status": "avail",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "仮面ライダーガヴ",
+   "venue": "サンシャイン劇場",
+   "url": "https://eplus.jp/sf/detail/4638540001-P0030001P021018?P1=0817",
+   "perfs": [
+    {
+     "date": "2027-01-08",
+     "time": "18:30",
+     "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
+  },
+  {
    "title": "いきなり本読み!",
    "venue": "IMM THEATER",
    "url": "https://eplus.jp/sf/detail/3343620006-P0030014P021001?P1=0817",
@@ -132,7 +202,7 @@
     {
      "date": "2027-01-05",
      "time": "14:30",
-     "status": "avail",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -140,7 +210,7 @@
     {
      "date": "2027-01-05",
      "time": "18:30",
-     "status": "avail",
+     "status": "closed",
      "sources": [
       "e+"
      ]
@@ -157,6 +227,21 @@
      "date": "2027-01-06",
      "time": "18:30",
      "status": "soldout",
+     "sources": [
+      "e+"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "一富士茄子牛焦げルギー",
+   "venue": "IMM THEATER",
+   "url": "https://eplus.jp/sf/detail/3368360001-P0030012P021005?P1=0817",
+   "perfs": [
+    {
+     "date": "2027-01-08",
+     "time": "19:00",
+     "status": "avail",
      "sources": [
       "e+"
      ]
@@ -206,17 +291,9 @@
    "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0084&ggc=4023",
    "perfs": [
     {
-     "date": "2027-01-01",
-     "time": "12:30",
-     "status": "soldout",
-     "sources": [
-      "劇団四季"
-     ]
-    },
-    {
      "date": "2027-01-02",
      "time": "12:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -232,7 +309,7 @@
     {
      "date": "2027-01-03",
      "time": "12:30",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -252,6 +329,14 @@
      "sources": [
       "劇団四季"
      ]
+    },
+    {
+     "date": "2027-01-08",
+     "time": "13:00",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
     }
    ]
   },
@@ -261,19 +346,10 @@
    "url": "https://t.pia.jp/pia/ticketInformation.do?eventCd=2541346&rlsCd=002",
    "perfs": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "time": "13:00",
      "status": "soldout",
      "sources": [
-      "劇団四季"
-     ]
-    },
-    {
-     "date": "2027-01-02",
-     "time": "13:00",
-     "status": "few",
-     "sources": [
-      "ぴあ",
       "劇団四季"
      ]
     },
@@ -289,7 +365,16 @@
     {
      "date": "2027-01-03",
      "time": "13:00",
-     "status": "soldout",
+     "status": "few",
+     "sources": [
+      "ぴあ",
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "time": "18:30",
+     "status": "few",
      "sources": [
       "ぴあ",
       "劇団四季"
@@ -305,7 +390,7 @@
     {
      "date": "2027-01-02",
      "time": "13:00",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -313,7 +398,7 @@
     {
      "date": "2027-01-03",
      "time": "13:00",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -347,20 +432,12 @@
   {
    "title": "ライオンキング",
    "venue": "有明四季劇場",
-   "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0057&ggc=4026",
+   "url": "https://t.pia.jp/pia/ticketInformation.do?eventCd=2636815&rlsCd=001",
    "perfs": [
-    {
-     "date": "2027-01-01",
-     "time": "13:00",
-     "status": "few",
-     "sources": [
-      "劇団四季"
-     ]
-    },
     {
      "date": "2027-01-02",
      "time": "13:00",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -378,6 +455,16 @@
      "time": "13:00",
      "status": "few",
      "sources": [
+      "ぴあ",
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "time": "18:30",
+     "status": "avail",
+     "sources": [
+      "ぴあ",
       "劇団四季"
      ]
     }
@@ -386,20 +473,12 @@
   {
    "title": "ロボット・イン・ザ・ガーデン",
    "venue": "自由劇場",
-   "url": "https://t.pia.jp/pia/ticketInformation.do?eventCd=2626471&rlsCd=001",
+   "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0085&ggc=4008",
    "perfs": [
-    {
-     "date": "2027-01-01",
-     "time": "13:00",
-     "status": "few",
-     "sources": [
-      "劇団四季"
-     ]
-    },
     {
      "date": "2027-01-02",
      "time": "13:00",
-     "status": "avail",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
@@ -417,7 +496,6 @@
      "time": "13:00",
      "status": "few",
      "sources": [
-      "ぴあ",
       "劇団四季"
      ]
     },
@@ -426,7 +504,6 @@
      "time": "13:30",
      "status": "avail",
      "sources": [
-      "ぴあ",
       "劇団四季"
      ]
     },
@@ -435,7 +512,14 @@
      "time": "13:30",
      "status": "avail",
      "sources": [
-      "ぴあ",
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "time": "13:30",
+     "status": "avail",
+     "sources": [
       "劇団四季"
      ]
     }
@@ -447,7 +531,7 @@
    "url": "https://t.pia.jp/pia/ticketInformation.do?eventCd=2611215&rlsCd=001",
    "perfs": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "time": "12:30",
      "status": "soldout",
      "sources": [
@@ -456,17 +540,8 @@
     },
     {
      "date": "2027-01-02",
-     "time": "12:30",
-     "status": "few",
-     "sources": [
-      "ぴあ",
-      "劇団四季"
-     ]
-    },
-    {
-     "date": "2027-01-02",
      "time": "17:00",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "ぴあ",
       "劇団四季"
@@ -475,7 +550,7 @@
     {
      "date": "2027-01-03",
      "time": "12:30",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "ぴあ",
       "劇団四季"
@@ -491,6 +566,15 @@
     },
     {
      "date": "2027-01-07",
+     "time": "12:30",
+     "status": "avail",
+     "sources": [
+      "ぴあ",
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2027-01-08",
      "time": "12:30",
      "status": "avail",
      "sources": [
@@ -506,7 +590,7 @@
    "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0019&ggc=0977",
    "perfs": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "time": "13:00",
      "status": "soldout",
      "sources": [
@@ -515,16 +599,8 @@
     },
     {
      "date": "2027-01-02",
-     "time": "13:00",
-     "status": "few",
-     "sources": [
-      "劇団四季"
-     ]
-    },
-    {
-     "date": "2027-01-02",
      "time": "17:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -547,6 +623,14 @@
     },
     {
      "date": "2027-01-07",
+     "time": "13:30",
+     "status": "avail",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2027-01-08",
      "time": "13:30",
      "status": "avail",
      "sources": [
@@ -567,17 +651,9 @@
    "url": "https://www.shiki.jp/stage_schedule/?aj=0&rid=0079&ggc=0921",
    "perfs": [
     {
-     "date": "2027-01-01",
-     "time": "14:00",
-     "status": "soldout",
-     "sources": [
-      "劇団四季"
-     ]
-    },
-    {
      "date": "2027-01-02",
      "time": "12:30",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -585,7 +661,7 @@
     {
      "date": "2027-01-02",
      "time": "17:00",
-     "status": "few",
+     "status": "soldout",
      "sources": [
       "劇団四季"
      ]
@@ -593,13 +669,21 @@
     {
      "date": "2027-01-03",
      "time": "14:00",
-     "status": "soldout",
+     "status": "few",
      "sources": [
       "劇団四季"
      ]
     },
     {
      "date": "2027-01-07",
+     "time": "13:30",
+     "status": "soldout",
+     "sources": [
+      "劇団四季"
+     ]
+    },
+    {
+     "date": "2027-01-08",
      "time": "13:30",
      "status": "soldout",
      "sources": [
@@ -652,6 +736,14 @@
      "sources": [
       "e+"
      ]
+    },
+    {
+     "date": "2027-01-08",
+     "time": "15:00",
+     "status": "closed",
+     "sources": [
+      "e+"
+     ]
     }
    ]
   },
@@ -670,16 +762,8 @@
   {
    "title": "ミー&マイガール",
    "venue": "博多座",
-   "url": "https://t.pia.jp/pia/ticketInformation.do?eventCd=2630969&rlsCd=001",
+   "url": "https://t.pia.jp/pia/ticketInformation.do?eventCd=2636208&rlsCd=001",
    "perfs": [
-    {
-     "date": "2027-01-03",
-     "time": "17:00",
-     "status": "soldout",
-     "sources": [
-      "ぴあ"
-     ]
-    },
     {
      "date": "2027-01-04",
      "time": "12:00",
@@ -700,6 +784,22 @@
      "date": "2027-01-07",
      "time": "12:00",
      "status": "soldout",
+     "sources": [
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "time": "12:00",
+     "status": "few",
+     "sources": [
+      "ぴあ"
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "time": "17:00",
+     "status": "avail",
      "sources": [
       "ぴあ"
      ]

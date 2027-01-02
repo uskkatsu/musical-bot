@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T12:45+09:00",
- "today": "2027-01-01",
+ "generated": "2027-01-02T12:22+09:00",
+ "today": "2027-01-02",
  "start": "2027-01-01",
  "end": "2028-03-01",
  "theaters": [
@@ -4027,6 +4027,22 @@
   },
   {
    "t": "御園座",
+   "title": "7月 夏休み恒例! 吉本新喜劇&バラエティ公演",
+   "from": "2027-07-27",
+   "to": "2027-08-01",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://www.misonoza.co.jp/lineup/month0000.html",
+   "note": "",
+   "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "御園座",
    "title": "水谷千重子 50周年記念公演",
    "from": "2027-08-01",
    "to": "2027-08-31",
@@ -4054,6 +4070,22 @@
    "url": "https://www.misonoza.co.jp/lineup/month270806.html",
    "note": "",
    "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "御園座",
+   "title": "芸能生活65周年記念 舟木一夫 御園座特別コンサート",
+   "from": "2027-09-14",
+   "to": "2027-09-18",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "劇場公式"
+   ],
+   "url": "https://www.misonoza.co.jp/lineup/month0000.html",
+   "note": "",
+   "genre": "コンサート",
    "cast": [],
    "beyond": false
   },
@@ -5084,6 +5116,7 @@
    "p": "day",
    "co": "other",
    "src": [
+    "e+",
     "劇場公式"
    ],
    "url": "https://www.shinkabukiza.co.jp/",
@@ -5208,17 +5241,50 @@
   },
   {
    "t": "新歌舞伎座",
+   "title": "川中美幸 50周年記念コンサート 人・うた・心",
+   "from": "2027-02-27",
+   "to": "2027-02-28",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "e+"
+   ],
+   "url": "https://eplus.jp/sf/detail/0022750001-P0030179P021002?P1=0817",
+   "note": "",
+   "genre": "コンサート",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "新歌舞伎座",
    "title": "梅沢富美男劇団 梅沢富美男 研ナオコ特別公演",
    "from": "2027-03-19",
    "to": "2027-03-28",
    "p": "day",
    "co": "other",
    "src": [
+    "e+",
     "劇場公式"
    ],
    "url": "https://www.shinkabukiza.co.jp/",
    "note": "",
    "genre": "演劇・その他",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "新歌舞伎座",
+   "title": "森崎ウィン",
+   "from": "2027-04-25",
+   "to": "2027-04-25",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "e+"
+   ],
+   "url": "https://eplus.jp/sf/detail/3393890001-P0030029P021001?P1=0817",
+   "note": "",
+   "genre": "コンサート",
    "cast": [],
    "beyond": false
   },
@@ -7327,7 +7393,7 @@
    "t": "梅田芸術劇場 シアター・ドラマシティ",
    "title": "夜中に犬に起こった奇妙な事件",
    "from": "2027-03-21",
-   "to": "2027-03-27",
+   "to": "2027-03-28",
    "p": "day",
    "co": "other",
    "src": [
@@ -7347,6 +7413,7 @@
    "p": "day",
    "co": "other",
    "src": [
+    "e+",
     "劇場公式"
    ],
    "url": "https://www.umegei.com/schedule/1411/",
@@ -7363,14 +7430,83 @@
    "p": "day",
    "co": "takara",
    "src": [
+    "e+",
     "宝塚歌劇"
    ],
    "url": "https://kageki.hankyu.co.jp/revue/2027/eire/index.html",
    "note": "",
    "genre": "ミュージカル",
    "cast": [
-    "極美慎"
+    "極美慎",
+    "宝塚歌劇団極美慎"
    ],
+   "beyond": false
+  },
+  {
+   "t": "梅田芸術劇場 シアター・ドラマシティ",
+   "title": "Nostalgic Cabaret",
+   "from": "2027-05-09",
+   "to": "2027-05-10",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "e+"
+   ],
+   "url": "https://eplus.jp/sf/detail/4283840001-P0030003P021002?P1=0817",
+   "note": "",
+   "genre": "コンサート",
+   "cast": [],
+   "beyond": false
+  },
+  {
+   "t": "梅田芸術劇場 シアター・ドラマシティ",
+   "title": "ドリアン・グレイ",
+   "from": "2027-05-14",
+   "to": "2027-05-16",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "e+"
+   ],
+   "url": "https://eplus.jp/sf/detail/4624200001-P0030003P021003?P1=0817",
+   "note": "",
+   "genre": "ミュージカル",
+   "cast": [
+    "出演】",
+    "三浦宏規",
+    "石井一彰・相葉裕樹",
+    "鈴木大河・木原瑠生",
+    "星風まどか",
+    "大空ゆうひ",
+    "岡田浩暉",
+    "上田尚弘",
+    "咲良",
+    "熊澤沙穂堂",
+    "雪絵",
+    "藤田実里",
+    "堀田聖奈",
+    "根本玲奈",
+    "【上演台本・訳詞】高橋亜子",
+    "【演出】白井晃",
+    "【音楽監督】島健",
+    "【振付】遠藤康行"
+   ],
+   "beyond": false
+  },
+  {
+   "t": "梅田芸術劇場 シアター・ドラマシティ",
+   "title": "柳家三三 独演会 (大阪)",
+   "from": "2027-06-20",
+   "to": "2027-06-20",
+   "p": "day",
+   "co": "other",
+   "src": [
+    "e+"
+   ],
+   "url": "https://eplus.jp/sf/detail/0158110001-P0030456P021001?P1=0817",
+   "note": "",
+   "genre": "演芸",
+   "cast": [],
    "beyond": false
   },
   {
